@@ -111,16 +111,27 @@ ip-intelligence-center/
 | # | Section | What it shows | Data source |
 |---|---|---|---|
 | 1 | **Overview** | Dindix elevator, 6 KPIs strip, 5 timeline beats, "what we're sure of / what we're still validating" panels | `overview.json` (hand-curated after ingest) |
-| 2 | **Market & Stats** | BR payments TAM/SAM, PIX adoption curve, BCB licensing landscape, key charts | `statistics.json` |
-| 3 | **Competitors** | Card grid → click → comparison drawer with positioning, pricing, weaknesses | `competitors.json` |
-| 4 | **Brand** | Logo evolution, color/voice exploration, naming notes, visual moodboard | `brand.json` |
-| 5 | **GTM Plans** | Phased launch (T-6mo, T-3mo, launch, +30d, +90d), channels, narrative | `gtm-plans.json` |
-| 6 | **Product Specs** | Live snapshot of Confluence page, sectioned and searchable | `confluence-product-specs.json` |
-| 7 | **Historical** | Decision/research milestones with links to source artifacts | `timeline.json` |
-| 8 | **Sources** | Full index of every original doc, tagged by section, with raw-file links | derived from `manifest.json` |
-| 9 | **Ask** | Full-page chat with Claude grounded in all `/data` | calls `/api/chat` |
+| 2 | **Market & Stats** | BR payments TAM/SAM, PIX adoption curve, BCB licensing landscape, key charts. Bulk from `LF Marketing - B2B Digital Bank Research v2.pdf`. | `statistics.json` |
+| 3 | **Competitors** | Card grid → click → comparison drawer with positioning, pricing, weaknesses. Embeds pre-existing channel reports (asaas, cora, conta-simples, nubank, stone) + competitive matrix CSV. | `competitors.json` |
+| 4 | **Brand** | Logo evolution, color/voice exploration, naming notes, visual moodboard. Brand Guidelines PDF + foundation + platform views + photo direction + Figma link. | `brand.json` |
+| 5 | **GTM Plans** | Phased launch (T-6mo, T-3mo, launch, +30d, +90d), channels, narrative. From `Dindix_GTM_Plan_LaFinteca.pdf`. | `gtm-plans.json` |
+| 6 | **Product Specs** | Live snapshot of Confluence Dindix PJ Specs page, sectioned and searchable | `confluence-product-specs.json` |
+| 7 | **FAQ** | Live Dindix FAQ rendered from `FAQ Dindix 25052026.xlsx`, searchable by question | `faq.json` |
+| 8 | **Stakeholder Insights** | Internal team perspectives — synthesized from Questionario_Stakeholders V2 (Omar), V3 (Diego), V4 (Dima). Side-by-side or aggregated view. | `stakeholders.json` |
+| 9 | **Historical** | Decision/research milestones with links to source artifacts | `timeline.json` |
+| 10 | **Sources** | Full index of every original doc, tagged by section, with raw-file links | derived from `manifest.json` |
+| 11 | **Ask** | Full-page chat with Claude grounded in all `/data` | calls `/api/chat` |
 
 Chat is also available as a floating panel from any section.
+
+### Initial corpus inventory (added after folder access granted)
+21 files, 27 MB total in `~/IP Research 2026/` (will be moved to `sources/`):
+- **7 PDFs** — brand guidelines, brand foundation, GTM plan, market research (12.9 MB), 3 stakeholder questionarios
+- **9 HTMLs** — 5 competitor channel reports, 3 brand views, 1 photo direction (8 MB, image-heavy)
+- **2 CSVs** — competitive matrix, brand platform matrix
+- **1 XLSX** — FAQ
+- **1 PPTX** — GTM plan (dup of PDF)
+- **1 FIG** — Dindix landing page (binary; link only)
 
 ## 6. `manifest.json` schema (the cornerstone file)
 
