@@ -30,72 +30,1400 @@
     <button class="header__chat-btn" id="open-chat">Ask the data</button>
   </header>
   <main class="main">
-    <section class="section" data-section="overview" id="section-overview">
+    
+<section class="section is-active" data-section="overview" id="section-overview">
   <h1 class="section__h">Overview</h1>
-  <p class="section__sub">Dindix at a glance — what we know, what we're testing.</p>
-  <div class="card"><p>Coming soon — data ingest pending.</p></div>
+  <p class="section__sub">Dindix is LaFinteca&#39;s new Brazilian Instituição de Pagamento — a regulated Conta PJ that fits inside the multi-bank reality of Brazilian finance teams rather than trying to replace their primary bank. The brand argument is taste: &#39;Uma Conta PJ. Considerada.&#39;</p>
+  <div class="grid grid--3">
+    
+      <div class="kpi">
+        <div class="kpi__label">Competitors analyzed</div>
+        <div class="kpi__value">5</div>
+        <div class="kpi__note">Asaas · Cora · Conta Simples · Nubank · Stone</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">Source documents</div>
+        <div class="kpi__value">21</div>
+        
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">Stakeholders interviewed</div>
+        <div class="kpi__value">3</div>
+        <div class="kpi__note">Omar (Product) · Diego (Marketing) · Dima (CEO)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">FAQ items drafted</div>
+        <div class="kpi__value">46</div>
+        <div class="kpi__note">14 DONE · 14 IN VALIDATION · 14 DRAFTING · 4 EXCLUDE</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">Production milestones</div>
+        <div class="kpi__value">2</div>
+        <div class="kpi__note">M1 LaFinteca (29 Jun) · M2 Dindix (Dec TBC)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">Confluence sections</div>
+        <div class="kpi__value">14</div>
+        <div class="kpi__note">Product specs synced from PL space</div>
+      </div>
+  </div>
+  <div class="grid grid--2" style="margin-top:32px">
+    <div class="card"><div class="card__h">What we know</div><ul><li>Brazil has digitized payments faster than it digitized financial control — Brazilians hold 6 accounts on average; 16% of SMEs switched their main business bank in the last year.</li><li>The competitive set&#39;s brand-platform maturity is split: Stone + Nubank are fully codified (Tier 1), Cora + Conta Simples have distinctive voices but underbuilt channels (Tier 2), Asaas is mid-repositioning (Tier 3).</li><li>60% of competitors have invisible founders on social — only Nubank and Conta Simples run intentional founder amplification loops.</li><li>Asaas&#39;s Radar newsletter (42.5K subs) is the most underrated competitive asymmetry: Nubank has 5.97M followers and zero LinkedIn newsletter subs.</li><li>Conta Simples&#39;s Claude integration (April 29 2026) is the only AI-in-finance brand moment in Brazilian fintech right now — first-mover window is open.</li><li>The brand foundation is exceptionally well-developed for a pre-launch IP: essence, values, voice, no-go list, cultural reference stack all locked.</li><li>All 3 stakeholders unanimously named &#39;looking like just another fintech&#39; as the #1 brand risk — the no-go list (no emojis, no celebrity, no empreendedor mythology) is a leadership mandate, not a quirk.</li></ul></div>
+    <div class="card"><div class="card__h">What we're testing</div><ul><li>TWO-STAGE LAUNCH: Soft launch under LaFinteca brand at M1 (June) → rebrand to Dindix at M2 (December) when Pix arrives. Hypothesis: this protects the Dindix brand premiere from MVP rough edges.</li><li>TARGET PIVOT: Marketing research (April) said iGaming + E-commerce + Import/Export. Brand foundation (May) says finance teams at traditional Brazilian PMEs. These are different audiences with different acquisition costs.</li><li>BRAND-FIRST GTM: The brand platform is far more developed than the GTM funnel. Hypothesis is that brand discipline compounds while funnel mechanics can be added later.</li><li>FOUNDER VOICE: Dima envisions an &#39;institutional reference,&#39; but no founder activation strategy is documented yet.</li></ul></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <div class="card__h">Open questions</div><ul><li>Which target wins — iGaming/ecommerce merchants (market research) or PME finance teams (brand foundation)?</li><li>When does the Dindix brand go live publicly? M2 is &#39;December?&#39; in the GTM doc.</li><li>Will Dima Rukin (CEO) be activated on LinkedIn? The brand thesis points there but the GTM plan doesn&#39;t.</li><li>Anthropic API key + Cloudflare deploy not yet wired — chat is local-only until then.</li><li>Where do tariffs sit? FAQ has &#39;Quais são as taxas? TBD&#39; as an unresolved item owned by Producto.</li><li>FGC coverage? Data-protection answer? Multiple Segurança items are still DRAFTING.</li><li>The dindixsite.netlify.app preview suggests a separate site staging; relationship to this Intelligence Center is not yet defined.</li></ul>
+  </div>
+  <div class="card" style="margin-top:16px;border-color:rgba(191,254,67,0.30)"><div class="card__h" style="color:var(--lf-lime)">Strategic takeaway</div><p>Dindix has a sharp brand thesis (&#39;Uma Conta PJ. Considerada.&#39;) and an underbuilt GTM. The competitive set&#39;s biggest gap is editorial restraint and founder activation — both are explicit Dindix strengths waiting to be expressed. The single most consequential unresolved question is the target pivot: marketing research and brand foundation are pointing at different audiences.</p></div>
+  <div class="card" style="margin-top:16px"><div class="card__h">Next actions implied</div><ul><li>Reconcile target audience definition (iGaming/ecom merchants vs PME finance teams) before launch comms are written</li><li>Finalize M2 date and the LaFinteca → Dindix brand handover ceremony</li><li>Activate Dima Rukin&#39;s LinkedIn voice well before M2</li><li>Complete the 14 IN VALIDATION + 14 DRAFTING FAQ items before site launch</li><li>Build product/customer newsletter (LinkedIn or email) — the contested competitive moat is sitting open</li></ul></div>
 </section>
 
 <section class="section" data-section="market" id="section-market">
-  <h1 class="section__h">Market & Stats</h1>
-  <p class="section__sub">Brazilian payments landscape, PIX adoption, IP regulation.</p>
-  <div class="card"><p>Coming soon — data ingest pending.</p></div>
+  <h1 class="section__h">Market &amp; Stats</h1>
+  <p class="section__sub">Brazil&#39;s digital banking landscape: 80% of total banking operations were digital in 2023 (up from 54% in 2014). By end-2023, Brazilians held an average of 6 accounts per person (vs. 3.5 in 2020). Loyalty is conditional — 16% of SMEs changed their main business bank in the last year. 43% of credit-denied businesses say they would consider switching banks after that experience.</p>
+  <div class="grid grid--3">
+    
+      <div class="kpi">
+        <div class="kpi__label">Digital banking ops share (BR, 2023)</div>
+        <div class="kpi__value">80%</div>
+        <div class="kpi__note">Payment Technology &amp; Their Consequences in the Banking Sector, May 2025 · 2023</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">Accounts per Brazilian (end-2023)</div>
+        <div class="kpi__value">6</div>
+        <div class="kpi__note">Payment Technology Report · 2023</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">SMEs switching main bank (last year)</div>
+        <div class="kpi__value">16%</div>
+        <div class="kpi__note">VISA PME 2025 · 2025</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">Credit-denied → would switch banks</div>
+        <div class="kpi__value">43%</div>
+        <div class="kpi__note">VISA PME 2025 · 2025</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">iGaming gross gaming revenue (2025)</div>
+        <div class="kpi__value">~US$4.1B</div>
+        <div class="kpi__note">Market projection 2025 · 2025</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">iGaming regulated GGR (H1 2025)</div>
+        <div class="kpi__value">R$17.4B+</div>
+        <div class="kpi__note"> · 2025</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">iGaming registered players</div>
+        <div class="kpi__value">~17.7M</div>
+        <div class="kpi__note"> · 2025</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">Pix share of iGaming payments</div>
+        <div class="kpi__value">&gt;50%</div>
+        <div class="kpi__note"> · 2025</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">BR e-commerce revenue (2025)</div>
+        <div class="kpi__value">~R$230–250B (US$36–48B+)</div>
+        <div class="kpi__note"> · 2025</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">BR e-commerce YoY growth</div>
+        <div class="kpi__value">&gt;10% annually</div>
+        <div class="kpi__note"></div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">Mobile share of e-commerce sessions</div>
+        <div class="kpi__value">~70%+</div>
+        <div class="kpi__note"></div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">BR trade surplus projection (2026)</div>
+        <div class="kpi__value">US$70–90B</div>
+        <div class="kpi__note"> · 2026</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">Imports as share of consumer market</div>
+        <div class="kpi__value">~26.7%</div>
+        <div class="kpi__note"> · current, highest in recent history</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__label">Maritime freight share of cross-border</div>
+        <div class="kpi__value">~57%</div>
+        <div class="kpi__note"></div>
+      </div>
+  </div>
+  <div class="card" style="margin-top:24px"><div class="card__h">PIX adoption</div><p>Pix creates volume, not visibility. Inflows and outflows are fragmented across accounts; reconciliation remains manual or outsourced to spreadsheets.</p><p style="color:var(--lf-purple-300);margin-top:8px">Payments are instant, but intelligence is not.</p></div>
+  <div class="card"><div class="card__h">IP landscape</div><p>Highly regulated, highly local, highly competitive field. &#39;Make regulation a competitive advantage — the kid in the front row getting A+ grades&#39; — Nubank-derived lesson cited in the research.</p><ul><li>Instituição de Pagamento (EMI) — Stone, Pagar.me, Cora (also has SCFI), LaFinteca/Dindix</li><li>Sociedade de Crédito, Financiamento e Investimento (SCFI) — Cora has this in combination</li><li>Full bank license — not held by current direct competitors</li></ul></div>
+  <div class="card"><div class="card__h">Segments</div><div style="margin-bottom:16px"><strong>iGaming</strong> — size US$4.1B GGR by 2025; R$17.4B+ regulated H1 2025<br><span style="color:var(--lf-purple-300);font-size:14px">Sports betting dominates; casino &amp; live verticals growing fastest among younger players · Pix drives &gt;50% of payments — checkout friction down, LTV up · Regulatory shift unlocked institutional interest in 2025</span></div><div style="margin-bottom:16px"><strong>E-commerce</strong> — size ~R$230–250B (~US$36–48B+) in 2025<br><span style="color:var(--lf-purple-300);font-size:14px">Online shopping grows 10%+ annually, outpacing general retail · Mobile = ~70%+ of sessions &amp; baskets · Digital wallets &amp; Pix &gt; credit cards as primary payment method · Cross-border e-commerce ~7% of online sales, rising demand for imports</span></div><div style="margin-bottom:16px"><strong>Import / Export</strong> — size Trade surplus projected US$70–90B in 2026<br><span style="color:var(--lf-purple-300);font-size:14px">Top export volume: soybeans, beef, coffee, corn · Imports = ~26.7% of consumer market (highest share in recent history) · Maritime freight ~57% of cross-border cargo — logistics cost a key margin driver · Digital trade docs (Portal Único) improving clearance times but complexity remains</span></div><div style="margin-bottom:16px"><strong>PJ Finance Teams (later-stage brand-foundation target)</strong> — size Traditional Brazilian PMEs — CFOs, controllers, ops leads operating across 4-6 bank accounts<br><span style="color:var(--lf-purple-300);font-size:14px">Multi-bank reality is the norm, not the exception · Real-time cash visibility is broken — decisions made on estimates and buffers · Reconciliation and exposure tracking under-automated · More banks/tools/products = more complexity, not more control</span><br><em style="color:var(--lf-lime);font-size:13px">This segment was NOT in the April 2026 market research target list — it emerged in the May 2026 brand foundation as the primary buyer. See timeline + overview for the strategic pivot.</em></div></div>
+  <div class="card"><div class="card__h">Key quotes</div><blockquote style="border-left:3px solid var(--lf-lime);padding-left:16px;margin:12px 0;color:var(--lf-purple-300)"><p>"Brazil digitized payments faster than it could digitize financial control."</p><p style="font-size:13px;margin-top:4px">— Repeated as the core insight in market research AND brand foundation — the central organizing thesis.</p></blockquote><blockquote style="border-left:3px solid var(--lf-lime);padding-left:16px;margin:12px 0;color:var(--lf-purple-300)"><p>"Payments are instant, but intelligence is not."</p><p style="font-size:13px;margin-top:4px">— Diagnoses the operational pain in multi-bank Brazilian reality.</p></blockquote><blockquote style="border-left:3px solid var(--lf-lime);padding-left:16px;margin:12px 0;color:var(--lf-purple-300)"><p>"More products ≠ fewer problems. More banks and APIs add complexity, not control."</p><p style="font-size:13px;margin-top:4px">— Anti-feature-bloat positioning rationale.</p></blockquote><blockquote style="border-left:3px solid var(--lf-lime);padding-left:16px;margin:12px 0;color:var(--lf-purple-300)"><p>"Our ambition is not to replace banks. It is to become an operational partner businesses rely on every day."</p><p style="font-size:13px;margin-top:4px">— Role definition for LaFinteca Group.</p></blockquote></div>
+  <div class="card"><div class="card__h">Naming options explored</div><div class="competitor-card__tags"><span class="competitor-card__tag">ContaFlow</span><span class="competitor-card__tag">(O) Flow</span><span class="competitor-card__tag">(O) Fluxo*</span><span class="competitor-card__tag">ContÁgil</span><span class="competitor-card__tag">Pronta*</span><span class="competitor-card__tag">Velo</span><span class="competitor-card__tag">O Atlas</span><span class="competitor-card__tag">O Farol*</span><span class="competitor-card__tag">A Conta</span><span class="competitor-card__tag">Conto</span><span class="competitor-card__tag">Contaí</span><span class="competitor-card__tag">Parceiro</span><span class="competitor-card__tag">Destrava*</span><span class="competitor-card__tag">Primio</span><span class="competitor-card__tag">Mercato</span></div></div>
 </section>
 
 <section class="section" data-section="competitors" id="section-competitors">
   <h1 class="section__h">Competitors</h1>
-  <p class="section__sub">Channel reports + comparative matrix.</p>
-  <div class="card"><p>Coming soon — data ingest pending.</p></div>
+  <p class="section__sub">5 analyzed. Click a card for the full channel report.</p>
+  <div class="grid grid--3">
+    <div class="card competitor-card" data-competitor-id="nubank">
+      <div class="card__h">Nubank</div>
+      <div class="card__meta">B2C Neobank (growing PJ via Nu Empresas)</div>
+      <div class="competitor-card__pos">Mission-driven Latin American financial-inclusion bank scaling into a globally credible institution. &#39;It&#39;s always Day One.&#39;</div>
+      <div class="competitor-card__tags">
+        <span class="competitor-card__tag">Largest financial-services LinkedIn audience in Brazil — 40%</span><span class="competitor-card__tag">Verified, fully built-out page using every premium LinkedIn </span><span class="competitor-card__tag">NuHeadlines = owned subscribed audience inside LinkedIn</span>
+      </div>
+    </div>
+    <div class="card competitor-card" data-competitor-id="stone">
+      <div class="card__h">Stone Co.</div>
+      <div class="card__meta">Payments &amp; Acquiring (Brazil-domestic)</div>
+      <div class="competitor-card__pos">&#39;O banco pra quem empreende.&#39; Merchant-tribe identity, cinematic SMB storytelling. Mid-rebrand (May 2026) — &#39;Nasceu pra isso&#39; campaign frames entrepreneurship a…</div>
+      <div class="competitor-card__tags">
+        <span class="competitor-card__tag">Índice do Varejo is a genuine authority moat — no competitor</span><span class="competitor-card__tag">Culture manifesto: 1,969 reactions, 756 reposts (highest in </span><span class="competitor-card__tag">Instagram production quality rivals Tier 1 CPG brands</span>
+      </div>
+    </div>
+    <div class="card competitor-card" data-competitor-id="asaas">
+      <div class="card__h">Asaas</div>
+      <div class="card__meta">Payments &amp; Collections Platform (SMB / MEI / freelancers)</div>
+      <div class="competitor-card__pos">B2B financial-operations platform for entrepreneurs. Mid-repositioning (March/April 2026 brand refresh) from functional/educational to brand-equity driven.</div>
+      <div class="competitor-card__tags">
+        <span class="competitor-card__tag">Radar Asaas newsletter: 42,556 subscribers, 16 editions — ca</span><span class="competitor-card__tag">Named employee career story format consistently outperforms </span><span class="competitor-card__tag">4× GPTW Brazil 2025 awards — strongest employer brand signal</span>
+      </div>
+    </div>
+    <div class="card competitor-card" data-competitor-id="cora">
+      <div class="card__h">Cora</div>
+      <div class="card__meta">B2B Neobank for PMEs (Conta PJ digital)</div>
+      <div class="competitor-card__pos">B2B neobank with mission to make financial services simple and accessible for PMEs. Strong creative equity (&#39;Corajosers&#39;, &#39;O mundo é de quem faz&#39;) but catastrop…</div>
+      <div class="competitor-card__tags">
+        <span class="competitor-card__tag">Brand voice is genuinely distinctive — &#39;Corajosers,&#39; &#39;O mund</span><span class="competitor-card__tag">When content publishes, it lands — manifesto video: 31 repos</span><span class="competitor-card__tag">Baccarelli CSR is a differentiated brand story no competitor</span>
+      </div>
+    </div>
+    <div class="card competitor-card" data-competitor-id="conta_simples">
+      <div class="card__h">Conta Simples</div>
+      <div class="card__meta">B2B Corporate Spend &amp; Cartões Inteligentes (CFOs / finance teams at startups + SMEs)</div>
+      <div class="competitor-card__pos">Pre-spend control vs. post-spend reconciliation. The sharpest B2B product narrative in Brazilian fintech — CFO problem statement is precise and immediately reco…</div>
+      <div class="competitor-card__tags">
+        <span class="competitor-card__tag">Sharpest B2B product narrative — pre-spend vs post-spend rec</span><span class="competitor-card__tag">Claude integration = most distinctive single content moment </span><span class="competitor-card__tag">Active founder amplification loop (Tognini + Gottschalk) — o</span>
+      </div>
+    </div></div>
+  <h2 class="section__h" style="font-size:24px;margin-top:48px">Cross-competitor insights</h2>
+    <div class="card">
+      <div class="card__meta">newsletter moat</div>
+      <div class="card__h" style="font-size:16px">Single most underrated competitive asymmetry: Nubank has 5.97M followers and zero LinkedIn newsletter subs; Asaas has 147K followers and 42,556. The contested moat for Dindix is the customer-facing newsletter (no one has built one well yet at scale).</div>
+      <table style="width:100%;border-collapse:collapse;margin-top:8px;font-size:14px"><tbody><tr><td style="padding:4px 8px;color:var(--lf-purple-300)">Asaas (Radar Asaas)</td><td style="padding:4px 8px;text-align:right">42556 subs</td><td style="padding:4px 8px;text-align:right;color:var(--lf-purple-300)">16 eds</td></tr><tr><td style="padding:4px 8px;color:var(--lf-purple-300)">Cora (Fala, Recruta!)</td><td style="padding:4px 8px;text-align:right">16169 subs</td><td style="padding:4px 8px;text-align:right;color:var(--lf-purple-300)">3 eds</td></tr><tr><td style="padding:4px 8px;color:var(--lf-purple-300)">Conta Simples (CS News)</td><td style="padding:4px 8px;text-align:right">9193 subs</td><td style="padding:4px 8px;text-align:right;color:var(--lf-purple-300)">2 eds</td></tr><tr><td style="padding:4px 8px;color:var(--lf-purple-300)">Nubank (NuHeadlines)</td><td style="padding:4px 8px;text-align:right">Active PT+EN subs</td><td style="padding:4px 8px;text-align:right;color:var(--lf-purple-300)">Many eds</td></tr><tr><td style="padding:4px 8px;color:var(--lf-purple-300)">Stone</td><td style="padding:4px 8px;text-align:right">0 subs</td><td style="padding:4px 8px;text-align:right;color:var(--lf-purple-300)">0 eds</td></tr></tbody></table>
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    <div class="card">
+      <div class="card__meta">founder visibility</div>
+      <div class="card__h" style="font-size:16px">60% of the competitive set has invisible founders. This is a clear, cheap, high-leverage opportunity for Dindix from day one.</div>
+      
+      <p style="margin-top:8px"><strong>High:</strong> Conta Simples (Tognini + Gottschalk active on personal profiles, amplified to brand), Nubank (Vélez referenced systematically, amplified from personal)</p>
+      <p><strong>Absent:</strong> Stone (Street + Pontes invisible), Asaas (Garcia Paes invisible), Cora (Senra by-proxy only)</p>
+      
+      
+      
+      
+      
+    </div>
+    <div class="card">
+      <div class="card__meta">ai positioning</div>
+      <div class="card__h" style="font-size:16px">First-mover positioning for AI-in-finance is essentially uncontested at the brand level in Brazilian fintech (only Conta Simples is publishing about it). Dindix has a 6-12 month window.</div>
+      
+      
+      
+      
+      <p style="margin-top:8px"><strong>Leader:</strong> Conta Simples — Claude integration April 29 2026</p>
+      
+      
+      
+    </div>
+    <div class="card">
+      <div class="card__meta">instagram repositioning trend</div>
+      <div class="card__h" style="font-size:16px">Three of five competitors are mid-Instagram-transition in Q2 2026. Dindix launching with a coherent Instagram from day one would skip the rebrand-pain phase.</div>
+      
+      
+      
+      <p style="margin-top:8px"><strong>Examples:</strong> Asaas (March/April 2026 brand refresh), Stone (May 2026 rebrand + 18-post feed reset), Cora (offline, mid-rebrand)</p>
+      
+      
+      
+      
+    </div>
+    <div class="card">
+      <div class="card__meta">brand platform maturity tiers</div>
+      
+      
+      
+      
+      
+      
+      <p><strong>Tier 1:</strong> Stone (Jeito Stone + 5 valores + published book + Green Angels operating model), Nubank (Faz valer + Day One + purple monoculture)</p>
+      <p><strong>Tier 2:</strong> Cora (Corajosers + Baccarelli; under-published), Conta Simples (sharp narrative; needs scale)</p>
+      <p><strong>Tier 3:</strong> Asaas (mid-refresh; two taglines active)</p>
+    </div>
+  <aside class="drawer" id="competitor-drawer">
+    <button class="drawer__close" id="drawer-close" aria-label="Close drawer">×</button>
+    <div id="drawer-body">
+    <div class="drawer-detail" id="comp-detail-nubank">
+      <div class="drawer__category">B2C Neobank (growing PJ via Nu Empresas)</div>
+      <h2 class="drawer__title">Nubank <span style="font-size:14px;color:var(--lf-purple-300)">· NYSE: NU</span></h2>
+      <div class="drawer__section"><h4>Positioning</h4><p>Mission-driven Latin American financial-inclusion bank scaling into a globally credible institution. &#39;It&#39;s always Day One.&#39;</p></div>
+      <div class="drawer__section"><h4>Scale</h4><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">customers</span><span>135M+</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin followers</span><span>5965601</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">instagram followers</span><span>3500000</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin associated members</span><span>11787</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin newsletter subscribers</span><span>Active (NuHeadlines PT+EN)</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin open roles</span><span>190</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">instagram posts</span><span>1184</span></div></div>
+      <div class="drawer__section"><h4>Tagline</h4><p><em>Challenging the status quo to create a new generation of financial services in Latin America. Join our revolution.</em></p></div>
+      <div class="drawer__section"><h4>Brand language</h4><div class="competitor-card__tags"><span class="competitor-card__tag">Faz valer</span><span class="competitor-card__tag">It&#39;s always Day One</span><span class="competitor-card__tag">#BuildingNu</span><span class="competitor-card__tag">descomplicar</span><span class="competitor-card__tag">Day One</span></div></div>
+      <div class="drawer__section"><h4>LinkedIn strategy</h4><p>IR credibility engine + recruiting funnel for engineering/data/design talent. Six-pillar editorial (financial performance, awards, AI/engineering, brand sponsorship, mission/inclusion, employer brand). 5-7 posts/week, bilingual PT+EN.</p></div>
+      <div class="drawer__section"><h4>Instagram strategy</h4><p>Mass-market emotional brand-building for Brazilian consumers. Zero acquisition CTAs in bio — won the growth game, now defending trust. Single highlight (&#39;Segurança&#39;). PT-only, ~4-6 posts/week.</p></div>
+      <div class="drawer__section"><h4>Executive visibility</h4><p>Institutional — David Vélez referenced ~7 times in sample but never posts under corporate handle. Personal-profile amplification for major moments. Other named: Cristina Junqueira, Carl Rivera (CPO), Ethan Eismann (CDO), Roberto Campos Neto (Vice Chair).</p></div>
+      <div class="drawer__section"><h4>Newsletter</h4><p><strong>name:</strong> NuHeadlines</p><p><strong>languages:</strong> PT + EN</p><p><strong>cadence:</strong> Monthly</p><p><strong>role:</strong> Owned-audience anchor; IR-linked</p></div>
+      <div class="drawer__section"><h4>Strengths</h4><ul><li>Largest financial-services LinkedIn audience in Brazil — 40% ahead of Itaú</li><li>Verified, fully built-out page using every premium LinkedIn feature</li><li>NuHeadlines = owned subscribed audience inside LinkedIn</li><li>Disciplined bilingual cadence (PT + EN)</li><li>Two channels, completely consistent brand system (purple + Faz valer / Day One)</li></ul></div>
+      <div class="drawer__section"><h4>Weaknesses</h4><ul><li>CEO doesn&#39;t post from corporate handle — leaves authenticity on the table</li><li>EN content underperforms PT by 30-50% on reactions</li><li>End-customer voice largely absent — Life tab is corporate-heavy</li><li>Pinned milestone posts function as unmanaged customer support queue (4,714 comments on 112M post)</li><li>Subsidiary pages (Nu México, Nu Colombia) under-utilized</li></ul></div>
+      <div class="drawer__section"><h4>Key differentiator</h4><p>The most coherent brand-system-across-channels in the entire competitive set. Same purple, same mantras, two completely different registers without confusion.</p></div>
+      <div class="drawer__section"><h4 style="color:var(--lf-lime)">Implications for Dindix</h4><ul><li>Bilingual PT+EN is table stakes if international/investor surface matters</li><li>Newsletter inside LinkedIn is a moat play — Nubank has scale but Asaas wins on this metric</li><li>Don&#39;t over-invest in sponsorships — they peak engagement but can reframe a &#39;banking for everyone&#39; brand as luxury</li></ul></div>
+      <div class="drawer__section"><h4>Full channel report</h4><iframe class="drawer__embed" src="/sources/nubank-mega-report.html"></iframe></div>
+    </div>
+    <div class="drawer-detail" id="comp-detail-stone">
+      <div class="drawer__category">Payments &amp; Acquiring (Brazil-domestic)</div>
+      <h2 class="drawer__title">Stone Co. <span style="font-size:14px;color:var(--lf-purple-300)">· NYSE: STNE</span></h2>
+      <div class="drawer__section"><h4>Positioning</h4><p>&#39;O banco pra quem empreende.&#39; Merchant-tribe identity, cinematic SMB storytelling. Mid-rebrand (May 2026) — &#39;Nasceu pra isso&#39; campaign frames entrepreneurship as innate identity.</p></div>
+      <div class="drawer__section"><h4>Scale</h4><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">employees claimed</span><span>10,000+</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin followers</span><span>2471379</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">instagram followers</span><span>631000</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin associated members</span><span>13875</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin open roles</span><span>421</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">new hires april 2026</span><span>1381</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">instagram posts visible</span><span>18</span></div></div>
+      <div class="drawer__section"><h4>Tagline</h4><p><em>Pra quem empreende.</em></p></div>
+      <div class="drawer__section"><h4>Brand language</h4><div class="competitor-card__tags"><span class="competitor-card__tag">Pra quem empreende</span><span class="competitor-card__tag">Nasceu pra isso</span><span class="competitor-card__tag">Cabeça de dono</span><span class="competitor-card__tag">O cliente é a razão</span><span class="competitor-card__tag">Modo Stone</span><span class="competitor-card__tag">Bota pra girar</span><span class="competitor-card__tag">Jeito Stone (5 valores)</span><span class="competitor-card__tag">burrocracia</span></div></div>
+      <div class="drawer__section"><h4>LinkedIn strategy</h4><p>Domestic brand + employer channel — NOT an IR tool despite NYSE listing. 100% PT. 1-2 posts/week (underpowered for 2.47M followers). Índice do Varejo monthly retail data is the proprietary authority asset.</p></div>
+      <div class="drawer__section"><h4>Instagram strategy</h4><p>Relaunched May 2026 with full brand identity refresh. 18 posts on 631K followers = deliberate feed reset. CPG-grade production quality. Reels-dominant (89%). Merchant origin stories as anchor content. UTM-tagged bio link.</p></div>
+      <div class="drawer__section"><h4>Executive visibility</h4><p>Founders entirely invisible. André Street and Eduardo Pontes do not appear in any visible LinkedIn post from the company page. Brand ambassadors are external entrepreneurs, not Stone leadership. Zero founder-to-brand flywheel.</p></div>
+      <div class="drawer__section"><h4>Newsletter</h4><p><strong>name:</strong> </p><p><strong>subscribers:</strong> 0</p><p><strong>note:</strong> No newsletter — significant gap given 2.47M follower base</p></div>
+      <div class="drawer__section"><h4>Strengths</h4><ul><li>Índice do Varejo is a genuine authority moat — no competitor equivalent</li><li>Culture manifesto: 1,969 reactions, 756 reposts (highest in set)</li><li>Instagram production quality rivals Tier 1 CPG brands</li><li>Green visual system perfectly consistent across both channels</li><li>Brand-platform maturity Tier 1 — fully codified</li></ul></div>
+      <div class="drawer__section"><h4>Weaknesses</h4><ul><li>LinkedIn industry misclassified as &#39;IT Services&#39; — algorithmic penalty</li><li>Zero newsletter — owned audience on LinkedIn is zero</li><li>Founders entirely invisible on both channels</li><li>No investor/IR communication despite NYSE listing</li><li>LinkedIn cadence (1-2/week) underpowered for 2.47M followers</li><li>−31% 6-month headcount signal on Insights unexplained</li></ul></div>
+      <div class="drawer__section"><h4>Key differentiator</h4><p>Codified culture system (&#39;Jeito Stone&#39; + 5 valores + published book) and the Green Angels door-to-door salesforce — true merchant-tribe operating model, not just messaging.</p></div>
+      <div class="drawer__section"><h4 style="color:var(--lf-lime)">Implications for Dindix</h4><ul><li>Codifying internal culture into named, durable assets (a &#39;Jeito Dindix&#39;) compounds for years</li><li>A proprietary monthly data report (like Índice do Varejo) is a low-cost, high-authority play</li><li>Don&#39;t make Stone&#39;s founder-invisibility mistake — activate founders early</li></ul></div>
+      <div class="drawer__section"><h4>Full channel report</h4><iframe class="drawer__embed" src="/sources/stone-channel-report.html"></iframe></div>
+    </div>
+    <div class="drawer-detail" id="comp-detail-asaas">
+      <div class="drawer__category">Payments &amp; Collections Platform (SMB / MEI / freelancers)</div>
+      <h2 class="drawer__title">Asaas</h2>
+      <div class="drawer__section"><h4>Positioning</h4><p>B2B financial-operations platform for entrepreneurs. Mid-repositioning (March/April 2026 brand refresh) from functional/educational to brand-equity driven.</p></div>
+      <div class="drawer__section"><h4>Scale</h4><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin followers</span><span>147000</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">instagram followers</span><span>57200</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin newsletter subscribers</span><span>42556</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin newsletter editions</span><span>16</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin associated members</span><span>1364</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin open roles</span><span>26</span></div></div>
+      <div class="drawer__section"><h4>Tagline</h4><p><em>Simplificamos o recebimento de cobranças para pessoa física, MEIs e grandes empresas.</em></p></div>
+      <div class="drawer__section"><h4>Brand language</h4><div class="competitor-card__tags"><span class="competitor-card__tag">Sua empresa lá em cima</span><span class="competitor-card__tag">Da gestão à evolução</span><span class="competitor-card__tag">Aceita Px?</span><span class="competitor-card__tag">Plataforma Financeira e Operacional</span><span class="competitor-card__tag">Asaas Connect</span></div></div>
+      <div class="drawer__section"><h4>LinkedIn strategy</h4><p>Talent pipeline + entrepreneur thought leadership via newsletter. 3-4 posts/week. Employer brand ~35% + employee career stories ~25% dominate. Products tab and Events tab active (only brand with both).</p></div>
+      <div class="drawer__section"><h4>Instagram strategy</h4><p>Mid-repositioning to brand-equity. Reels 55%. Carousel 30%. Brand campaign Reels (~1.8K likes) get 34x the engagement of product explainers (~53 likes) — channel is telling them where their equity lives.</p></div>
+      <div class="drawer__section"><h4>Executive visibility</h4><p>CEO Garcia Paes: completely invisible. No posts by or featuring the CEO or any C-suite member visible. Employee spotlights name individual contributors (Pamella, Renato, Amanda, Érica, Helena) but no leadership anchor. Most significant structural gap.</p></div>
+      <div class="drawer__section"><h4>Newsletter</h4><p><strong>name:</strong> Radar Asaas</p><p><strong>subscribers:</strong> 42556</p><p><strong>editions:</strong> 16</p><p><strong>cadence:</strong> Monthly</p><p><strong>role:</strong> ★ Most distinctive asset in Brazilian fintech LinkedIn — category leader by significant margin</p></div>
+      <div class="drawer__section"><h4>Strengths</h4><ul><li>Radar Asaas newsletter: 42,556 subscribers, 16 editions — category-leading owned audience (Nubank has zero LinkedIn newsletter subs)</li><li>Named employee career story format consistently outperforms all other content</li><li>4× GPTW Brazil 2025 awards — strongest employer brand signals</li><li>Products tab + Events tab active on LinkedIn (only brand with both)</li><li>Remote First attracts talent nationally despite Joinville HQ</li></ul></div>
+      <div class="drawer__section"><h4>Weaknesses</h4><ul><li>CEO and C-suite completely invisible on both channels</li><li>Zero developer/API content despite SaaS platform positioning</li><li>No Life tab on LinkedIn</li><li>Instagram: only 2 highlights for 1,122-post brand — massive curation gap</li><li>Two simultaneous taglines — brand messaging not consolidated</li><li>IPO readiness signal in job descriptions has no corresponding narrative on either channel</li></ul></div>
+      <div class="drawer__section"><h4>Key differentiator</h4><p>Radar Asaas newsletter — 42.5K subscribers is more than 4x the next-largest competitor newsletter (Cora at 16K) and Nubank/Stone have zero. This is the single most underrated competitive asymmetry in the dataset.</p></div>
+      <div class="drawer__section"><h4 style="color:var(--lf-lime)">Implications for Dindix</h4><ul><li>A LinkedIn newsletter is a contested but achievable moat — start one early, even with small scale</li><li>Named employee career stories outperform everything else organically — bake this into editorial calendar from day one</li><li>Don&#39;t bury an IPO/funding narrative if it&#39;s coming — build the audience infrastructure quietly in advance</li></ul></div>
+      <div class="drawer__section"><h4>Full channel report</h4><iframe class="drawer__embed" src="/sources/asaas-channel-report.html"></iframe></div>
+    </div>
+    <div class="drawer-detail" id="comp-detail-cora">
+      <div class="drawer__category">B2B Neobank for PMEs (Conta PJ digital)</div>
+      <h2 class="drawer__title">Cora</h2>
+      <div class="drawer__section"><h4>Positioning</h4><p>B2B neobank with mission to make financial services simple and accessible for PMEs. Strong creative equity (&#39;Corajosers&#39;, &#39;O mundo é de quem faz&#39;) but catastrophically low publishing cadence.</p></div>
+      <div class="drawer__section"><h4>Scale</h4><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin followers</span><span>91000</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">instagram status</span><span>OFFLINE — mid-rebrand or operational gap (25 May 2026)</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin newsletter subscribers</span><span>16169</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin newsletter editions</span><span>3</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin associated members</span><span>618</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin open roles</span><span>7</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">instagram followers</span><span>0</span></div></div>
+      <div class="drawer__section"><h4>Tagline</h4><p><em>Construímos serviços financeiros simples e acessíveis para as PMEs brasileiras.</em></p></div>
+      <div class="drawer__section"><h4>Brand language</h4><div class="competitor-card__tags"><span class="competitor-card__tag">Corajosers</span><span class="competitor-card__tag">O mundo é de quem faz</span><span class="competitor-card__tag">Por trás do CNPJ</span><span class="competitor-card__tag">Coragem</span><span class="competitor-card__tag">Parceiro</span><span class="competitor-card__tag">Bora que é só o começo!</span><span class="competitor-card__tag">Retratos de um Brasil que não para</span></div></div>
+      <div class="drawer__section"><h4>LinkedIn strategy</h4><p>Hybrid employer brand + credibility — ~40% talent / ~35% SMB customer brand. Bio URL points to careers page (not product homepage), confirming current priority is recruiting. ~1-2 posts/MONTH — critical gap.</p></div>
+      <div class="drawer__section"><h4>Instagram strategy</h4><p>Offline. Documented as a strategic data point, not an audit gap. Brand is invisible in the channel where SMB customers spend most time.</p></div>
+      <div class="drawer__section"><h4>Executive visibility</h4><p>Igor Senra (CEO &amp; Co-founder) present by proxy — quoted, named as podcast host (Fala, PJ!), in event photos — but does not post from corporate handle. Leo (CPO &amp; Co-founder) mentioned in About only. No founder-to-brand flywheel.</p></div>
+      <div class="drawer__section"><h4>Newsletter</h4><p><strong>name:</strong> Fala, Recruta!</p><p><strong>subscribers:</strong> 16169</p><p><strong>editions:</strong> 3</p><p><strong>cadence:</strong> Monthly intended</p><p><strong>role:</strong> Talent-only — no brand or product newsletter for SMB customers or investors</p></div>
+      <div class="drawer__section"><h4>Strengths</h4><ul><li>Brand voice is genuinely distinctive — &#39;Corajosers,&#39; &#39;O mundo é de quem faz&#39;, &#39;Por trás do CNPJ&#39;</li><li>When content publishes, it lands — manifesto video: 31 reposts / 114 reactions (highest repost ratio in set)</li><li>Baccarelli CSR is a differentiated brand story no competitor has</li><li>91K LinkedIn followers — respectable for a 6-year-old B2B neobank</li><li>Visual system (pink/coral) coherent and consistent</li></ul></div>
+      <div class="drawer__section"><h4>Weaknesses</h4><ul><li>LinkedIn cadence catastrophically low: ~1-2 posts/month vs competitors at 3-7/week</li><li>Instagram entirely offline — invisible where SMB customers spend most time</li><li>Bio URL links to careers page, not product homepage</li><li>Newsletter is talent-only — no brand or product newsletter for SMB customers</li><li>Product content: only ~5% of visible feed — almost no customer-facing education</li><li>Founder Igor Senra present by proxy only — no personal-profile amplification</li></ul></div>
+      <div class="drawer__section"><h4>Key differentiator</h4><p>Creative equity vastly exceeds channel output. The gap between brand quality and publishing frequency is the most striking in the competitive set.</p></div>
+      <div class="drawer__section"><h4 style="color:var(--lf-lime)">Implications for Dindix</h4><ul><li>Strong brand voice without consistent cadence = decaying asset; build the publishing engine alongside the creative work</li><li>A separate product/customer newsletter (distinct from talent newsletter) is a clear gap to exploit</li><li>Baccarelli-style long-term CSR partnerships build deeper differentiation than short campaigns</li></ul></div>
+      <div class="drawer__section"><h4>Full channel report</h4><iframe class="drawer__embed" src="/sources/cora-channel-report.html"></iframe></div>
+    </div>
+    <div class="drawer-detail" id="comp-detail-conta_simples">
+      <div class="drawer__category">B2B Corporate Spend &amp; Cartões Inteligentes (CFOs / finance teams at startups + SMEs)</div>
+      <h2 class="drawer__title">Conta Simples</h2>
+      <div class="drawer__section"><h4>Positioning</h4><p>Pre-spend control vs. post-spend reconciliation. The sharpest B2B product narrative in Brazilian fintech — CFO problem statement is precise and immediately recognizable.</p></div>
+      <div class="drawer__section"><h4>Scale</h4><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin followers</span><span>61438</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">instagram followers</span><span>72200</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin newsletter subscribers</span><span>9193</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin newsletter editions</span><span>2</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin associated members</span><span>470</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">linkedin open roles</span><span>4</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">new hires april 2026</span><span>106</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">headcount 6mo growth pct</span><span>29</span></div><div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(195,171,255,0.08)"><span style="color:var(--lf-purple-300)">headcount 12mo growth pct</span><span>35</span></div></div>
+      <div class="drawer__section"><h4>Tagline</h4><p><em>Faça Simples. Conta Simples.</em></p></div>
+      <div class="drawer__section"><h4>Brand language</h4><div class="competitor-card__tags"><span class="competitor-card__tag">Faça Simples</span><span class="competitor-card__tag">Cartões Inteligentes</span><span class="competitor-card__tag">Controle antes do gasto acontecer</span><span class="competitor-card__tag">Simplers</span><span class="competitor-card__tag">O financeiro da sua empresa</span><span class="competitor-card__tag">A nova era chegou. Simples.</span></div></div>
+      <div class="drawer__section"><h4>LinkedIn strategy</h4><p>Product-awareness and demand-generation for CFOs. UTM-tagged bio link (utm_source=linkedin) → contasimples.com/cartoes-inteligentes. Only brand with explicit pipeline measurement. 3-5 posts/week — best cadence relative to follower count.</p></div>
+      <div class="drawer__section"><h4>Instagram strategy</h4><p>B2B demand-gen channel built inside a consumer-native format — rare in Brazilian fintech. Newsjacking format (real corporate expense scandals as object lessons) = most efficient organic B2B mechanic in set. Named-CFO testimonials on camera. UTM-tagged bio link.</p></div>
+      <div class="drawer__section"><h4>Executive visibility</h4><p>★ Best executive amplification strategy in competitive set. Rodrigo Tognini (CEO) and Ricardo Gottschalk (VP, YC S20) both active on personal profiles, feeding back into brand channel. Only brand besides Nubank doing this intentionally. Conrado Tourinho (CMO), Pedro Maris (Financial Director) also surface.</p></div>
+      <div class="drawer__section"><h4>Newsletter</h4><p><strong>name:</strong> Conta Simples News</p><p><strong>subscribers:</strong> 9193</p><p><strong>editions:</strong> 2</p><p><strong>cadence:</strong> Monthly intended</p><p><strong>role:</strong> Critically underdeveloped — opted-in audience receiving almost nothing</p></div>
+      <div class="drawer__section"><h4>Strengths</h4><ul><li>Sharpest B2B product narrative — pre-spend vs post-spend reconciliation</li><li>Claude integration = most distinctive single content moment in entire dataset</li><li>Active founder amplification loop (Tognini + Gottschalk) — only brand besides Nubank</li><li>Newsjacking format = most effective organic B2B demand-gen in set</li><li>Named-CFO testimonials on Instagram (unique social proof format)</li><li>UTM-tagged bio links on both channels — pipeline measurement active</li><li>3-5 LinkedIn posts/week — best cadence relative to follower count</li></ul></div>
+      <div class="drawer__section"><h4>Weaknesses</h4><ul><li>Newsletter critically underdeveloped: 9,193 subscribers, 2 editions</li><li>No Life tab on LinkedIn</li><li>No product walkthrough highlight on Instagram</li><li>Zero English-language content despite Global Account launch</li><li>61K LinkedIn followers — structural ceiling on organic reach</li></ul></div>
+      <div class="drawer__section"><h4>Key differentiator</h4><p>Punches significantly above its 61K follower scale. The product narrative is sharper and more actionable than anything Nubank produces for the SMB/CFO segment. Genuinely B2B demand-gen on Instagram — rare.</p></div>
+      <div class="drawer__section"><h4 style="color:var(--lf-lime)">Implications for Dindix</h4><ul><li>Sharp ICP-specific product framing beats scale — Conta Simples wins narrative against Nubank at 100x smaller scale</li><li>AI-in-finance positioning has first-mover space available right now</li><li>Newsjacking real industry scandals is high-ROI; Dindix can adapt this for the IP/payments space</li><li>Founder amplification on personal profiles compounds disproportionately</li></ul></div>
+      <div class="drawer__section"><h4>Full channel report</h4><iframe class="drawer__embed" src="/sources/conta-simples-channel-report.html"></iframe></div>
+    </div></div>
+  </aside>
 </section>
 
 <section class="section" data-section="brand" id="section-brand">
   <h1 class="section__h">Brand</h1>
-  <p class="section__sub">Identity, voice, visual direction.</p>
-  <div class="card"><p>Coming soon — data ingest pending.</p></div>
+  <p class="section__sub">Uma Conta PJ. Considerada. — <em>Not a tagline. A standard. The single idea every product decision, copy line, and design choice must earn.</em></p>
+
+  <div class="grid grid--2">
+    <div class="card">
+      <div class="card__h">Identity</div>
+      <p><strong>Mission:</strong> Make a Conta PJ that a Brazilian finance team would choose to keep open.</p>
+      <p style="margin-top:8px"><strong>Vision:</strong> A Brazilian business landscape where financial operations are treated as a craft — and the tools reflect that.</p>
+      <p style="margin-top:8px"><strong>Promise:</strong> Pix, TED, boletos, and the day-to-day movement of money, in one well-considered account.</p>
+      <p style="margin-top:8px"><strong>Tagline (launch):</strong> Conta PJ, made with taste.</p>
+      <p style="margin-top:8px"><strong>Archetype:</strong> Specialist-challenger. Peer relationship by shared craft.</p>
+    </div>
+    <div class="card">
+      <div class="card__h">Personality</div>
+      <p>30s Brazilian finance specialist. Trained internationally, returned with taste. Reads Piauí and Valor in the same week. Doesn&#39;t pitch. Makes one precise observation and lets the room come to them.</p>
+      <p style="margin-top:12px"><strong>Tensions:</strong></p>
+      <ul><li>Confidence without theatre</li><li>Modernity without trendiness</li><li>Sharpness without aggression</li><li>Wit without performance</li></ul>
+      <p style="margin-top:8px"><strong>Tone:</strong> Piauí register, not advertising Portuguese. The brand speaks as a practitioner to a practitioner — never as a brand speaking down to a customer.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <div class="card__h">Values</div>
+    <div class="grid grid--3">
+      
+        <div>
+          <div style="color:var(--lf-lime);font-weight:600">Bem feito</div>
+          <p style="font-size:14px;color:var(--lf-purple-300)">Every detail is a decision.</p>
+        </div>
+        <div>
+          <div style="color:var(--lf-lime);font-weight:600">Clareza, não simplicidade</div>
+          <p style="font-size:14px;color:var(--lf-purple-300)">Names things accurately.</p>
+        </div>
+        <div>
+          <div style="color:var(--lf-lime);font-weight:600">Brasileira, sem performance</div>
+          <p style="font-size:14px;color:var(--lf-purple-300)">Brazilian by substance.</p>
+        </div>
+        <div>
+          <div style="color:var(--lf-lime);font-weight:600">Discrição como força</div>
+          <p style="font-size:14px;color:var(--lf-purple-300)">The work carries the argument.</p>
+        </div>
+        <div>
+          <div style="color:var(--lf-lime);font-weight:600">Crescer por profundidade</div>
+          <p style="font-size:14px;color:var(--lf-purple-300)">New products, same character.</p>
+        </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <div class="card__h">Visual identity</div>
+    <p><strong>Display:</strong> Nunito Sans · <strong>Body:</strong> Nunito Sans</p>
+    <p style="margin-top:12px"><strong>Primary colors:</strong></p>
+    <div style="display:flex;gap:16px;margin-top:8px;flex-wrap:wrap">
+      
+        <div style="display:flex;align-items:center;gap:8px">
+          <div style="width:32px;height:32px;background:#F8F8F3;border-radius:6px;border:1px solid rgba(195,171,255,0.20)"></div>
+          <div><div style="font-weight:600">Off White</div><div style="font-size:11px;color:var(--lf-purple-300)">#F8F8F3</div></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <div style="width:32px;height:32px;background:#212121;border-radius:6px;border:1px solid rgba(195,171,255,0.20)"></div>
+          <div><div style="font-weight:600">Graphite</div><div style="font-size:11px;color:var(--lf-purple-300)">#212121</div></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <div style="width:32px;height:32px;background:#002DD1;border-radius:6px;border:1px solid rgba(195,171,255,0.20)"></div>
+          <div><div style="font-weight:600">Blue</div><div style="font-size:11px;color:var(--lf-purple-300)">#002DD1</div></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <div style="width:32px;height:32px;background:#00F9FF;border-radius:6px;border:1px solid rgba(195,171,255,0.20)"></div>
+          <div><div style="font-weight:600">Cyan</div><div style="font-size:11px;color:var(--lf-purple-300)">#00F9FF</div></div>
+        </div>
+    </div>
+    <p style="margin-top:16px"><strong>Logo concept:</strong> A symbol built from the combination of the letter &#39;D&#39; and an abstract reference to the Brazilian flag.</p>
+  </div>
+
+  <div class="grid grid--2" style="margin-top:16px">
+    <div class="card">
+      <div class="card__h">No-go list</div>
+      <ul><li>No samba / empreendedor mythology</li><li>No celebrity / influencers</li><li>No simplifica / descomplica / voar</li><li>No emojis, ever</li></ul>
+    </div>
+    <div class="card">
+      <div class="card__h">Cultural reference stack</div>
+      <p><strong style="text-transform:uppercase;letter-spacing:0.1em;font-size:12px;color:var(--lf-lime)">spine:</strong> Carhartt WIP</p><p><strong style="text-transform:uppercase;letter-spacing:0.1em;font-size:12px;color:var(--lf-lime)">brain:</strong> A24 / Mubi</p><p><strong style="text-transform:uppercase;letter-spacing:0.1em;font-size:12px;color:var(--lf-lime)">skin:</strong> Aesop</p><p><strong style="text-transform:uppercase;letter-spacing:0.1em;font-size:12px;color:var(--lf-lime)">cool:</strong> Off-White</p><p><strong style="text-transform:uppercase;letter-spacing:0.1em;font-size:12px;color:var(--lf-lime)">roots:</strong> Osklen / Granado</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <div class="card__h">Growth arc</div>
+    <p><strong>Year 1:</strong> <em>This is what a Conta PJ should feel like.</em></p><p><strong>Year 3:</strong> <em>This is what financial operations should feel like.</em></p><p><strong>Year 5:</strong> <em>This is what business infrastructure should feel like.</em></p>
+  </div>
+
+  
+    <div class="card" style="margin-top:16px">
+      <div class="card__h">Brand Platform — Three Views (Unilever Key + Brand Platform + Golden Circle)</div>
+      <iframe src="/sources/dindix_brand_platform_three_views.html" style="width:100%;height:70vh;border:0;border-radius:8px;background:white;margin-top:8px"></iframe>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <div class="card__h">Brand Foundation — Unified Print</div>
+      <iframe src="/sources/dindix_brand_unified_print.html" style="width:100%;height:70vh;border:0;border-radius:8px;background:white;margin-top:8px"></iframe>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <div class="card__h">Photo Direction v3</div>
+      <iframe src="/sources/dindix_photo_direction_v3.html" style="width:100%;height:70vh;border:0;border-radius:8px;background:white;margin-top:8px"></iframe>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <div class="card__h">Competitive Brand Report v3</div>
+      <iframe src="/sources/dindix_competitive_brand_report_v3.html" style="width:100%;height:70vh;border:0;border-radius:8px;background:white;margin-top:8px"></iframe>
+    </div>
+
+  <p style="margin-top:16px"><a href="(Local file: sources/Dindix Landing Page (Internal).fig — 5.2MB Figma file; open in Figma desktop)" style="color:var(--lf-lime)">(Local file: sources/Dindix Landing Page (Internal).fig — 5.2MB Figma file; open in Figma desktop)</a></p>
 </section>
 
 <section class="section" data-section="gtm" id="section-gtm">
   <h1 class="section__h">GTM Plans</h1>
-  <p class="section__sub">Phased launch strategy and channels.</p>
-  <div class="card"><p>Coming soon — data ingest pending.</p></div>
+  <p class="section__sub">The &#39;Dindix_GTM_Plan_LaFinteca.pdf&#39; is operationally a Launch Sequence + Comms Plan, not a marketing-funnel GTM in the classic Tier1/Tier2/Tier3 phasing sense. It maps the two production milestones and the customer-journey comms deliverables required at each one. Structured below to reflect the actual document.</p>
+
+  <div class="grid grid--2">
+    
+      <div class="card">
+        <div class="card__meta">m1-soft-launch · 2026-06-29</div>
+        <div class="card__h">Milestone 1 — Soft Launch under LaFinteca</div>
+        <p><strong>Domain:</strong> www.la-finteca.com</p>
+        <p><strong>Look &amp; feel:</strong> LaFinteca</p>
+        <p style="margin-top:8px"><strong>Features:</strong></p>
+        <ul><li>Login / Onboarding</li><li>Extrato (Balance)</li><li>TED</li><li>Receipts</li></ul>
+      </div>
+      <div class="card">
+        <div class="card__meta">m2-dindix-launch · 2026-12 (TBC)</div>
+        <div class="card__h">Milestone 2 — Dindix Brand Launch</div>
+        <p><strong>Domain:</strong> www.dindix.com.br</p>
+        <p><strong>Look &amp; feel:</strong> Dindix</p>
+        <p style="margin-top:8px"><strong>Features:</strong></p>
+        <ul><li>+ Pix (added to M1 feature set)</li></ul>
+      </div>
+  </div>
+
+  
+    <div class="card" style="margin-top:16px">
+      <div class="card__h">Client Area — Login</div>
+      <table style="width:100%;border-collapse:collapse;margin-top:8px;font-size:14px">
+        <thead><tr>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Journey</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Deliverable</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">M1 (LaFinteca)</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">M2 (Dindix)</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">First access</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px">E-mail Authentication, E-mail validation, SMS device validation, PDF Terms &amp; Conditions, PDF Privacy Policy, E-mail Forgot login</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+          </tr><tr>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">SMS device authentication</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px">SMS device validation</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+          </tr><tr>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Accepting terms and policies</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px">Terms &amp; Conditions, Privacy Policy</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Nice to have</td>
+          </tr><tr>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Forgot login</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px">E-mail Forgot login</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Nice to have</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <div class="card__h">Client Area — Onboarding PJ &amp; Extrato</div>
+      <table style="width:100%;border-collapse:collapse;margin-top:8px;font-size:14px">
+        <thead><tr>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Journey</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Deliverable</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">M1 (LaFinteca)</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">M2 (Dindix)</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Onboarding PJ — Cadastro finalizado</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px">E-mail account registration complete, E-mail account successfully created, Terms &amp; Conditions (text), Privacy Policy (text)</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+          </tr><tr>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Extrato — Terms, conditions, privacy policy</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px">Terms &amp; Conditions, Privacy Policy</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Nice to have</td>
+          </tr><tr>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Extrato — View transaction receipt</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px">PDF Transaction receipt, PDF Balance history extraction</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <div class="card__h">External — First Contact &amp; Social Media</div>
+      <table style="width:100%;border-collapse:collapse;margin-top:8px;font-size:14px">
+        <thead><tr>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Journey</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Deliverable</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">M1 (LaFinteca)</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">M2 (Dindix)</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">First Contact — Website / FAQ</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px">Product Spec TED, Product Spec PJ Account, FAQ, LaFinteca articles, Publications in media (+ Product Spec PIX at M2)</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+          </tr><tr>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Social Media — Search for news, Instagram, LinkedIn</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px">Comms for Instagram, Comms for LinkedIn</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Nice to have</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Nice to have</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <div class="card__h">External — Customer Support</div>
+      <table style="width:100%;border-collapse:collapse;margin-top:8px;font-size:14px">
+        <thead><tr>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Journey</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Deliverable</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">M1 (LaFinteca)</th>
+          <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">M2 (Dindix)</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Contestar Transação</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px">Script contestar transação, WhatsApp(?)</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Must have</td>
+          </tr><tr>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">General Support</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px">Script SAC, Script Ouvidoria, Prompts Twilio</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Nice to have</td>
+            <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05)">Nice to have</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  <div class="card" style="margin-top:16px"><div class="card__h">Key user flows</div><p><strong>TED:</strong> <span style="color:var(--lf-purple-300)">Transferir → Para quem → Quanto → Confirmação → Transferência concluída → Comprovante</span></p><p><strong>EXTRATO:</strong> <span style="color:var(--lf-purple-300)">Início → Exportar extrato</span></p><p><strong>LOGIN:</strong> <span style="color:var(--lf-purple-300)">First access → Device Authentication</span></p><p><strong>ONBOARDING:</strong> <span style="color:var(--lf-purple-300)">Escolhe tipo de conta → Preenche CNPJ e celular → Autenticação → Informa Dados Empresa, Sócios, Procurador → Confirmação de dados → Criação de senha → Cadastro finalizado</span></p><p><strong>COMPROVANTES:</strong> <span style="color:var(--lf-purple-300)">Início → Comprovantes</span></p></div>
+
+  <div class="card" style="margin-top:16px;border-color:rgba(191,254,67,0.30)"><div class="card__h" style="color:var(--lf-lime)">Gaps &amp; open questions</div><ul><li>Marketing-funnel GTM (awareness → consideration → conversion) is not in the current document — only product launch comms</li><li>M2 date is marked &#39;December?&#39; — not finalized</li><li>Social media is Nice-to-have at both milestones — paid acquisition strategy not defined</li><li>No competitive launch positioning vs. Cora/Asaas/Conta Simples mentioned</li><li>WhatsApp support flagged with &#39;??&#39; — channel ownership undecided</li></ul></div>
 </section>
 
 <section class="section" data-section="product" id="section-product">
   <h1 class="section__h">Product Specs</h1>
-  <p class="section__sub">Synced from Confluence (Dindix PJ Product Specs).</p>
-  <div class="card"><p>Coming soon — data ingest pending.</p></div>
+  <p class="section__sub">Synced 2026-05-25 from <a href="https://lafinteca.atlassian.net/wiki/spaces/PL/pages/631635969/Dindix+PJ+Product+Specs" target="_blank" style="color:var(--lf-lime)">Dindix PJ: Product Specs</a> · Pulled from Atlassian MCP. Page contains 14 sections with mixed maturity — Context, Customer Profile, Opportunities tree, NOW/Next/Later vision are populated; Value Proposition canvas contains placeholder text (sdfd, dsds), Prioritization Criteria and Success Metrics are empty. Document is actively work-in-progress.</p>
+  
+    <div class="card">
+      <div class="card__meta">H0 · populated</div>
+      <div class="card__h">(intro)</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p>Purpose of the document</p>
+<p>• Have a clear vision of what problems and clients are we targeting</p>
+<p>• Understand major features for now, next and later for our app and clients based on needs and effort</p>
+<p>Contributors:     Useful Docs: Market research (screenshots):  :MB Labs Prototype:   Status:</p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H2 · populated</div>
+      <div class="card__h">Context</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p>The licence to operate as a IP-MEI allows companies to offer financial services. To offer them, it’s required to integrate to specific BACEN systems. To guarantee we can have a functional product within 6 months, so we dont loose the license, we decided to integrate to the TED system, due to its low effort. This integration allows LF to operate TED, manage account balance and top it up. Later, once we connect to other BACEN systems, we will be able to offer Pix and other services.</p>
+<p>MBLabs offered us a white label structure containing blocks of features that can be flagged in or out of the project. LaFinteca hired the Account, Profile, Onboarding, TED and Pix modules for the MVP: figma.</p>
+<p>Goals &gt; Problem &gt; Method</p>
+<p>• Goal 1: Have a clear vision of what problems and clients are we targetingProblem: who is our target? what are those companies profiles and behavior look like? what is valuable to them? what are they problems?Method: Research &gt; 1. Customer Profile</p>
+<p>• Goal 2: Understand major features for now, next and later for our app and clients based on needs and effortwhat feature can we actually built with our license? what will be the MVP and based on what criteria it will evolve to new features?Method: Customer Profile &gt; 2. Value Proposition Canvas &gt; 3. Opportunities Tree + Prioritization Criteria &gt; 4. Product vision: Now Next Later</p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H2 · populated</div>
+      <div class="card__h">1. Customer Profile</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p>• [needs] What are those customers needs and pains? what are their JTBD/Use cases?</p>
+<p>• how are they attended so far in Brasil?</p>
+<p>MEI/Individual</p>
+<p>Small and Medium Companies</p>
+<p>High Risk Merchants</p>
+<p>• [solutions in the market] Cuales son servicios que ofrecen para B2B: seguros, microcréditosdito, dan credito de PJ? Pago de nominas, tarjetas, etc</p>
+<p>• [competitors] Cuales son los competidores and how do they do?</p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H2 · placeholder</div>
+      <div class="card__h">2. Value Proposition</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p>MEI/Individuals</p>
+<p>Revenue:</p>
+<p>Customer Jobs</p>
+<p>sdfd</p>
+<p>sddfds</p>
+<p>sdfdf</p>
+<p>sddfsfds</p>
+<p>sdfdfsf</p>
+<p>Pains</p>
+<p>dsds</p>
+<p>Gains</p>
+<p>sdfds</p>
+<p>Pain Releafers</p>
+<p>Gain Creators</p>
+<p>Features</p>
+<p>Limited/SME</p>
+<p>Revenue:</p>
+<p>Customer Jobs</p>
+<p>sdfd</p>
+<p>sddfds</p>
+<p>sdfdf</p>
+<p>sddfsfds</p>
+<p>sdfdfsf</p>
+<p>Pains</p>
+<p>dsds</p>
+<p>Gains</p>
+<p>sdfds</p>
+<p>Pain Releafers</p>
+<p>Gain Creators</p>
+<p>Features</p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H2 · empty</div>
+      <div class="card__h">3. Opportunity Tree + Prioritization Criteria</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p><em>(empty)</em></p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H2 · populated</div>
+      <div class="card__h">Oppportunities</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p>In this sense, the table below provides a list with all available products within IP-MEI, along with its systemic effort and perceived value to our merchants, as an attempt to see all opportunities and prioritize them according to our clients problems and needs.</p>
+<p>TABLE:
+Service | Description | BACEN System | Dependencia Sistemica | Valor para o cliente
+Cadastro de clientes |  | CCS/Unicad | Done | 
+Aporte e Saque | Receber depósitos e permitir retiradas de recursos. | CCS Sisbacen/COAF SBR (encerramento) | Done | 
+TED e DOC | Realizar transferências para contas em outras instituições. | STR | Done | 
+Manutenção de Saldo: | Custodiar o dinheiro do cliente (que deve ficar obrigatoriamente alocado em conta específica no Banco Central ou em Títulos Públicos Federais). | Conta de Liquidação | Done | 
+QR Codes Estaticos | Gerar códigos para pagamentos e recebimentos | QR Estatico: nao precisa de conexao | Done | 
+Transferências Internas | Envio de valores entre contas da mesma instituição (P2P) |  |  | 
+QR Codes Dinamicos | Gerar códigos para pagamentos e recebimentos | QR Dinamico: DICTA | To-be-done | 
+Cartões Pré-pagos | Emissão de cartões físicos ou virtuais (que funcionam na &quot;função débito&quot; para o usuário). | Nuclea | To-be-done | 
+Pix | Envio e recebimento de transferências instantâneas. | SPI DICTA | To-be-done | 
+Pix Saque/Troco | Saque e Pix Troco. | SPI DICTA | To-be-done | 
+Pix Agendado |  | SPI DICTA | To-be-done | 
+Pix Parcelado |  | SCR (Sistema de Informações de Crédito)Nuclea SPI | To-be-done | 
+Liquidação de Boletos | Permitir que o cliente pague contas de consumo (água, luz) e boletos bancários utilizando o saldo da conta. | Nuclea | To-be-done | 
+[Cobranca] Emissão de Boletos | A IP pode emitir boletos para que seu cliente (PJ, por exemplo) receba pagamentos de terceiros. | Nuclea | To-be-done | 
+Wallets (Carteiras Digitais): | Armazenar dados de pagamento para compras rápidas | ? | To-be-done | 
+Gateway de Pagamento: | Facilitar o checkout em e-commerces. |  |  | 
+Seguros | Atuacao como correspondente bancário ou parceira de outras instituições |  |  | 
+Investimentos | Atuacao como correspondente bancário ou parceira de outras instituições |  |  | 
+Câmbio | Facilitar remessas internacionais via parceiros autorizados. |  |  | 
+Credit |  |  | junto com um banco | 
+Subadquirent |  |  |  | 
+CRM services |  |  |  | </p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H2 · empty</div>
+      <div class="card__h">Prioritization Criteria</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p><em>(empty)</em></p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H2 · empty</div>
+      <div class="card__h">4. Product Vision: Now Next Later</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p><em>(empty)</em></p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H2 · populated</div>
+      <div class="card__h">Product Vision / Now-Next-Later</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p>Based on the analysis above, the following Product Vision is suggested</p>
+<p>Now</p>
+<p>Cuenta Business Pagos</p>
+<p>TED (in and out)</p>
+<p>Next</p>
+<p>Pix</p>
+<p>Later</p>
+<p>Cashback?</p>
+<p>Tarjeta Debito Pre Pago</p>
+<p>Control de reconciliacion</p>
+<p>Seguro para socios?</p>
+<p>Tap to Pay</p>
+<p>tarjeta comida</p>
+<p>beneficios de cuenta PJ (descuentos, classpass, uber para funcionarios, Airport Lounge, descuento en creche, escuela)</p>
+<p>AI Agents</p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H2 · empty</div>
+      <div class="card__h">NOW: MVP</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p><em>(empty)</em></p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H3 · populated</div>
+      <div class="card__h">A) Jobs to be done</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p>Abrir a conta:</p>
+<p>temrs and conditions in a different webpage</p>
+<p>TED (Pay-out): transfer money</p>
+<p>• Select or Add contactsAdd contact &gt; Search for destination bank &gt; Fill in bank account details &gt; Save</p>
+<p>• Perform transferSelect pre-registered account/contact for transferEnter contact data &gt; Enter amount &gt; Select source account (balance)Schedule transfer for a future date or transfer nowSend transfer receipt</p>
+<p>• Manage contactsEdit contact informationDelete contacts *mvp?(</p>
+<p>• Claim for Disputes (Chargeback)</p>
+<p>• Repeat same transaction (not mvp)</p>
+<p>TED (Pay-in):</p>
+<ol>
+<li><p>Add funds (or Top up)Amount &gt; Choose payment method (Bank transfer)</p>
+</li>
+<li><p>Request money from other contact</p>
+</li>
+</ol>
+<p>Conta de Pagamento:</p>
+<ol>
+<li><p>View statement (or Check balance/activity)Recent activityFuture entries (or Pending transactions / Scheduled payments)Transaction history – with the ability to download, filter, and search transactions</p>
+</li>
+<li><p>View a specific transaction to get the receipt</p>
+</li>
+<li><p>View a specific transaction to dispute it (chargeback)</p>
+</li>
+</ol>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H3 · empty</div>
+      <div class="card__h">B) Definition of Sucess</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p><em>(empty)</em></p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H3 · empty</div>
+      <div class="card__h">C) Success Metrics</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p><em>(empty)</em></p>
+</div>
+    </div>
+    <div class="card">
+      <div class="card__meta">H2 · populated</div>
+      <div class="card__h">Benchmark</div>
+      <div style="color:var(--lf-purple-300);font-size:14px;line-height:1.7"><p>Sheet: Players in Brazil and what they offer</p>
+<p>TABLE:
+Nubank | Asaa |  | 
+Nubank |  |  | </p>
+<p>Context and Problem:</p>
+<p>we are about to launch an IP to be able to offer Pix as a payment method for high and low risk merchants. But as an IP, we are aloud to offer more products within the same scope. To address what should we offer as a Conta PJ, we did this research that aims to:</p>
+<ol>
+<li><p>tra’car um panorama de como &#39;e o mercado, os clientes, suas necessidades e quais sao as solucoes oferecidas</p>
+</li>
+<li><p>entender o tamanho das oportunidades (impacto)</p>
+</li>
+<li><p>entender onde podemos entrar e quais ficam pra depois com base em risco regulat’orio;</p>
+</li>
+</ol>
+<p>Initial questions to guide the research:</p>
+<p>• [key partners]</p>
+<p>• [segments]</p>
+<p>• [resources/risks] Regulation constrains: what can we do as an EMI and what cant we offer? what kind of license do we need for others?</p>
+</div>
+    </div>
 </section>
 
 <section class="section" data-section="faq" id="section-faq">
   <h1 class="section__h">FAQ</h1>
-  <p class="section__sub">Live FAQ from the working sheet.</p>
-  <div class="card"><p>Coming soon — data ingest pending.</p></div>
+  <p class="section__sub">46 items · source last updated 2026-05-25 · 14 DONE · 14 IN VALIDATION · 2 DRAFTING</p>
+  <input id="faq-search" placeholder="Search FAQ…" style="width:100%;padding:12px;background:rgba(0,0,0,0.30);border:1px solid rgba(255,255,255,0.10);border-radius:8px;color:white;margin-bottom:16px;font-family:var(--font-body);font-size:14px" />
+  <div id="faq-list">
+    
+      <div class="card faq-item" data-q="o que é dindix?" data-a="tbd">
+        <div class="card__meta">Sobre a Dindix · <span style="color:#63A0FF">IN VALIDATION</span> · MARKETING</div>
+        <div class="card__h" style="font-size:16px">O que é Dindix?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">TBD</p>
+        
+      </div>
+      <div class="card faq-item" data-q="a conta dindix pj tem alguma tarifa?" data-a="não, a conta dindix pj é uma conta de pagamento totalmente gratuita.">
+        <div class="card__meta">Sobre a Dindix · <span style="color:var(--lf-lime)">DONE</span> · PRODUCTO</div>
+        <div class="card__h" style="font-size:16px">A conta Dindix PJ tem alguma tarifa?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Não, a conta Dindix PJ é uma conta de pagamento totalmente gratuita.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="quais são os documentos necessários para abrir uma conta dindix pj? onde obtê-los?" data-a="para a análise de abertura, pedimos o envio digital dos seguintes documentos:
+• documento de constituição: contrato social (última alteração), estatuto social ou requerimento de empresário/mei.
+• comprovante de inscrição e situação cadastral: o cartão cnpj emitido pela receita federal com status &#39;ativo&#39;.
+• documentos de identificação: rg ou cnh (originais e dentro da validade) de todos os sócios e representantes legais.
+• comprovante de faturamento: relatório dos últimos 12 meses, assinado pelo contador da empresa ou representante legal.
+
+é possível emitir o documento de situação cadastral no site oficial da receita federal.">
+        <div class="card__meta">Sobre a Dindix · <span style="color:#63A0FF">IN VALIDATION</span> · LEGAL</div>
+        <div class="card__h" style="font-size:16px">Quais são os documentos necessários para abrir uma conta Dindix PJ? Onde obtê-los?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Para a análise de abertura, pedimos o envio digital dos seguintes documentos:
+• Documento de constituição: Contrato Social (última alteração), Estatuto Social ou Requerimento de Empresário/MEI.
+• Comprovante de Inscrição e Situação Cadastral: O cartão CNPJ emitido pela Receita Federal com status &#39;Ativo&#39;.
+• Documentos de Identificação: RG ou CNH (originais e dentro da validade) de todos os sócios e representantes legais.
+• Comprovante de faturamento: Relatório dos últimos 12 meses, assinado pelo contador da empresa ou representante legal.
+
+É possível emitir o documento de Situação Cadastral no site oficial da Receita Federal.</p>
+        <p style="margin-top:8px;color:var(--lf-lime);font-size:13px"><strong>Open:</strong> Validar com Legal</p>
+      </div>
+      <div class="card faq-item" data-q="como checar o status da abertura da minha conta?" data-a="depois de completar seu cadastro para a abertura de conta, a nossa equipe avaliará o seu pedido e os documentos enviados. em até ___ dias úteis, você receberá uma atualização sobre a aprovação e criação de sua conta, bem como sobre os próximos passos.">
+        <div class="card__meta">Sobre a Dindix · <span style="color:#63A0FF">IN VALIDATION</span> · LEGAL/COMPLIANCE/OPERATIONS</div>
+        <div class="card__h" style="font-size:16px">Como checar o status da abertura da minha conta?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Depois de completar seu cadastro para a abertura de conta, a nossa equipe avaliará o seu pedido e os documentos enviados. Em até ___ dias úteis, você receberá uma atualização sobre a aprovação e criação de sua conta, bem como sobre os próximos passos.</p>
+        <p style="margin-top:8px;color:var(--lf-lime);font-size:13px"><strong>Open:</strong> Como é nosso fluxo de análise de abertura de conta? Em quantos dias?</p>
+      </div>
+      <div class="card faq-item" data-q="quem pode abrir a conta?" data-a="a solicitação da abertura de sua conta dindix pj deverá ser feita obrigatoriamente por:
+
+1. sócios-administradores: conforme poderes estipulados na cláusula de administração do contrato social.
+2. procuradores: representantes com procuração válida que autorize expressamente a abertura e movimentação de contas em instituições financeiras.">
+        <div class="card__meta">Sobre a Dindix · <span style="color:var(--lf-lime)">DONE</span> · LEGAL</div>
+        <div class="card__h" style="font-size:16px">Quem pode abrir a conta?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">A solicitação da abertura de sua conta Dindix PJ deverá ser feita obrigatoriamente por:
+
+1. Sócios-Administradores: Conforme poderes estipulados na cláusula de administração do contrato social.
+2. Procuradores: Representantes com procuração válida que autorize expressamente a abertura e movimentação de contas em instituições financeiras.</p>
+        <p style="margin-top:8px;color:var(--lf-lime);font-size:13px"><strong>Open:</strong> Validar com Legal</p>
+      </div>
+      <div class="card faq-item" data-q="posso ter mais de uma pessoa com o mesmo perfil?" data-a="sim, dentro dos perfis disponibilizados é possível cadastrar mais de uma pessoa com o mesmo perfil. a dindix pj permite que a sua empresa disponibilize perfis com diferentes acessos e alçadas à conta.">
+        <div class="card__meta">Sobre a Dindix · <span style="color:#63A0FF">IN VALIDATION</span> · GUILHERME</div>
+        <div class="card__h" style="font-size:16px">Posso ter mais de uma pessoa com o mesmo perfil?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Sim, dentro dos perfis disponibilizados é possível cadastrar mais de uma pessoa com o mesmo perfil. A Dindix PJ permite que a sua empresa disponibilize perfis com diferentes acessos e alçadas à conta.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="como criar e gerenciar perfis de acesso?" data-a="dentro de seu perfil, você poderá fazer a gestão de usuários na sessão de segurança e privacidade, onde poderá administrar quais dispositivos e usuários estão conectados, bem como a alçada e limites de cada perfil. os acessos são por funcionalidade, o que significa que você poderá criar perfis com acessos a operações distintas.">
+        <div class="card__meta">Sobre a Dindix · <span style="color:var(--lf-lime)">DONE</span></div>
+        <div class="card__h" style="font-size:16px">Como criar e gerenciar perfis de acesso?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Dentro de seu perfil, você poderá fazer a gestão de usuários na sessão de Segurança e Privacidade, onde poderá administrar quais dispositivos e usuários estão conectados, bem como a alçada e limites de cada perfil. Os acessos são por funcionalidade, o que significa que você poderá criar perfis com acessos a operações distintas.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="qual é o tipo de conta dindix oferece?" data-a="a conta dindix pj é uma conta de pagamento. ela permite a realização de saques, pagamentos de contas e transferências entre contas mantidas na mesma instituição e em outras instituições de pagamento ou instituições financeiras (ted e doc).">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span> · LEGAL</div>
+        <div class="card__h" style="font-size:16px">Qual é o tipo de conta Dindix oferece?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">A conta Dindix PJ é uma conta de pagamento. Ela permite a realização de saques, pagamentos de contas e transferências entre contas mantidas na mesma instituição e em outras instituições de pagamento ou instituições financeiras (TED e DOC).</p>
+        
+      </div>
+      <div class="card faq-item" data-q="posso ter mais de uma conta pj?" data-a="sim, você pode abrir mais de uma conta dindix pj. para isso, entre em www.la-finteca.com.br e clique em abrir conta. para adicionar contas para outros colaboradores: perfil &gt; segurança e privacidade &gt; gestão de usuários.">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span> · OPERATIONS BRASIL + MBLABS</div>
+        <div class="card__h" style="font-size:16px">Posso ter mais de uma conta PJ?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Sim, você pode abrir mais de uma conta Dindix PJ. Para isso, entre em www.la-finteca.com.br e clique em Abrir Conta. Para adicionar contas para outros colaboradores: Perfil &gt; Segurança e Privacidade &gt; Gestão de Usuários.</p>
+        <p style="margin-top:8px;color:var(--lf-lime);font-size:13px"><strong>Open:</strong> Validar com MBLabs e Operations como abrir mais de uma, se passa pelo mesmo processo.</p>
+      </div>
+      <div class="card faq-item" data-q="eu posso sacar o dinheiro em algum caixa eletrônico?" data-a="ainda não é possível acessar nossa conta a partir de um caixa eletrônico. estamos trabalhando nisso! por enquanto, para sacar dinheiro, você precisará fazer uma transferência para outra conta de sua própria titularidade em outro banco e providenciar o saque através de seus caixas eletrônicos mais próximos.">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span> · PRODUCTO</div>
+        <div class="card__h" style="font-size:16px">Eu posso sacar o dinheiro em algum caixa eletrônico?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Ainda não é possível acessar nossa conta a partir de um caixa eletrônico. Estamos trabalhando nisso! Por enquanto, para sacar dinheiro, você precisará fazer uma transferência para outra conta de sua própria titularidade em outro banco e providenciar o saque através de seus caixas eletrônicos mais próximos.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="o saldo parado da minha conta tem rendimento?" data-a="não. por enquanto, a conta dindix pj ainda não tem investimentos atrelados a ela.">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span> · PRODUCTO</div>
+        <div class="card__h" style="font-size:16px">O saldo parado da minha conta tem rendimento?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Não. Por enquanto, a Conta Dindix PJ ainda não tem investimentos atrelados a ela.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="como cancelar minha conta?" data-a="para cancelar sua conta dindix pj:
+1. início &gt; perfil
+2. cancelar conta
+
+siga os passos orientados nas telas seguintes. nossa equipe entrará em contato com o representante da conta. se a conta estiver com saldo no momento da solicitação, você deverá transferir o saldo para outra conta e remover suas chaves pix.">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span> · PRODUCTO</div>
+        <div class="card__h" style="font-size:16px">Como cancelar minha conta?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Para cancelar sua Conta Dindix PJ:
+1. Início &gt; Perfil
+2. Cancelar conta
+
+Siga os passos orientados nas telas seguintes. Nossa equipe entrará em contato com o representante da conta. Se a conta estiver com saldo no momento da solicitação, você deverá transferir o saldo para outra conta e remover suas chaves Pix.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="houve modificação no quadro de pessoas com acesso à conta, como faço para cancelar somente um acesso?" data-a="para gerenciar acessos de usuários:
+1. início &gt; perfil
+2. em segurança e privacidade, busque a opção gestão de perfis ou gestão de usuários para alterar ou cancelar perfis.">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:#63A0FF">IN VALIDATION</span> · MBLABS + LEGAL</div>
+        <div class="card__h" style="font-size:16px">Houve modificação no quadro de pessoas com acesso à conta, como faço para cancelar somente um acesso?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Para gerenciar acessos de usuários:
+1. Início &gt; Perfil
+2. Em Segurança e Privacidade, busque a opção Gestão de Perfis ou Gestão de Usuários para alterar ou cancelar perfis.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="como contesto uma transação não reconhecida?" data-a="para contestar transações não reconhecidas:
+1. entrar em extrato
+2. selecionar a transação que não reconhece
+3. clique em contestar transação
+
+nossa equipe avaliará o caso e entrará em contato caso necessário. em até ___ dias daremos um posicionamento.">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:#63A0FF">IN VALIDATION</span> · OPERATIONS BRASIL</div>
+        <div class="card__h" style="font-size:16px">Como contesto uma transação não reconhecida?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Para contestar transações não reconhecidas:
+1. Entrar em Extrato
+2. Selecionar a transação que não reconhece
+3. Clique em contestar transação
+
+Nossa equipe avaliará o caso e entrará em contato caso necessário. Em até ___ dias daremos um posicionamento.</p>
+        <p style="margin-top:8px;color:var(--lf-lime);font-size:13px"><strong>Open:</strong> Validar com Operações Brasil qual será o prazo</p>
+      </div>
+      <div class="card faq-item" data-q="como incluir novos acessos a pessoas?" data-a="">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">Como incluir novos acessos a pessoas?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="minha solicitação foi reprovada. o que fazer?" data-a="se você quiser entender mais detalhes do motivo de reprovação, entre em contato com nossa equipe através dos canais de atendimento no site.">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">Minha solicitação foi reprovada. O que fazer?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Se você quiser entender mais detalhes do motivo de reprovação, entre em contato com nossa equipe através dos canais de atendimento no site.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="posso reabrir uma conta encerrada?" data-a="">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:#FFB454">EXCLUDE</span></div>
+        <div class="card__h" style="font-size:16px">Posso reabrir uma conta encerrada?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="a dindix aceita empresas de todos os segmentos? há restrições de cnae?" data-a="a dindix não possui restrições de cnae e está aberta a empresas de todos os segmentos. para garantir um ambiente seguro, realizamos um processo de avaliação cadastral e de compliance (kyc) no momento da abertura da conta, conforme exigido pela regulamentação vigente.">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span></div>
+        <div class="card__h" style="font-size:16px">A Dindix aceita empresas de todos os segmentos? Há restrições de CNAE?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">A Dindix não possui restrições de CNAE e está aberta a empresas de todos os segmentos. Para garantir um ambiente seguro, realizamos um processo de avaliação cadastral e de compliance (KYC) no momento da abertura da conta, conforme exigido pela regulamentação vigente.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="empresas em recuperação judicial podem abrir conta?" data-a="">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:#FFB454">EXCLUDE</span></div>
+        <div class="card__h" style="font-size:16px">Empresas em recuperação judicial podem abrir conta?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="existe cobrança por ted recebida?" data-a="não existe cobrança por ted recebidas, apenas pelas pagas.">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span></div>
+        <div class="card__h" style="font-size:16px">Existe cobrança por TED recebida?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Não existe cobrança por TED recebidas, apenas pelas pagas.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="existe cobrança por inatividade de conta?" data-a="não. a conta pj dindix não tem mensalidade. a cobrança é feita de acordo com os serviços utilizados (por exemplo, envio de teds). se a conta está inativa, não haverá cobrança.">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span></div>
+        <div class="card__h" style="font-size:16px">Existe cobrança por inatividade de conta?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Não. A Conta PJ Dindix não tem mensalidade. A cobrança é feita de acordo com os serviços utilizados (por exemplo, envio de TEDs). Se a conta está inativa, não haverá cobrança.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="como serei informado sobre mudanças de tarifas?" data-a="">
+        <div class="card__meta">Abertura de Conta de Pagamento · <span style="color:#FFB454">EXCLUDE</span></div>
+        <div class="card__h" style="font-size:16px">Como serei informado sobre mudanças de tarifas?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="onde encontrar o comprovante de transferência?" data-a="no seu extrato, selecione a transação que gostaria de obter o comprovante e clique em &#39;visualizar comprovante&#39;.">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:#63A0FF">IN VALIDATION</span> · PRODUCTO</div>
+        <div class="card__h" style="font-size:16px">Onde encontrar o comprovante de transferência?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">No seu extrato, selecione a transação que gostaria de obter o comprovante e clique em &#39;Visualizar comprovante&#39;.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="como cadastrar contatos para transferência?" data-a="">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:#63A0FF">IN VALIDATION</span> · PRODUCTO</div>
+        <div class="card__h" style="font-size:16px">Como cadastrar contatos para transferência?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="existe limite de valor?" data-a="não existe limite de valor para as transferências tipo ted.">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:#63A0FF">IN VALIDATION</span> · PRODUCTO/FINANÇAS</div>
+        <div class="card__h" style="font-size:16px">Existe limite de valor?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Não existe limite de valor para as transferências tipo TED.</p>
+        <p style="margin-top:8px;color:var(--lf-lime);font-size:13px"><strong>Open:</strong> Não vamos limitar? O BACEN não impõe nenhum limite para transações de TED. Observação: em casos específicos envolvendo IPs não autorizadas ou que usam serviços tecnológicos terceirizados, o Banco Central estipulou um limite de R$15.000 por operação de TED.</p>
+      </div>
+      <div class="card faq-item" data-q="qual é o horário limite para que a transferência caia no mesmo dia?" data-a="para que a transferência caia no mesmo dia, ela precisa ser realizada até às 17h do mesmo dia. depois desse horário, você pode programar uma transferência para o próximo dia.">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span> · PRODUCTO</div>
+        <div class="card__h" style="font-size:16px">Qual é o horário limite para que a transferência caia no mesmo dia?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Para que a transferência caia no mesmo dia, ela precisa ser realizada até às 17h do mesmo dia. Depois desse horário, você pode programar uma transferência para o próximo dia.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="quanto tempo demora para cair?" data-a="uma transferência via ted costuma cair na conta do destinatário em poucos minutos, podendo levar até 1 hora, desde que seja realizada em um dia útil, entre 7h30 e 16h30. os valores aportados por ted serão disponibilizados no mesmo dia útil quando creditados até as 16h30; no dia útil seguinte para créditos após esse horário. o t&amp;c prevê até 17h para processamento.">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span> · OPERATIONS BRASIL</div>
+        <div class="card__h" style="font-size:16px">Quanto tempo demora para cair?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Uma transferência via TED costuma cair na conta do destinatário em poucos minutos, podendo levar até 1 hora, desde que seja realizada em um dia útil, entre 7h30 e 16h30. Os valores aportados por TED serão disponibilizados no mesmo dia útil quando creditados até as 16h30; no dia útil seguinte para créditos após esse horário. O T&amp;C prevê até 17h para processamento.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="quais são as taxas?" data-a="tbd">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:#63A0FF">IN VALIDATION</span> · PRODUCTO</div>
+        <div class="card__h" style="font-size:16px">Quais são as taxas?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">TBD</p>
+        
+      </div>
+      <div class="card faq-item" data-q="após o cancelamento da conta, o que acontece com o saldo remanescente?" data-a="antes de solicitar o cancelamento da conta, você deverá providenciar a transferência do saldo remanescente para outra conta sua via transferência.">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span></div>
+        <div class="card__h" style="font-size:16px">Após o cancelamento da conta, o que acontece com o saldo remanescente?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Antes de solicitar o cancelamento da conta, você deverá providenciar a transferência do saldo remanescente para outra conta sua via transferência.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="existe saldo mínimo obrigatório?" data-a="não existe saldo mínimo ou limite de saldo na conta pj dindix.">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span></div>
+        <div class="card__h" style="font-size:16px">Existe saldo mínimo obrigatório?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Não existe saldo mínimo ou limite de saldo na Conta PJ Dindix.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="como faço um aporte de saldo na conta?" data-a="para colocar dinheiro na conta, é necessário fazer uma transferência via pix ou ted desde uma outra conta à sua conta dindix pj.">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">Como faço um aporte de saldo na conta?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Para colocar dinheiro na conta, é necessário fazer uma transferência via Pix ou TED desde uma outra conta à sua conta Dindix PJ.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="como recebo uma ted de outra instituição? preciso fazer algo?" data-a="">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">Como recebo uma TED de outra instituição? Preciso fazer algo?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="é possível receber teds fora do horário bancário?" data-a="não, as teds são realizadas e recebidas apenas na janela de transferência que determina o banco central, das 10h às 17h. as teds realizadas fora desse horário serão automaticamente agendadas para o próximo dia útil.">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">É possível receber TEDs fora do horário bancário?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Não, as TEDs são realizadas e recebidas apenas na janela de transferência que determina o Banco Central, das 10h às 17h. As TEDs realizadas fora desse horário serão automaticamente agendadas para o próximo dia útil.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="meu extrato pode ser usado como documento contábil?" data-a="">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">Meu extrato pode ser usado como documento contábil?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="em quais formatos posso exportar meu extrato?" data-a="você pode exportar seu extrato em pdf ou csv.">
+        <div class="card__meta">Gestão da Conta de Pagamento · <span style="color:var(--lf-lime)">DONE</span></div>
+        <div class="card__h" style="font-size:16px">Em quais formatos posso exportar meu extrato?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Você pode exportar seu extrato em PDF ou CSV.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="a conta tem mensalidade?" data-a="não, a conta dindix pf é totalmente gratuita.">
+        <div class="card__meta">Conta PF · <span style="color:#63A0FF">IN VALIDATION</span></div>
+        <div class="card__h" style="font-size:16px">A conta tem mensalidade?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Não, a conta Dindix PF é totalmente gratuita.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="a conta dindix pf é conta corrente ou conta poupança?" data-a="a conta dindix pf é uma conta de pagamento. permite saques, pagamentos de contas e transferências entre contas mantidas na mesma instituição e em outras instituições de pagamento ou financeiras (ted e doc).">
+        <div class="card__meta">Conta PF · <span style="color:#63A0FF">IN VALIDATION</span></div>
+        <div class="card__h" style="font-size:16px">A conta Dindix PF é Conta Corrente ou Conta Poupança?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">A conta Dindix PF é uma conta de pagamento. Permite saques, pagamentos de contas e transferências entre contas mantidas na mesma instituição e em outras instituições de pagamento ou financeiras (TED e DOC).</p>
+        
+      </div>
+      <div class="card faq-item" data-q="posso receber salário nela?" data-a="sim, apesar de não ser uma conta-salário, você pode receber o salário na sua conta dindix pf de duas formas: a empresa pode cadastrar o envio do seu salário para a conta dindix pf, ou você pode configurar uma portabilidade automática.">
+        <div class="card__meta">Conta PF · <span style="color:#63A0FF">IN VALIDATION</span></div>
+        <div class="card__h" style="font-size:16px">Posso receber salário nela?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Sim, apesar de não ser uma conta-salário, você pode receber o salário na sua conta Dindix PF de duas formas: a empresa pode cadastrar o envio do seu salário para a conta Dindix PF, ou você pode configurar uma portabilidade automática.</p>
+        <p style="margin-top:8px;color:var(--lf-lime);font-size:13px"><strong>Open:</strong> BACEN autoriza pagamento de salário pela conta, apesar da categoria não ser &#39;conta-salário&#39;. Precisamos gerar algum relatório especial por se tratar de portabilidade ou de salário?</p>
+      </div>
+      <div class="card faq-item" data-q="como entro em contato com o dindix?" data-a="nossa equipe de atendimento está disponível 24/7.
+• sac: (11) 5000-5000 (são paulo e região metropolitana) ou 0800 500 0000 (demais localidades).
+• ouvidoria: (11) 5000-5000 / 0800 500 0000.">
+        <div class="card__meta">Segurança e Acessos · <span style="color:#63A0FF">IN VALIDATION</span> · MARKETING + OPERATIONS BRASIL</div>
+        <div class="card__h" style="font-size:16px">Como entro em contato com o Dindix?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Nossa equipe de atendimento está disponível 24/7.
+• SAC: (11) 5000-5000 (São Paulo e região metropolitana) ou 0800 500 0000 (demais localidades).
+• Ouvidoria: (11) 5000-5000 / 0800 500 0000.</p>
+        <p style="margin-top:8px;color:var(--lf-lime);font-size:13px"><strong>Open:</strong> Atualizar números; teremos atendimento por chat ou e-mail? Qual é o operacional por trás?</p>
+      </div>
+      <div class="card faq-item" data-q="o que fazer se suspeitar que minha conta foi acessada indevidamente?" data-a="em caso de transações não autorizadas, nossa equipe de atendimento está disponível 24/7. reporte qualquer transação suspeita pelos canais sac (11) 5000-5000 ou 0800 500 0000.">
+        <div class="card__meta">Segurança e Acessos · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">O que fazer se suspeitar que minha conta foi acessada indevidamente?</div>
+        <p style="white-space:pre-wrap;color:rgba(255,255,255,0.85)">Em caso de transações não autorizadas, nossa equipe de atendimento está disponível 24/7. Reporte qualquer transação suspeita pelos canais SAC (11) 5000-5000 ou 0800 500 0000.</p>
+        
+      </div>
+      <div class="card faq-item" data-q="como funciona o bloqueio de emergência da conta?" data-a="">
+        <div class="card__meta">Segurança e Acessos · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">Como funciona o bloqueio de emergência da conta?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="a dindix tem cobertura do fgc?" data-a="">
+        <div class="card__meta">Segurança e Acessos · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">A Dindix tem cobertura do FGC?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="como a dindix protege meus dados?" data-a="">
+        <div class="card__meta">Segurança e Acessos · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">Como a Dindix protege meus dados?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="qual o prazo de resposta da ouvidoria?" data-a="">
+        <div class="card__meta">Atendimento · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">Qual o prazo de resposta da Ouvidoria?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="como registro uma reclamação formal?" data-a="">
+        <div class="card__meta">Atendimento · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">Como registro uma reclamação formal?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+      <div class="card faq-item" data-q="a dindix está sujeita à regulação do banco central?" data-a="">
+        <div class="card__meta">Atendimento · <span style="color:#FFB454">DRAFTING</span></div>
+        <div class="card__h" style="font-size:16px">A Dindix está sujeita à regulação do Banco Central?</div>
+        <p style="color:var(--lf-purple-300);font-style:italic">(no answer yet)</p>
+        
+      </div>
+  </div>
 </section>
 
 <section class="section" data-section="stakeholders" id="section-stakeholders">
   <h1 class="section__h">Stakeholder Insights</h1>
-  <p class="section__sub">Internal team perspectives — Omar, Diego, Dima.</p>
-  <div class="card"><p>Coming soon — data ingest pending.</p></div>
+  <p class="section__sub">3 respondents · 5 themes · Three questionnaires (V2, V3, V4) collected ~30 April 2026 as part of brand creation alignment. Same 9 questions, three respondents from leadership.</p>
+  <div class="grid grid--3">
+    
+      <div class="card">
+        <div class="card__h">Omar</div>
+        <div class="card__meta">Head of Product</div>
+        <div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">Project Expectations</p><p style="font-size:13px;color:rgba(255,255,255,0.80);margin-top:4px">Position as reliable, strong payment institution. Build services around the initial payment scope: Pix payments, card acceptance, business accounts, end-user accounts, issuing cards, settlement payment advancement. Future: cross-border money sending, microcredits, credit cards, investments.</p></div><div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">About the Customer</p><div class="competitor-card__tags" style="margin-top:6px"><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Smooth</span><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Reliable</span><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Intuitive</span></div></div><div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">About Identity</p><p style="font-size:13px;color:rgba(255,255,255,0.80);margin-top:4px">We provide smooth, borderless payment solutions for local and international businesses. By combining software excellence with an intuitive API, we simplify complex integrations and high-tech requirements into a seamless experience.</p></div><div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">About Future Perception</p><p style="font-size:13px;color:rgba(255,255,255,0.80);margin-top:4px">The intersection of institutional strength and technical elegance. Reliable, safe, robust partner that gives confidence to investors while empowering merchants through top-notch tech and simple integrations.</p></div>
+      </div>
+      <div class="card">
+        <div class="card__h">Diego Ampuero</div>
+        <div class="card__meta">Transitioning to Marketing Director</div>
+        <div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">Project Expectations</p><p style="font-size:13px;color:rgba(255,255,255,0.80);margin-top:4px">A sharp, based understanding of the Brazilian market and our future competitive landscape, so we can build a brand that resonates with our target audience and clearly stands out. A strategic communication framework: how we position, how we speak, what we emphasize, how we avoid blending into a saturated financial servi…</p></div><div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">About the Customer</p><div class="competitor-card__tags" style="margin-top:6px"><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Different</span><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Modern</span><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Relevant</span></div><div class="competitor-card__tags" style="margin-top:6px"><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Uncompromisingly Reliable</span><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Transparent</span><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Solid</span></div><div class="competitor-card__tags" style="margin-top:6px"><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Insider</span><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Knowledgeable</span><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Built for finance teams</span></div></div><div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">About Identity</p><p style="font-size:13px;color:rgba(255,255,255,0.80);margin-top:4px">We help B2B companies manage their financial operations in a simpler way — reducing unnecessary complexity and giving them clarity and control over their daily cash flow.</p></div><div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">About Future Perception</p><p style="font-size:13px;color:rgba(255,255,255,0.80);margin-top:4px">Unexpected in its branding, yet serious in its execution. A fresh, intelligent player in a traditionally conservative industry. Modern without compromising credibility.</p></div>
+      </div>
+      <div class="card">
+        <div class="card__h">Dima Rukin</div>
+        <div class="card__meta">Founder &amp; CEO</div>
+        <div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">Project Expectations</p><p style="font-size:13px;color:rgba(255,255,255,0.80);margin-top:4px">Define who we are institutionally. We are building a regulated financial institution, not a short-term fintech. The brand must reflect strength, clarity, and long-term ambition. Position us for scale, trust, and expansion beyond payments.</p></div><div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">About the Customer</p><div class="competitor-card__tags" style="margin-top:6px"><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Disciplined</span><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Reliable</span><span class="competitor-card__tag" style="background:rgba(191,254,67,0.10);color:var(--lf-lime)">Strategic</span></div></div><div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">About Identity</p><p style="font-size:13px;color:rgba(255,255,255,0.80);margin-top:4px">We build financial infrastructure that allows businesses to move money efficiently and grow with confidence.</p></div><div style="margin-top:12px"><p style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--lf-purple-300)">About Future Perception</p><p style="font-size:13px;color:rgba(255,255,255,0.80);margin-top:4px">A serious, well-structured institution with international standards. Not experimental. Not opportunistic. Structured and credible from day one.</p></div>
+      </div>
+  </div>
+  
+    <h2 class="section__h" style="font-size:24px;margin-top:48px">Aggregated themes</h2>
+    
+      <div class="card">
+        <div class="card__meta">Theme</div>
+        <div class="card__h">Anti-fintech-superficiality consensus</div>
+        <p style="margin-top:8px">"Looking like just another fintech... we undermine long-term trust." <span style="color:var(--lf-purple-300)">— dima</span></p><p style="margin-top:8px">"Becoming indistinguishable from the rest of the market." <span style="color:var(--lf-purple-300)">— diego</span></p><p style="margin-top:8px">"Market fit failure." <span style="color:var(--lf-purple-300)">— omar</span></p>
+        <p style="margin-top:12px;color:var(--lf-lime);font-size:14px"><strong>Takeaway:</strong> All three stakeholders identify generic/superficial brand as the #1 risk. This unanimity authorized the brand team to go anti-emoji, anti-celebrity, anti-empreendedor-mythology — the no-go list isn&#39;t a quirk, it&#39;s a leadership mandate.</p>
+      </div>
+      <div class="card">
+        <div class="card__meta">Theme</div>
+        <div class="card__h">Reliability as table stakes (all three agree)</div>
+        <p style="margin-top:8px">"Reliable defines the trust... 100% uptime." <span style="color:var(--lf-purple-300)">— omar</span></p><p style="margin-top:8px">"Uncompromisingly Reliable. Transparent. Solid." <span style="color:var(--lf-purple-300)">— diego</span></p><p style="margin-top:8px">"Disciplined. Reliable. Strategic." <span style="color:var(--lf-purple-300)">— dima</span></p>
+        <p style="margin-top:12px;color:var(--lf-lime);font-size:14px"><strong>Takeaway:</strong> Reliability appears in every stakeholder&#39;s three-words. It&#39;s the only value all three agreed on without prompting.</p>
+      </div>
+      <div class="card">
+        <div class="card__meta">Theme</div>
+        <div class="card__h">DIVERGENCE — Target audience</div>
+        <p style="margin-top:8px">"Local and international businesses... borderless payment solutions." <span style="color:var(--lf-purple-300)">— omar</span></p><p style="margin-top:8px">"Built for finance teams. Understands mechanics of finance teams deeply." <span style="color:var(--lf-purple-300)">— diego</span></p><p style="margin-top:8px">"Serious businesses... regulated financial institution." <span style="color:var(--lf-purple-300)">— dima</span></p>
+        <p style="margin-top:12px;color:var(--lf-lime);font-size:14px"><strong>Takeaway:</strong> Omar leans international/API/merchants; Diego leans finance teams at B2B PMEs; Dima leans institutional/regulator-credible. The brand foundation (May 2026) resolved toward Diego&#39;s framing — &#39;Finance teams at Brazilian PMEs, NOT MEI, NOT autônomos.&#39;</p>
+      </div>
+      <div class="card">
+        <div class="card__meta">Theme</div>
+        <div class="card__h">DIVERGENCE — Personality register</div>
+        <p style="margin-top:8px">"Young yet mature... lighthearted and deeply attentive... &#39;without edges,&#39; smooth and approachable." <span style="color:var(--lf-purple-300)">— omar</span></p><p style="margin-top:8px">"Mid-30s to early-40s... confident without arrogance, intelligent without being abstract. Approachable but never casual." <span style="color:var(--lf-purple-300)">— diego</span></p><p style="margin-top:8px">"Confident. Measured. Clear. Professional but not bureaucratic. Ambitious but not loud." <span style="color:var(--lf-purple-300)">— dima</span></p>
+        <p style="margin-top:12px;color:var(--lf-lime);font-size:14px"><strong>Takeaway:</strong> Three different registers: Omar = smooth/approachable, Diego = sharp/professional, Dima = measured/institutional. The brand foundation&#39;s &#39;Piauí register, specialist-challenger, peer-to-peer by shared craft&#39; is closer to Diego&#39;s register, with Dima&#39;s restraint baked in.</p>
+      </div>
+      <div class="card">
+        <div class="card__meta">Theme</div>
+        <div class="card__h">5-year vision spread</div>
+        <p style="margin-top:8px">"THE Payments company in Brasil." <span style="color:var(--lf-purple-300)">— omar</span></p><p style="margin-top:8px">"Redefined what a modern payment institution should look like... became a reference." <span style="color:var(--lf-purple-300)">— diego</span></p><p style="margin-top:8px">"A reference institution in Brazil." <span style="color:var(--lf-purple-300)">— dima</span></p>
+        <p style="margin-top:12px;color:var(--lf-lime);font-size:14px"><strong>Takeaway:</strong> All three want category leadership in Brazil, but Omar emphasizes payments depth, Diego emphasizes redefinition of the category, Dima emphasizes institutional reference status. The brand&#39;s Y5 narrative (&#39;This is what business infrastructure should feel like&#39;) sits closest to Diego&#39;s framing.</p>
+      </div>
 </section>
 
 <section class="section" data-section="historical" id="section-historical">
   <h1 class="section__h">Historical</h1>
-  <p class="section__sub">Decision and research milestones.</p>
-  <div class="card"><p>Coming soon — data ingest pending.</p></div>
+  <p class="section__sub">15 milestones across the Dindix research arc</p>
+  
+    <div class="card" style="border-left:3px solid rgba(195,171,255,0.40);padding-left:24px">
+      <div class="card__meta">2026-04-30 · research_artifact</div>
+      <div class="card__h" style="font-size:16px">Brand Guidelines v1 published (visual identity, logo system, palette, typography)</div>
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/Brand Guidelines - Dindix.pdf</p>
+      
+    </div>
+    <div class="card" style="border-left:3px solid rgba(195,171,255,0.40);padding-left:24px">
+      <div class="card__meta">2026-04-30 · research_artifact</div>
+      <div class="card__h" style="font-size:16px">Stakeholder questionarios collected (Omar, Diego, Dima) — brand alignment intake</div>
+      
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/Questionario_Stakeholders_V2 (Omar).pdf · sources/Questionario_Stakeholders_V3 (Diego).pdf · sources/Questionario_Stakeholders_V4 (Dima).pdf</p>
+    </div>
+    <div class="card" style="border-left:3px solid rgba(195,171,255,0.40);padding-left:24px">
+      <div class="card__meta">2026-04-30 · research_artifact</div>
+      <div class="card__h" style="font-size:16px">B2B Digital Bank Research v2 published — TAM, competitive landscape, MVP/Bankeiro target = iGaming + E-commerce + Import/Export</div>
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/LF Marketing - B2B Digital Bank Research v2.pdf</p>
+      
+    </div>
+    <div class="card" style="border-left:3px solid rgba(195,171,255,0.40);padding-left:24px">
+      <div class="card__meta">2026-04-30 · design_artifact</div>
+      <div class="card__h" style="font-size:16px">Dindix Landing Page (Internal) Figma file created</div>
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/Dindix Landing Page (Internal).fig</p>
+      
+    </div>
+    <div class="card" style="border-left:3px solid var(--lf-lime);padding-left:24px">
+      <div class="card__meta">2026-05-14 · decision</div>
+      <div class="card__h" style="font-size:16px">STRATEGIC PIVOT: Brand Foundation finalized — target shifts from iGaming/ecommerce merchants to &#39;finance teams at Brazilian PMEs&#39; (NOT MEI, NOT autônomos). &#39;Uma Conta PJ. Considerada.&#39; becomes brand essence.</div>
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/dindix_brand_foundation.pdf</p>
+      
+    </div>
+    <div class="card" style="border-left:3px solid rgba(195,171,255,0.40);padding-left:24px">
+      <div class="card__meta">2026-05-14 · research_artifact</div>
+      <div class="card__h" style="font-size:16px">Brand Platform — Three Views (Unilever Brand Key + Brand Platform + Golden Circle) drafted</div>
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/dindix_brand_platform_three_views.html</p>
+      
+    </div>
+    <div class="card" style="border-left:3px solid rgba(195,171,255,0.40);padding-left:24px">
+      <div class="card__meta">2026-05-14 · research_artifact</div>
+      <div class="card__h" style="font-size:16px">Brand Foundation — Unified Print layout produced</div>
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/dindix_brand_unified_print.html</p>
+      
+    </div>
+    <div class="card" style="border-left:3px solid rgba(195,171,255,0.40);padding-left:24px">
+      <div class="card__meta">2026-05-16 · research_artifact</div>
+      <div class="card__h" style="font-size:16px">Photo Direction v3 published (8MB visual moodboard)</div>
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/dindix_photo_direction_v3.html</p>
+      
+    </div>
+    <div class="card" style="border-left:3px solid rgba(195,171,255,0.40);padding-left:24px">
+      <div class="card__meta">2026-05-22 · research_artifact</div>
+      <div class="card__h" style="font-size:16px">GTM Plan v1 delivered — two production milestones: M1 (29 Jun 2026, LaFinteca brand) → M2 (Dec 2026, Dindix brand with Pix)</div>
+      
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/Dindix_GTM_Plan_LaFinteca.pdf · sources/Dindix_GTM_Plan_LaFinteca.pptx</p>
+    </div>
+    <div class="card" style="border-left:3px solid rgba(195,171,255,0.40);padding-left:24px">
+      <div class="card__meta">2026-05-25 · research_artifact</div>
+      <div class="card__h" style="font-size:16px">Competitor channel intelligence reports completed — Asaas, Cora, Conta Simples, Nubank, Stone (5 deep-dives + matrix + brand report v3)</div>
+      
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/asaas-channel-report.html · sources/cora-channel-report.html · sources/conta-simples-channel-report.html · sources/nubank-mega-report.html · sources/stone-channel-report.html · sources/dindix-competitive-matrix - Competitive Matrix.csv · sources/dindix_competitive_brand_report_v3.html</p>
+    </div>
+    <div class="card" style="border-left:3px solid rgba(195,171,255,0.40);padding-left:24px">
+      <div class="card__meta">2026-05-25 · research_artifact</div>
+      <div class="card__h" style="font-size:16px">Brand Platform Matrix CSV compiled</div>
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/dindix-brand-platform-matrix - Brand Platform Matrix.csv</p>
+      
+    </div>
+    <div class="card" style="border-left:3px solid rgba(195,171,255,0.40);padding-left:24px">
+      <div class="card__meta">2026-05-25 · operational</div>
+      <div class="card__h" style="font-size:16px">FAQ Dindix working sheet updated — 33 questions across 7 categories, RACI ownership tracked</div>
+      <p style="color:var(--lf-purple-300);font-size:13px;margin-top:4px">sources/FAQ Dindix 25052026.xlsx</p>
+      
+    </div>
+    <div class="card" style="border-left:3px solid var(--lf-purple-300);padding-left:24px">
+      <div class="card__meta">2026-05-26 · system</div>
+      <div class="card__h" style="font-size:16px">IP Intelligence Center built — all 21 source files synthesized into 10 data files + dashboard</div>
+      
+      
+    </div>
+    <div class="card" style="border-left:3px solid #63A0FF;padding-left:24px">
+      <div class="card__meta">2026-06-29 · future_milestone</div>
+      <div class="card__h" style="font-size:16px">M1 Production target: Login/Onboarding, Extrato, TED, Receipts under LaFinteca brand (la-finteca.com)</div>
+      
+      
+    </div>
+    <div class="card" style="border-left:3px solid #63A0FF;padding-left:24px">
+      <div class="card__meta">2026-12-01 · future_milestone</div>
+      <div class="card__h" style="font-size:16px">M2 Production target (TBC): + Pix under Dindix brand (dindix.com.br)</div>
+      
+      
+    </div>
+  <h2 class="section__h" style="font-size:24px;margin-top:48px">Themes</h2><div class="card"><div class="card__h">Target pivot (Apr→May 2026)</div><p>Marketing research (April) recommended iGaming/E-commerce/Import-Export merchants. Brand foundation (May) pivoted to &#39;finance teams at Brazilian PMEs.&#39; This is the single most consequential strategic decision in the corpus and is not explicitly reconciled in any document — the dashboard surfaces this gap.</p></div><div class="card"><div class="card__h">Two-stage launch (LaFinteca → Dindix)</div><p>Soft-launch under LaFinteca brand to harden the product (M1, June), then rebrand to Dindix when Pix arrives (M2, December). This protects the Dindix brand premiere from MVP rough edges.</p></div><div class="card"><div class="card__h">Brand-platform investment ahead of GTM investment</div><p>By May 2026 the brand platform (essence, values, voice, visual identity, no-go list, cultural reference stack) is extraordinarily well-developed. The GTM doc, by contrast, is operational only — no funnel, no paid strategy, no positioning vs. competitors. This is the inverse of most fintech launches.</p></div>
 </section>
 
 <section class="section" data-section="sources" id="section-sources">
   <h1 class="section__h">Sources</h1>
-  <p class="section__sub">Index of every original document.</p>
-  <div class="card"><p>Coming soon — data ingest pending.</p></div>
+  <p class="section__sub">21 original documents · raw files are local-only (gitignored); HTML reports are embeddable.</p>
+  <table style="width:100%;border-collapse:collapse">
+    <thead><tr>
+      <th style="text-align:left;padding:10px 8px;border-bottom:1px solid rgba(255,255,255,0.1);color:var(--lf-purple-300);font-size:12px;text-transform:uppercase;letter-spacing:0.1em">File</th>
+      <th style="text-align:left;padding:10px 8px;border-bottom:1px solid rgba(255,255,255,0.1);color:var(--lf-purple-300);font-size:12px;text-transform:uppercase;letter-spacing:0.1em">Type</th>
+      <th style="text-align:right;padding:10px 8px;border-bottom:1px solid rgba(255,255,255,0.1);color:var(--lf-purple-300);font-size:12px;text-transform:uppercase;letter-spacing:0.1em">Chars</th>
+    </tr></thead>
+    <tbody>
+      <tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">Brand Guidelines - Dindix.pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">2.792</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">Dindix Landing Page (Internal).fig</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">fig</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">0</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">Dindix_GTM_Plan_LaFinteca.pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">3.087</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">Dindix_GTM_Plan_LaFinteca.pptx</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">pptx</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">0</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">FAQ Dindix 25052026.xlsx</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">xlsx</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">0</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">LF Marketing - B2B Digital Bank Research v2.pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">10.722</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">Questionario_Stakeholders_V2 (Omar).pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">5.850</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">Questionario_Stakeholders_V3 (Diego).pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">4.978</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">Questionario_Stakeholders_V4 (Dima).pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">3.221</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">asaas-channel-report.html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">20.163</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">conta-simples-channel-report.html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">20.796</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">cora-channel-report.html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">20.907</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">dindix-brand-platform-matrix - Brand Platform Matrix.csv</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">csv</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">18.176</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">dindix-competitive-matrix - Competitive Matrix.csv</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">csv</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">9.723</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">dindix_brand_foundation.pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">pdf</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">4.155</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">dindix_brand_platform_three_views.html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">4.125</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">dindix_brand_unified_print.html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">4.161</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">dindix_competitive_brand_report_v3.html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">25.486</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">dindix_photo_direction_v3.html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">17.099</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">nubank-mega-report.html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">24.679</td>
+      </tr><tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px">stone-channel-report.html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-purple-300);font-size:13px;text-transform:uppercase;letter-spacing:0.08em">html</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:right;color:var(--lf-purple-300);font-size:13px">19.317</td>
+      </tr>
+    </tbody>
+  </table>
 </section>
 
 <section class="section" data-section="ask" id="section-ask">
   <h1 class="section__h">Ask</h1>
-  <p class="section__sub">Full-page chat — grounded in all the data.</p>
-  <div class="card"><p>Coming soon — data ingest pending.</p></div>
+  <p class="section__sub">Grounded in everything you see in this dashboard. Sonnet by default, Opus on demand.</p>
+  <div class="ask">
+    <div class="ask__msgs" id="ask-msgs">
+      <div class="ask__msg ask__msg--assistant">Hi. Ask me about competitors, the brand foundation, stakeholder responses, GTM milestones, the FAQ, or the Confluence product specs. Examples:
+• "Compare Asaas and Cora on newsletter strategy."
+• "What's the strategic pivot between marketing research and brand foundation?"
+• "Summarize the M1 vs M2 deliverables."
+• "What did Dima say about brand risk?"</div>
+    </div>
+    <div class="ask__input-wrap">
+      <input class="ask__input" id="ask-input" placeholder="e.g. Compare Asaas and Cora on PJ pricing" />
+      <button class="ask__send" id="ask-send">Ask</button>
+    </div>
+    <div class="ask__model">
+      <label><input type="radio" name="ask-model" value="sonnet" checked> Sonnet 4.6 (fast)</label>
+      <label><input type="radio" name="ask-model" value="opus"> Opus 4.7 (deep)</label>
+      <span style="margin-left:auto">⚠ Backend not deployed locally — set ANTHROPIC_API_KEY in .dev.vars + run `npm run dev` to enable chat.</span>
+    </div>
+  </div>
 </section>
-
   </main>
   <div class="chat" id="chat-panel">
   <div class="chat__header">
