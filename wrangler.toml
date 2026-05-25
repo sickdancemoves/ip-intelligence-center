@@ -1,0 +1,21 @@
+name = "ip-intelligence-center"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "public"
+
+# After running `npx wrangler kv namespace create RATELIMIT` and `... create CHATLOG`,
+# paste the printed IDs here and uncomment:
+# [[kv_namespaces]]
+# binding = "RATELIMIT"
+# id = "..."
+#
+# [[kv_namespaces]]
+# binding = "CHATLOG"
+# id = "..."
+
+# Optional: route through Cloudflare AI Gateway for budget cap + logging.
+# Create a gateway at dash.cloudflare.com -> AI -> AI Gateway, then:
+# [vars]
+# AI_GATEWAY_URL = "https://gateway.ai.cloudflare.com/v1/<account>/<gateway>/anthropic"
+
+# Secret (NEVER commit): set via `wrangler pages secret put ANTHROPIC_API_KEY`
+# For local dev, put it in .dev.vars (gitignored): ANTHROPIC_API_KEY=sk-ant-...
