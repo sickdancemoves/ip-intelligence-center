@@ -1,0 +1,22 @@
+{
+  "name": "ip-intelligence-center",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "extract": "node scripts/extract-text.mjs",
+    "manifest": "node scripts/build-manifest.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "wrangler pages dev public --compatibility-date=2026-01-01",
+    "deploy": "wrangler pages deploy public"
+  },
+  "dependencies": {
+    "marked": "^14.1.0"
+  },
+  "devDependencies": {
+    "pdf-parse": "^1.1.1",
+    "xlsx": "^0.18.5",
+    "node-html-parser": "^7.0.0",
+    "wrangler": "^4.0.0"
+  }
+}
