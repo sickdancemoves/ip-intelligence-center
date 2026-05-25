@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-05-26T00:00:00Z",
+  "elevator_pitch": "Dindix is LaFinteca's new Brazilian Instituição de Pagamento — a regulated Conta PJ that fits inside the multi-bank reality of Brazilian finance teams rather than trying to replace their primary bank. The brand argument is taste: 'Uma Conta PJ. Considerada.'",
+  "elevator_pitch_pt": "Uma Conta PJ. Considerada. Uma Instituição de Pagamento operada pela LaFinteca para equipes financeiras de PMEs brasileiras que já vivem em uma realidade multi-banco e precisam de visibilidade, controle e operação bem-feita — não de mais um banco.",
+  "kpis": [
+    { "label": "Competitors analyzed", "value": "5", "note": "Asaas · Cora · Conta Simples · Nubank · Stone" },
+    { "label": "Source documents",     "value": "21" },
+    { "label": "Stakeholders interviewed", "value": "3", "note": "Omar (Product) · Diego (Marketing) · Dima (CEO)" },
+    { "label": "FAQ items drafted",    "value": "46", "note": "14 DONE · 14 IN VALIDATION · 14 DRAFTING · 4 EXCLUDE" },
+    { "label": "Production milestones", "value": "2", "note": "M1 LaFinteca (29 Jun) · M2 Dindix (Dec TBC)" },
+    { "label": "Confluence sections",  "value": "14", "note": "Product specs synced from PL space" }
+  ],
+  "what_we_know": [
+    "Brazil has digitized payments faster than it digitized financial control — Brazilians hold 6 accounts on average; 16% of SMEs switched their main business bank in the last year.",
+    "The competitive set's brand-platform maturity is split: Stone + Nubank are fully codified (Tier 1), Cora + Conta Simples have distinctive voices but underbuilt channels (Tier 2), Asaas is mid-repositioning (Tier 3).",
+    "60% of competitors have invisible founders on social — only Nubank and Conta Simples run intentional founder amplification loops.",
+    "Asaas's Radar newsletter (42.5K subs) is the most underrated competitive asymmetry: Nubank has 5.97M followers and zero LinkedIn newsletter subs.",
+    "Conta Simples's Claude integration (April 29 2026) is the only AI-in-finance brand moment in Brazilian fintech right now — first-mover window is open.",
+    "The brand foundation is exceptionally well-developed for a pre-launch IP: essence, values, voice, no-go list, cultural reference stack all locked.",
+    "All 3 stakeholders unanimously named 'looking like just another fintech' as the #1 brand risk — the no-go list (no emojis, no celebrity, no empreendedor mythology) is a leadership mandate, not a quirk."
+  ],
+  "what_were_testing": [
+    "TWO-STAGE LAUNCH: Soft launch under LaFinteca brand at M1 (June) → rebrand to Dindix at M2 (December) when Pix arrives. Hypothesis: this protects the Dindix brand premiere from MVP rough edges.",
+    "TARGET PIVOT: Marketing research (April) said iGaming + E-commerce + Import/Export. Brand foundation (May) says finance teams at traditional Brazilian PMEs. These are different audiences with different acquisition costs.",
+    "BRAND-FIRST GTM: The brand platform is far more developed than the GTM funnel. Hypothesis is that brand discipline compounds while funnel mechanics can be added later.",
+    "FOUNDER VOICE: Dima envisions an 'institutional reference,' but no founder activation strategy is documented yet."
+  ],
+  "open_questions": [
+    "Which target wins — iGaming/ecommerce merchants (market research) or PME finance teams (brand foundation)?",
+    "When does the Dindix brand go live publicly? M2 is 'December?' in the GTM doc.",
+    "Will Dima Rukin (CEO) be activated on LinkedIn? The brand thesis points there but the GTM plan doesn't.",
+    "Anthropic API key + Cloudflare deploy not yet wired — chat is local-only until then.",
+    "Where do tariffs sit? FAQ has 'Quais são as taxas? TBD' as an unresolved item owned by Producto.",
+    "FGC coverage? Data-protection answer? Multiple Segurança items are still DRAFTING.",
+    "The dindixsite.netlify.app preview suggests a separate site staging; relationship to this Intelligence Center is not yet defined."
+  ],
+  "strategic_takeaway": "Dindix has a sharp brand thesis ('Uma Conta PJ. Considerada.') and an underbuilt GTM. The competitive set's biggest gap is editorial restraint and founder activation — both are explicit Dindix strengths waiting to be expressed. The single most consequential unresolved question is the target pivot: marketing research and brand foundation are pointing at different audiences.",
+  "next_actions_implied": [
+    "Reconcile target audience definition (iGaming/ecom merchants vs PME finance teams) before launch comms are written",
+    "Finalize M2 date and the LaFinteca → Dindix brand handover ceremony",
+    "Activate Dima Rukin's LinkedIn voice well before M2",
+    "Complete the 14 IN VALIDATION + 14 DRAFTING FAQ items before site launch",
+    "Build product/customer newsletter (LinkedIn or email) — the contested competitive moat is sitting open"
+  ],
+  "source_files_referenced_for_synthesis": [
+    "All 21 files in sources/ + Confluence page 631635969 (Dindix PJ: Product Specs)"
+  ]
+}

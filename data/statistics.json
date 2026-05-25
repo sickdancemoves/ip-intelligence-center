@@ -1,0 +1,185 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-05-26T00:00:00Z",
+  "source_note": "Extracted from 'LF Marketing - B2B Digital Bank Research v2.pdf' (44 pages, April 2026). PDF was image-heavy; text extraction recovered ~10,700 chars of slide-headlines + key data points but missed embedded chart imagery. Numbers below are direct quotes from the document.",
+  "market_overview": "Brazil's digital banking landscape: 80% of total banking operations were digital in 2023 (up from 54% in 2014). By end-2023, Brazilians held an average of 6 accounts per person (vs. 3.5 in 2020). Loyalty is conditional — 16% of SMEs changed their main business bank in the last year. 43% of credit-denied businesses say they would consider switching banks after that experience.",
+  "kpis": [
+    { "label": "Digital banking ops share (BR, 2023)", "value": "80%", "vs_2014": "54%", "source": "Payment Technology & Their Consequences in the Banking Sector, May 2025", "year": 2023 },
+    { "label": "Accounts per Brazilian (end-2023)",      "value": "6",   "vs_2020": "3.5", "source": "Payment Technology Report", "year": 2023 },
+    { "label": "SMEs switching main bank (last year)",    "value": "16%",                  "source": "VISA PME 2025", "year": 2025 },
+    { "label": "Credit-denied → would switch banks",      "value": "43%",                  "source": "VISA PME 2025", "year": 2025 },
+    { "label": "iGaming gross gaming revenue (2025)",     "value": "~US$4.1B",             "source": "Market projection 2025", "year": 2025 },
+    { "label": "iGaming regulated GGR (H1 2025)",         "value": "R$17.4B+",             "year": 2025 },
+    { "label": "iGaming registered players",              "value": "~17.7M",               "year": 2025 },
+    { "label": "Pix share of iGaming payments",           "value": ">50%",                 "year": 2025 },
+    { "label": "BR e-commerce revenue (2025)",            "value": "~R$230–250B (US$36–48B+)", "year": 2025 },
+    { "label": "BR e-commerce YoY growth",                "value": ">10% annually" },
+    { "label": "Mobile share of e-commerce sessions",     "value": "~70%+" },
+    { "label": "BR trade surplus projection (2026)",      "value": "US$70–90B",            "year": 2026 },
+    { "label": "Imports as share of consumer market",     "value": "~26.7%",               "year": "current, highest in recent history" },
+    { "label": "Maritime freight share of cross-border",  "value": "~57%" }
+  ],
+  "pix_adoption": {
+    "summary": "Pix has reshaped Brazilian payments: drives >50% of iGaming payments, surpasses credit cards as primary payment method in e-commerce, fragments operational flows across multiple accounts.",
+    "growth_curve_notes": "Pix creates volume, not visibility. Inflows and outflows are fragmented across accounts; reconciliation remains manual or outsourced to spreadsheets.",
+    "operational_impact": "Payments are instant, but intelligence is not."
+  },
+  "ip_landscape": {
+    "regulator": "BCB (Banco Central do Brasil)",
+    "license_types_in_market": [
+      "Instituição de Pagamento (EMI) — Stone, Pagar.me, Cora (also has SCFI), LaFinteca/Dindix",
+      "Sociedade de Crédito, Financiamento e Investimento (SCFI) — Cora has this in combination",
+      "Full bank license — not held by current direct competitors"
+    ],
+    "bcb_notes": "Highly regulated, highly local, highly competitive field. 'Make regulation a competitive advantage — the kid in the front row getting A+ grades' — Nubank-derived lesson cited in the research.",
+    "regulatory_shift_2025": "iGaming moved from gray to formal licensed market — unlocked institutional interest."
+  },
+  "segments": [
+    {
+      "name": "iGaming",
+      "size": "US$4.1B GGR by 2025; R$17.4B+ regulated H1 2025",
+      "trends": [
+        "Sports betting dominates; casino & live verticals growing fastest among younger players",
+        "Pix drives >50% of payments — checkout friction down, LTV up",
+        "Regulatory shift unlocked institutional interest in 2025"
+      ]
+    },
+    {
+      "name": "E-commerce",
+      "size": "~R$230–250B (~US$36–48B+) in 2025",
+      "trends": [
+        "Online shopping grows 10%+ annually, outpacing general retail",
+        "Mobile = ~70%+ of sessions & baskets",
+        "Digital wallets & Pix > credit cards as primary payment method",
+        "Cross-border e-commerce ~7% of online sales, rising demand for imports"
+      ]
+    },
+    {
+      "name": "Import / Export",
+      "size": "Trade surplus projected US$70–90B in 2026",
+      "trends": [
+        "Top export volume: soybeans, beef, coffee, corn",
+        "Imports = ~26.7% of consumer market (highest share in recent history)",
+        "Maritime freight ~57% of cross-border cargo — logistics cost a key margin driver",
+        "Digital trade docs (Portal Único) improving clearance times but complexity remains"
+      ]
+    },
+    {
+      "name": "PJ Finance Teams (later-stage brand-foundation target)",
+      "size": "Traditional Brazilian PMEs — CFOs, controllers, ops leads operating across 4-6 bank accounts",
+      "trends": [
+        "Multi-bank reality is the norm, not the exception",
+        "Real-time cash visibility is broken — decisions made on estimates and buffers",
+        "Reconciliation and exposure tracking under-automated",
+        "More banks/tools/products = more complexity, not more control"
+      ],
+      "note": "This segment was NOT in the April 2026 market research target list — it emerged in the May 2026 brand foundation as the primary buyer. See timeline + overview for the strategic pivot."
+    }
+  ],
+  "regulatory_state": {
+    "current_phase": "Operational under LaFinteca IP (Instituição de Pagamento) license",
+    "upcoming_changes": [
+      "iGaming licensing fully operational in 2025 — competitive entry possible for licensed IPs",
+      "Open Finance phase 4+ rolling out — multi-bank intelligence becoming more accessible"
+    ]
+  },
+  "competitor_summary_from_research": [
+    {
+      "name": "Stone",
+      "owner": "StoneCo Ltd. (NASDAQ: STNE)",
+      "license": "Instituição de Pagamento (EMI) + acquirer (payments and merchant services). Not a full bank.",
+      "launch_year": 2012,
+      "clients": "~2M+ merchant clients (SMEs and mid-market)",
+      "geography": "Brazil only"
+    },
+    {
+      "name": "Pagar.me",
+      "owner": "StoneCo Ltd. (NASDAQ-listed)",
+      "license": "Instituição de Pagamento (EMI). Not a full bank.",
+      "launch_year": 2013,
+      "clients": "~30,000+ businesses (primarily e-commerce and digital platforms)",
+      "geography": "Brazil only"
+    },
+    {
+      "name": "Cora",
+      "owner": "Cora S.A. (independent, privately held)",
+      "license": "SCFI + Instituição de Pagamento (EMI). Not a full bank.",
+      "launch_year": 2020,
+      "clients": "~1M+ SME accounts",
+      "geography": "Brazil only"
+    }
+  ],
+  "competitive_positioning_quadrants": {
+    "axes": ["Emotional ↔ Functional", "Corp ↔ Innovator"],
+    "lafinteca_positioning": {
+      "mvp_entry_point": "I'll help you operate easier (Functional × Corp-adjacent)",
+      "future_space": "I'll make your life easier (Emotional × Innovator)"
+    },
+    "what_we_are": "LaFinteca exists for businesses whose operations no longer fit inside a single bank. Support high-volume, cross-border, and operational flows where money moves fast, but visibility/timing/control are missing."
+  },
+  "unmet_need_thesis": "Definitely, not another bank account. It's a center for fragmented payments and daily operations.",
+  "key_lessons_cited": [
+    "Customer love is the ultimate moat: Experience.",
+    "Crisis demands radical transparency: Honesty.",
+    "Build your team around your gaps: Outsiders need insiders.",
+    "Make regulation a competitive advantage: 'the kid in the front row' getting A+ grades.",
+    "Think big but start focused: Nubank started with one product (credit cards) in one market (Brazil) before expanding.",
+    "Culture is set in crucible moments: Walk the talk."
+  ],
+  "mvp_bankeiro_definition": {
+    "what": "A regulated Brazilian BRL payment account with a web-based interface to run daily payment operations.",
+    "capabilities": [
+      "Hold funds in a Brazilian BRL account connected to local payment rails",
+      "Secure web banking access (username + password, SMS validation)",
+      "Real-time balance + recent incoming and outgoing transactions",
+      "Full account statements including Pix, TED, and internal transfers",
+      "Export statements for reconciliation, accounting, audits, internal reporting"
+    ],
+    "target_merchants_in_research": ["iGaming", "E-commerce", "Import / Export"],
+    "target_strategy_in_research": "Top 100 companies in each target group"
+  },
+  "brand_architecture_options_evaluated": [
+    {
+      "model": "House of Brands",
+      "pros": ["Protects brands from transferable crisis", "Creative freedom for strategies/names/logos/campaigns", "Demonstrates group growth"],
+      "cons": ["Too much freedom = less synergy", "Financial disadvantages and management capacity", "Higher investment of time and resources", "If main brand isn't strong, can't strengthen sub-brands"],
+      "selected": true,
+      "note": "Brand foundation explicitly committed to House of Brands — Dindix standalone, LaFinteca implicit (legal footer only)."
+    },
+    {
+      "model": "Endorsed Branded House",
+      "pros": ["Powerful unique brand", "Sub-brands benefit from LF positioning", "Cost-effective visibility", "Easier internal management", "Easier recognition for consumers", "Better brand awareness"],
+      "cons": ["Low differentiation between products", "Crisis can compromise whole brand", "Harder to hit new target audiences"]
+    },
+    {
+      "model": "Monolithic Branded House",
+      "pros": [], "cons": [],
+      "note": "Detailed pros/cons not present in extracted text — only header found."
+    }
+  ],
+  "naming_options_explored": [
+    "ContaFlow", "(O) Flow", "(O) Fluxo*", "ContÁgil",
+    "Pronta*", "Velo", "O Atlas", "O Farol*",
+    "A Conta", "Conto", "Contaí",
+    "Parceiro", "Destrava*", "Primio", "Mercato"
+  ],
+  "key_quotes": [
+    { "quote": "Brazil digitized payments faster than it could digitize financial control.", "context": "Repeated as the core insight in market research AND brand foundation — the central organizing thesis." },
+    { "quote": "Payments are instant, but intelligence is not.", "context": "Diagnoses the operational pain in multi-bank Brazilian reality." },
+    { "quote": "More products ≠ fewer problems. More banks and APIs add complexity, not control.", "context": "Anti-feature-bloat positioning rationale." },
+    { "quote": "Our ambition is not to replace banks. It is to become an operational partner businesses rely on every day.", "context": "Role definition for LaFinteca Group." }
+  ],
+  "gtm_roadmap_preview_from_research": {
+    "timeline_visible_in_pdf": "Jan → Feb → Mar → Apr 2026 phasing visible",
+    "tracks": [
+      "Naming", "Brand / Visual ID", "MVP Ready", "Content Strategy",
+      "Business Strategy", "Marketing / PR Strategy", "Market Research",
+      "Website + SM Dev", "Backend Activation", "Corp Assets (Sales / Product)",
+      "Launch Plan", "Bankeiro Integration", "Brand Registry",
+      "Teaser?", "Leads", "Influencers?", "PR Prep", "PR Launch", "Sales Strategy"
+    ]
+  },
+  "source_files": [
+    "sources/LF Marketing - B2B Digital Bank Research v2.pdf"
+  ]
+}

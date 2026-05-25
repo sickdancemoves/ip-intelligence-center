@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "synced_at": "2026-05-25T23:10:27.288Z",
+  "page_id": "631635969",
+  "page_url": "https://lafinteca.atlassian.net/wiki/spaces/PL/pages/631635969/Dindix+PJ+Product+Specs",
+  "title": "Dindix PJ: Product Specs",
+  "status": "current",
+  "sync_note": "Pulled from Atlassian MCP. Page contains 14 sections with mixed maturity — Context, Customer Profile, Opportunities tree, NOW/Next/Later vision are populated; Value Proposition canvas contains placeholder text (sdfd, dsds), Prioritization Criteria and Success Metrics are empty. Document is actively work-in-progress.",
+  "sections": [
+    {
+      "heading": "(intro)",
+      "level": 0,
+      "content_markdown": "Purpose of the document\n\n• Have a clear vision of what problems and clients are we targeting\n\n• Understand major features for now, next and later for our app and clients based on needs and effort\n\nContributors:     Useful Docs: Market research (screenshots):  :MB Labs Prototype:   Status:",
+      "completeness": "populated"
+    },
+    {
+      "heading": "Context",
+      "level": 2,
+      "content_markdown": "The licence to operate as a IP-MEI allows companies to offer financial services. To offer them, it’s required to integrate to specific BACEN systems. To guarantee we can have a functional product within 6 months, so we dont loose the license, we decided to integrate to the TED system, due to its low effort. This integration allows LF to operate TED, manage account balance and top it up. Later, once we connect to other BACEN systems, we will be able to offer Pix and other services.\n\nMBLabs offered us a white label structure containing blocks of features that can be flagged in or out of the project. LaFinteca hired the Account, Profile, Onboarding, TED and Pix modules for the MVP: figma.\n\nGoals > Problem > Method\n\n• Goal 1: Have a clear vision of what problems and clients are we targetingProblem: who is our target? what are those companies profiles and behavior look like? what is valuable to them? what are they problems?Method: Research > 1. Customer Profile\n\n• Goal 2: Understand major features for now, next and later for our app and clients based on needs and effortwhat feature can we actually built with our license? what will be the MVP and based on what criteria it will evolve to new features?Method: Customer Profile > 2. Value Proposition Canvas > 3. Opportunities Tree + Prioritization Criteria > 4. Product vision: Now Next Later",
+      "completeness": "populated"
+    },
+    {
+      "heading": "1. Customer Profile",
+      "level": 2,
+      "content_markdown": "• [needs] What are those customers needs and pains? what are their JTBD/Use cases?\n\n• how are they attended so far in Brasil?\n\nMEI/Individual\n\nSmall and Medium Companies\n\nHigh Risk Merchants\n\n• [solutions in the market] Cuales son servicios que ofrecen para B2B: seguros, microcréditosdito, dan credito de PJ? Pago de nominas, tarjetas, etc\n\n• [competitors] Cuales son los competidores and how do they do?",
+      "completeness": "populated"
+    },
+    {
+      "heading": "2. Value Proposition",
+      "level": 2,
+      "content_markdown": "MEI/Individuals\n\nRevenue:\n\nCustomer Jobs\n\nsdfd\n\nsddfds\n\nsdfdf\n\nsddfsfds\n\nsdfdfsf\n\nPains\n\ndsds\n\nGains\n\nsdfds\n\nPain Releafers\n\nGain Creators\n\nFeatures\n\nLimited/SME\n\nRevenue:\n\nCustomer Jobs\n\nsdfd\n\nsddfds\n\nsdfdf\n\nsddfsfds\n\nsdfdfsf\n\nPains\n\ndsds\n\nGains\n\nsdfds\n\nPain Releafers\n\nGain Creators\n\nFeatures",
+      "completeness": "placeholder"
+    },
+    {
+      "heading": "3. Opportunity Tree + Prioritization Criteria",
+      "level": 2,
+      "content_markdown": "",
+      "completeness": "empty"
+    },
+    {
+      "heading": "Oppportunities",
+      "level": 2,
+      "content_markdown": "In this sense, the table below provides a list with all available products within IP-MEI, along with its systemic effort and perceived value to our merchants, as an attempt to see all opportunities and prioritize them according to our clients problems and needs.\n\nTABLE:\nService | Description | BACEN System | Dependencia Sistemica | Valor para o cliente\nCadastro de clientes |  | CCS/Unicad | Done | \nAporte e Saque | Receber depósitos e permitir retiradas de recursos. | CCS Sisbacen/COAF SBR (encerramento) | Done | \nTED e DOC | Realizar transferências para contas em outras instituições. | STR | Done | \nManutenção de Saldo: | Custodiar o dinheiro do cliente (que deve ficar obrigatoriamente alocado em conta específica no Banco Central ou em Títulos Públicos Federais). | Conta de Liquidação | Done | \nQR Codes Estaticos | Gerar códigos para pagamentos e recebimentos | QR Estatico: nao precisa de conexao | Done | \nTransferências Internas | Envio de valores entre contas da mesma instituição (P2P) |  |  | \nQR Codes Dinamicos | Gerar códigos para pagamentos e recebimentos | QR Dinamico: DICTA | To-be-done | \nCartões Pré-pagos | Emissão de cartões físicos ou virtuais (que funcionam na \"função débito\" para o usuário). | Nuclea | To-be-done | \nPix | Envio e recebimento de transferências instantâneas. | SPI DICTA | To-be-done | \nPix Saque/Troco | Saque e Pix Troco. | SPI DICTA | To-be-done | \nPix Agendado |  | SPI DICTA | To-be-done | \nPix Parcelado |  | SCR (Sistema de Informações de Crédito)Nuclea SPI | To-be-done | \nLiquidação de Boletos | Permitir que o cliente pague contas de consumo (água, luz) e boletos bancários utilizando o saldo da conta. | Nuclea | To-be-done | \n[Cobranca] Emissão de Boletos | A IP pode emitir boletos para que seu cliente (PJ, por exemplo) receba pagamentos de terceiros. | Nuclea | To-be-done | \nWallets (Carteiras Digitais): | Armazenar dados de pagamento para compras rápidas | ? | To-be-done | \nGateway de Pagamento: | Facilitar o checkout em e-commerces. |  |  | \nSeguros | Atuacao como correspondente bancário ou parceira de outras instituições |  |  | \nInvestimentos | Atuacao como correspondente bancário ou parceira de outras instituições |  |  | \nCâmbio | Facilitar remessas internacionais via parceiros autorizados. |  |  | \nCredit |  |  | junto com um banco | \nSubadquirent |  |  |  | \nCRM services |  |  |  | ",
+      "completeness": "populated"
+    },
+    {
+      "heading": "Prioritization Criteria",
+      "level": 2,
+      "content_markdown": "",
+      "completeness": "empty"
+    },
+    {
+      "heading": "4. Product Vision: Now Next Later",
+      "level": 2,
+      "content_markdown": "",
+      "completeness": "empty"
+    },
+    {
+      "heading": "Product Vision / Now-Next-Later",
+      "level": 2,
+      "content_markdown": "Based on the analysis above, the following Product Vision is suggested\n\nNow\n\nCuenta Business Pagos\n\nTED (in and out)\n\nNext\n\nPix\n\nLater\n\nCashback?\n\nTarjeta Debito Pre Pago\n\nControl de reconciliacion\n\nSeguro para socios?\n\nTap to Pay\n\ntarjeta comida\n\nbeneficios de cuenta PJ (descuentos, classpass, uber para funcionarios, Airport Lounge, descuento en creche, escuela)\n\nAI Agents",
+      "completeness": "populated"
+    },
+    {
+      "heading": "NOW: MVP",
+      "level": 2,
+      "content_markdown": "",
+      "completeness": "empty"
+    },
+    {
+      "heading": "A) Jobs to be done",
+      "level": 3,
+      "content_markdown": "Abrir a conta:\n\ntemrs and conditions in a different webpage\n\nTED (Pay-out): transfer money\n\n• Select or Add contactsAdd contact > Search for destination bank > Fill in bank account details > Save\n\n• Perform transferSelect pre-registered account/contact for transferEnter contact data > Enter amount > Select source account (balance)Schedule transfer for a future date or transfer nowSend transfer receipt\n\n• Manage contactsEdit contact informationDelete contacts *mvp?(\n\n• Claim for Disputes (Chargeback)\n\n• Repeat same transaction (not mvp)\n\nTED (Pay-in):\n\n1. Add funds (or Top up)Amount > Choose payment method (Bank transfer)\n\n1. Request money from other contact\n\nConta de Pagamento:\n\n1. View statement (or Check balance/activity)Recent activityFuture entries (or Pending transactions / Scheduled payments)Transaction history – with the ability to download, filter, and search transactions\n\n1. View a specific transaction to get the receipt\n\n1. View a specific transaction to dispute it (chargeback)",
+      "completeness": "populated"
+    },
+    {
+      "heading": "B) Definition of Sucess",
+      "level": 3,
+      "content_markdown": "",
+      "completeness": "empty"
+    },
+    {
+      "heading": "C) Success Metrics",
+      "level": 3,
+      "content_markdown": "",
+      "completeness": "empty"
+    },
+    {
+      "heading": "Benchmark",
+      "level": 2,
+      "content_markdown": "Sheet: Players in Brazil and what they offer\n\nTABLE:\nNubank | Asaa |  | \nNubank |  |  | \n\nContext and Problem:\n\nwe are about to launch an IP to be able to offer Pix as a payment method for high and low risk merchants. But as an IP, we are aloud to offer more products within the same scope. To address what should we offer as a Conta PJ, we did this research that aims to:\n\n1. tra’car um panorama de como 'e o mercado, os clientes, suas necessidades e quais sao as solucoes oferecidas\n\n1. entender o tamanho das oportunidades (impacto)\n\n1. entender onde podemos entrar e quais ficam pra depois com base em risco regulat’orio;\n\nInitial questions to guide the research:\n\n• [key partners]\n\n• [segments]\n\n• [resources/risks] Regulation constrains: what can we do as an EMI and what cant we offer? what kind of license do we need for others?",
+      "completeness": "populated"
+    }
+  ],
+  "raw_markdown": "# (intro)\n\nPurpose of the document\n\n• Have a clear vision of what problems and clients are we targeting\n\n• Understand major features for now, next and later for our app and clients based on needs and effort\n\nContributors:     Useful Docs: Market research (screenshots):  :MB Labs Prototype:   Status:\n\n## Context\n\nThe licence to operate as a IP-MEI allows companies to offer financial services. To offer them, it’s required to integrate to specific BACEN systems. To guarantee we can have a functional product within 6 months, so we dont loose the license, we decided to integrate to the TED system, due to its low effort. This integration allows LF to operate TED, manage account balance and top it up. Later, once we connect to other BACEN systems, we will be able to offer Pix and other services.\n\nMBLabs offered us a white label structure containing blocks of features that can be flagged in or out of the project. LaFinteca hired the Account, Profile, Onboarding, TED and Pix modules for the MVP: figma.\n\nGoals > Problem > Method\n\n• Goal 1: Have a clear vision of what problems and clients are we targetingProblem: who is our target? what are those companies profiles and behavior look like? what is valuable to them? what are they problems?Method: Research > 1. Customer Profile\n\n• Goal 2: Understand major features for now, next and later for our app and clients based on needs and effortwhat feature can we actually built with our license? what will be the MVP and based on what criteria it will evolve to new features?Method: Customer Profile > 2. Value Proposition Canvas > 3. Opportunities Tree + Prioritization Criteria > 4. Product vision: Now Next Later\n\n## 1. Customer Profile\n\n• [needs] What are those customers needs and pains? what are their JTBD/Use cases?\n\n• how are they attended so far in Brasil?\n\nMEI/Individual\n\nSmall and Medium Companies\n\nHigh Risk Merchants\n\n• [solutions in the market] Cuales son servicios que ofrecen para B2B: seguros, microcréditosdito, dan credito de PJ? Pago de nominas, tarjetas, etc\n\n• [competitors] Cuales son los competidores and how do they do?\n\n## 2. Value Proposition\n\nMEI/Individuals\n\nRevenue:\n\nCustomer Jobs\n\nsdfd\n\nsddfds\n\nsdfdf\n\nsddfsfds\n\nsdfdfsf\n\nPains\n\ndsds\n\nGains\n\nsdfds\n\nPain Releafers\n\nGain Creators\n\nFeatures\n\nLimited/SME\n\nRevenue:\n\nCustomer Jobs\n\nsdfd\n\nsddfds\n\nsdfdf\n\nsddfsfds\n\nsdfdfsf\n\nPains\n\ndsds\n\nGains\n\nsdfds\n\nPain Releafers\n\nGain Creators\n\nFeatures\n\n## 3. Opportunity Tree + Prioritization Criteria\n\n\n\n## Oppportunities\n\nIn this sense, the table below provides a list with all available products within IP-MEI, along with its systemic effort and perceived value to our merchants, as an attempt to see all opportunities and prioritize them according to our clients problems and needs.\n\nTABLE:\nService | Description | BACEN System | Dependencia Sistemica | Valor para o cliente\nCadastro de clientes |  | CCS/Unicad | Done | \nAporte e Saque | Receber depósitos e permitir retiradas de recursos. | CCS Sisbacen/COAF SBR (encerramento) | Done | \nTED e DOC | Realizar transferências para contas em outras instituições. | STR | Done | \nManutenção de Saldo: | Custodiar o dinheiro do cliente (que deve ficar obrigatoriamente alocado em conta específica no Banco Central ou em Títulos Públicos Federais). | Conta de Liquidação | Done | \nQR Codes Estaticos | Gerar códigos para pagamentos e recebimentos | QR Estatico: nao precisa de conexao | Done | \nTransferências Internas | Envio de valores entre contas da mesma instituição (P2P) |  |  | \nQR Codes Dinamicos | Gerar códigos para pagamentos e recebimentos | QR Dinamico: DICTA | To-be-done | \nCartões Pré-pagos | Emissão de cartões físicos ou virtuais (que funcionam na \"função débito\" para o usuário). | Nuclea | To-be-done | \nPix | Envio e recebimento de transferências instantâneas. | SPI DICTA | To-be-done | \nPix Saque/Troco | Saque e Pix Troco. | SPI DICTA | To-be-done | \nPix Agendado |  | SPI DICTA | To-be-done | \nPix Parcelado |  | SCR (Sistema de Informações de Crédito)Nuclea SPI | To-be-done | \nLiquidação de Boletos | Permitir que o cliente pague contas de consumo (água, luz) e boletos bancários utilizando o saldo da conta. | Nuclea | To-be-done | \n[Cobranca] Emissão de Boletos | A IP pode emitir boletos para que seu cliente (PJ, por exemplo) receba pagamentos de terceiros. | Nuclea | To-be-done | \nWallets (Carteiras Digitais): | Armazenar dados de pagamento para compras rápidas | ? | To-be-done | \nGateway de Pagamento: | Facilitar o checkout em e-commerces. |  |  | \nSeguros | Atuacao como correspondente bancário ou parceira de outras instituições |  |  | \nInvestimentos | Atuacao como correspondente bancário ou parceira de outras instituições |  |  | \nCâmbio | Facilitar remessas internacionais via parceiros autorizados. |  |  | \nCredit |  |  | junto com um banco | \nSubadquirent |  |  |  | \nCRM services |  |  |  | \n\n## Prioritization Criteria\n\n\n\n## 4. Product Vision: Now Next Later\n\n\n\n## Product Vision / Now-Next-Later\n\nBased on the analysis above, the following Product Vision is suggested\n\nNow\n\nCuenta Business Pagos\n\nTED (in and out)\n\nNext\n\nPix\n\nLater\n\nCashback?\n\nTarjeta Debito Pre Pago\n\nControl de reconciliacion\n\nSeguro para socios?\n\nTap to Pay\n\ntarjeta comida\n\nbeneficios de cuenta PJ (descuentos, classpass, uber para funcionarios, Airport Lounge, descuento en creche, escuela)\n\nAI Agents\n\n## NOW: MVP\n\n\n\n### A) Jobs to be done\n\nAbrir a conta:\n\ntemrs and conditions in a different webpage\n\nTED (Pay-out): transfer money\n\n• Select or Add contactsAdd contact > Search for destination bank > Fill in bank account details > Save\n\n• Perform transferSelect pre-registered account/contact for transferEnter contact data > Enter amount > Select source account (balance)Schedule transfer for a future date or transfer nowSend transfer receipt\n\n• Manage contactsEdit contact informationDelete contacts *mvp?(\n\n• Claim for Disputes (Chargeback)\n\n• Repeat same transaction (not mvp)\n\nTED (Pay-in):\n\n1. Add funds (or Top up)Amount > Choose payment method (Bank transfer)\n\n1. Request money from other contact\n\nConta de Pagamento:\n\n1. View statement (or Check balance/activity)Recent activityFuture entries (or Pending transactions / Scheduled payments)Transaction history – with the ability to download, filter, and search transactions\n\n1. View a specific transaction to get the receipt\n\n1. View a specific transaction to dispute it (chargeback)\n\n### B) Definition of Sucess\n\n\n\n### C) Success Metrics\n\n\n\n## Benchmark\n\nSheet: Players in Brazil and what they offer\n\nTABLE:\nNubank | Asaa |  | \nNubank |  |  | \n\nContext and Problem:\n\nwe are about to launch an IP to be able to offer Pix as a payment method for high and low risk merchants. But as an IP, we are aloud to offer more products within the same scope. To address what should we offer as a Conta PJ, we did this research that aims to:\n\n1. tra’car um panorama de como 'e o mercado, os clientes, suas necessidades e quais sao as solucoes oferecidas\n\n1. entender o tamanho das oportunidades (impacto)\n\n1. entender onde podemos entrar e quais ficam pra depois com base em risco regulat’orio;\n\nInitial questions to guide the research:\n\n• [key partners]\n\n• [segments]\n\n• [resources/risks] Regulation constrains: what can we do as an EMI and what cant we offer? what kind of license do we need for others?",
+  "source_files": []
+}

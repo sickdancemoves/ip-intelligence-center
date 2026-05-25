@@ -1,0 +1,222 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-05-25T23:11:36.973Z",
+  "project": "IP Intelligence Center — Dindix research consolidation",
+  "sections": {
+    "overview": {
+      "title": "Overview",
+      "data_file": "data/overview.json",
+      "summary": "Elevator pitch, 6 KPIs, what-we-know/testing/open-questions."
+    },
+    "market": {
+      "title": "Market & Stats",
+      "data_file": "data/statistics.json",
+      "summary": "14 KPIs, 4 segments, 15 naming options explored."
+    },
+    "competitors": {
+      "title": "Competitors",
+      "data_file": "data/competitors.json",
+      "summary": "5 competitors (channel intelligence): Nubank, Stone Co., Asaas, Cora, Conta Simples"
+    },
+    "brand": {
+      "title": "Brand",
+      "data_file": "data/brand.json",
+      "summary": "Identity: Dindix. Essence: Uma Conta PJ. Considerada.. 4 embeds."
+    },
+    "gtm": {
+      "title": "GTM Plans",
+      "data_file": "data/gtm-plans.json",
+      "summary": "2 production milestones, 4 customer journey areas, 5 user flows."
+    },
+    "product": {
+      "title": "Product Specs",
+      "data_file": "data/confluence-product-specs.json",
+      "summary": "14 sections from Confluence page 631635969. Status: current"
+    },
+    "faq": {
+      "title": "FAQ",
+      "data_file": "data/faq.json",
+      "summary": "46 FAQ items across 7 categories. Status: {\"total_items\":33,\"done\":14,\"in_validation\":14,\"excluded\":3,\"drafting\":2}"
+    },
+    "stakeholders": {
+      "title": "Stakeholder Insights",
+      "data_file": "data/stakeholders.json",
+      "summary": "3 respondents, 5 themes (incl. notable divergences on target and personality)."
+    },
+    "historical": {
+      "title": "Historical",
+      "data_file": "data/timeline.json",
+      "summary": "15 milestones, 3 themes."
+    }
+  },
+  "documents": [
+    {
+      "id": "e0de023e4d",
+      "filename": "Brand Guidelines - Dindix.pdf",
+      "kind": "pdf",
+      "chars": 2792,
+      "source_file": "sources/Brand Guidelines - Dindix.pdf",
+      "extracted_file": "data/extracted/e0de023e4d.json"
+    },
+    {
+      "id": "cdaad809ec",
+      "filename": "Dindix Landing Page (Internal).fig",
+      "kind": "fig",
+      "chars": 0,
+      "source_file": "sources/Dindix Landing Page (Internal).fig",
+      "extracted_file": "data/extracted/cdaad809ec.json"
+    },
+    {
+      "id": "b821753e5c",
+      "filename": "Dindix_GTM_Plan_LaFinteca.pdf",
+      "kind": "pdf",
+      "chars": 3087,
+      "source_file": "sources/Dindix_GTM_Plan_LaFinteca.pdf",
+      "extracted_file": "data/extracted/b821753e5c.json"
+    },
+    {
+      "id": "cc692e960c",
+      "filename": "Dindix_GTM_Plan_LaFinteca.pptx",
+      "kind": "pptx",
+      "chars": 0,
+      "source_file": "sources/Dindix_GTM_Plan_LaFinteca.pptx",
+      "extracted_file": "data/extracted/cc692e960c.json"
+    },
+    {
+      "id": "199dc00077",
+      "filename": "FAQ Dindix 25052026.xlsx",
+      "kind": "xlsx",
+      "chars": 0,
+      "source_file": "sources/FAQ Dindix 25052026.xlsx",
+      "extracted_file": "data/extracted/199dc00077.json"
+    },
+    {
+      "id": "d04bf40683",
+      "filename": "LF Marketing - B2B Digital Bank Research v2.pdf",
+      "kind": "pdf",
+      "chars": 10722,
+      "source_file": "sources/LF Marketing - B2B Digital Bank Research v2.pdf",
+      "extracted_file": "data/extracted/d04bf40683.json"
+    },
+    {
+      "id": "b4d754cee6",
+      "filename": "Questionario_Stakeholders_V2 (Omar).pdf",
+      "kind": "pdf",
+      "chars": 5850,
+      "source_file": "sources/Questionario_Stakeholders_V2 (Omar).pdf",
+      "extracted_file": "data/extracted/b4d754cee6.json"
+    },
+    {
+      "id": "abf40a1cef",
+      "filename": "Questionario_Stakeholders_V3 (Diego).pdf",
+      "kind": "pdf",
+      "chars": 4978,
+      "source_file": "sources/Questionario_Stakeholders_V3 (Diego).pdf",
+      "extracted_file": "data/extracted/abf40a1cef.json"
+    },
+    {
+      "id": "ad494bcef1",
+      "filename": "Questionario_Stakeholders_V4 (Dima).pdf",
+      "kind": "pdf",
+      "chars": 3221,
+      "source_file": "sources/Questionario_Stakeholders_V4 (Dima).pdf",
+      "extracted_file": "data/extracted/ad494bcef1.json"
+    },
+    {
+      "id": "6ee49d802a",
+      "filename": "asaas-channel-report.html",
+      "kind": "html",
+      "chars": 20163,
+      "source_file": "sources/asaas-channel-report.html",
+      "extracted_file": "data/extracted/6ee49d802a.json"
+    },
+    {
+      "id": "2e78f1ff89",
+      "filename": "conta-simples-channel-report.html",
+      "kind": "html",
+      "chars": 20796,
+      "source_file": "sources/conta-simples-channel-report.html",
+      "extracted_file": "data/extracted/2e78f1ff89.json"
+    },
+    {
+      "id": "fc8d81c6c2",
+      "filename": "cora-channel-report.html",
+      "kind": "html",
+      "chars": 20907,
+      "source_file": "sources/cora-channel-report.html",
+      "extracted_file": "data/extracted/fc8d81c6c2.json"
+    },
+    {
+      "id": "ff75f5db1c",
+      "filename": "dindix-brand-platform-matrix - Brand Platform Matrix.csv",
+      "kind": "csv",
+      "chars": 18176,
+      "source_file": "sources/dindix-brand-platform-matrix - Brand Platform Matrix.csv",
+      "extracted_file": "data/extracted/ff75f5db1c.json"
+    },
+    {
+      "id": "d5858be88f",
+      "filename": "dindix-competitive-matrix - Competitive Matrix.csv",
+      "kind": "csv",
+      "chars": 9723,
+      "source_file": "sources/dindix-competitive-matrix - Competitive Matrix.csv",
+      "extracted_file": "data/extracted/d5858be88f.json"
+    },
+    {
+      "id": "722afaa71c",
+      "filename": "dindix_brand_foundation.pdf",
+      "kind": "pdf",
+      "chars": 4155,
+      "source_file": "sources/dindix_brand_foundation.pdf",
+      "extracted_file": "data/extracted/722afaa71c.json"
+    },
+    {
+      "id": "9c01630718",
+      "filename": "dindix_brand_platform_three_views.html",
+      "kind": "html",
+      "chars": 4125,
+      "source_file": "sources/dindix_brand_platform_three_views.html",
+      "extracted_file": "data/extracted/9c01630718.json"
+    },
+    {
+      "id": "6c4679e519",
+      "filename": "dindix_brand_unified_print.html",
+      "kind": "html",
+      "chars": 4161,
+      "source_file": "sources/dindix_brand_unified_print.html",
+      "extracted_file": "data/extracted/6c4679e519.json"
+    },
+    {
+      "id": "8ef398c074",
+      "filename": "dindix_competitive_brand_report_v3.html",
+      "kind": "html",
+      "chars": 25486,
+      "source_file": "sources/dindix_competitive_brand_report_v3.html",
+      "extracted_file": "data/extracted/8ef398c074.json"
+    },
+    {
+      "id": "336f1f8c8f",
+      "filename": "dindix_photo_direction_v3.html",
+      "kind": "html",
+      "chars": 17099,
+      "source_file": "sources/dindix_photo_direction_v3.html",
+      "extracted_file": "data/extracted/336f1f8c8f.json"
+    },
+    {
+      "id": "744e0526ec",
+      "filename": "nubank-mega-report.html",
+      "kind": "html",
+      "chars": 24679,
+      "source_file": "sources/nubank-mega-report.html",
+      "extracted_file": "data/extracted/744e0526ec.json"
+    },
+    {
+      "id": "56faf05354",
+      "filename": "stone-channel-report.html",
+      "kind": "html",
+      "chars": 19317,
+      "source_file": "sources/stone-channel-report.html",
+      "extracted_file": "data/extracted/56faf05354.json"
+    }
+  ]
+}

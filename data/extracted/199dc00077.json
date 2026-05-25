@@ -1,0 +1,601 @@
+{
+  "id": "199dc00077",
+  "filename": "FAQ Dindix 25052026.xlsx",
+  "size": 80353,
+  "mtime": "2026-05-25T19:25:39.505Z",
+  "kind": "xlsx",
+  "sheet_names": [
+    "Sheet1",
+    "Perguntas faltantes",
+    "Sheet3"
+  ],
+  "sheets": {
+    "Sheet1": [
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Site: https://dindixsite.netlify.app/#",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Scope: Onboarding PF and PJ, Conta PJ, Conta PF, TED",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "STATUS",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "PREGUNTAS",
+        "__EMPTY_1": "CONTESTACIONES",
+        "__EMPTY_2": "DUDAS",
+        "__EMPTY_3": "RACI - VALIDACIÓN"
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Sobre a Dindix",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "O que é Dindix?",
+        "__EMPTY_1": "TBD",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "MARKETING"
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "A conta Dindix PJ tem alguma tarifa?",
+        "__EMPTY_1": "Nao, a conta Dindix PJ é uma conta de pagamento totalmente gratuita. ",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "PRODUCTO"
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Quais sao os documentos necessários para abrir uma conta Dindix PJ? Onde obtê-los?",
+        "__EMPTY_1": "Para a análise de abertura, pedimos o envio digital dos seguintes documentos:\nDocumento de constituição: Contrato Social (ultima alteracao), Estatuto Social ou Requerimento de Empresário/MEI.\nComprovante de Inscrição e Situação Cadastral: O cartão CNPJ emitido pela Receita Federal com status \"Ativo\".\nDocumentos de Identificação: RG ou CNH (originais e dentro da validade) de todos os sócios e representantes legais.\nComprovante de faturamento: Relatório dos últimos 12 meses, assinado pelo contador da empresa ou representante legal.\n\nÉ possivel emitir o documento de Situacao Cadastral no site da Receita Federal através do site oficial da Receita Federal",
+        "__EMPTY_2": "Validar com Legal",
+        "__EMPTY_3": "LEGAL"
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Como checar o status da abertura da minha conta?",
+        "__EMPTY_1": "Depois de completar seu cadastro para a abertura de conta, a nossa equipe avaliará o seu pedido e os documentos enviados. Em até ___ dias úteis, você receberá uma atualização sobre a aprovação e criação de sua conta, bem como sobre os próximos passos.",
+        "__EMPTY_2": "como é nosso fluxo de analise de abertura de conta? em quantos dias?",
+        "__EMPTY_3": "LEGAL/COMPLIANCE/OPERATIONS"
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Quem pode abrir a conta?",
+        "__EMPTY_1": "A solicitação da abertura de sua conta dindix PJ deverá ser feita obrigatoriamente por:\n\n1. Sócios-Administradores: Conforme poderes estipulados na cláusula de administração do contrato social.\n2. Procuradores: Representantes com procuração válida que autorize expressamente a abertura e movimentação de contas em instituições financeiras.",
+        "__EMPTY_2": "Validar com Legal",
+        "__EMPTY_3": "LEGAL"
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Posso ter mais de uma pessoa com o mesmo perfil?",
+        "__EMPTY_1": "Sim, dentro dos perfis disponibilizados é possivel cadastrar mais de uma pessoa com o mesmo perfil. A Dindix PJ permite que a sua empresa disponibilize perfis com diferentes acessos e alçadas à conta, sendo eles: ",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "GUILHERME"
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Como criar e gerenciar perfis de acesso?",
+        "__EMPTY_1": "Dentro de seu perfil, você poderá fazer a gestão de usuários na sessão de Segurança e privacidade, onde poderá administrar quais dispositivos e usuários estão conectados, bem como a alçada e limites de cada perfil. Os acessos são por funcionalidade, o que significa que voce poderá criar perfis com acessos a operações distintas, de acordo com as necessidades e escopos da sua empresa.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Abertura de Conta de Pagamaneto",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Qual é o tipo de conta Dindix oferece?",
+        "__EMPTY_1": "A conta Dindix PJ é uma conta de pagamento. Ela permite a realização de saques, pagamentos de contas e transferências entre contas mantidas na mesma instituição e em outras instituições de pagamento ou instituições financeiras (TED e DOC).",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "LEGAL"
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Posso ter mais de uma conta PJ?",
+        "__EMPTY_1": "Sim, você pode abrir mais de uma conta Dindix PJ. Para isso, entre em www.la-finteca.com.br e clique em Abrir Conta. Se precisa acrescentar mais contas para outros colaboradores de sua empresa, basta ir em Perfil > Segurança e Privacidade > Gestão de Usuários.",
+        "__EMPTY_2": "entender com MBLabs e Operations como abrir mais uma, se passa pelo mesmo processo. e uma vez que existe mais de uma conta no nome da pessoa, como ela pode gerenciar todas essas contas e trocar de perfil entre contas de uma maneira simples",
+        "__EMPTY_3": "OPERATIONS BRASIL\nMBLABS"
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Eu posso sacar o dinheiro em algum caixa eletronico? ",
+        "__EMPTY_1": "Ainda não é possivel acessar nossa conta a partir de um caixa eletrônico. Estamos trabalhando nisso! Por enquanto, para sacar dinheiro, você precisará fazer uma transferência para outra conta de sua própria titularidade em um outro banco e providenciar o saque através de seus caixas eletrônicos mais próximos a você.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "PRODUCTO"
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "O saldo parado da minha conta tem rendimento?",
+        "__EMPTY_1": "Não. Por enquanto, a Conta Dindix PJ ainda não tem investimentos atrelados a ela.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "PRODUCTO"
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Como cancelar minha conta?",
+        "__EMPTY_1": "Para cancelar sua Conta Dindix PJ, entre em:\n1. Início > Perfil\n2. Cancelar conta\nDepois disso, basta seguir com os passos orientados nas seguintes telas para solicitar o cancelamento. Na sequência, nossa equipe entrará em contato com o representante da conta. \nSe a conta estiver com saldo no momento da solicitaçåo, você deverá transferir o saldo para uma conta de outro banco e remover suas chaves pix.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "PRODUCTO"
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Houve modificação no quadro de pessoas com acesso a conta, como faço para cancelar somente um acesso?",
+        "__EMPTY_1": "Para gerenciar acessos de usuários, entre em:\n1) Início > Perfil;\n2) Em Segurança e Privacidade, busque a opção Gestão de Perfis ou Gestão de Usuários para alterar ou cancelar perfis.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "MBLABS + LEGAL"
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Como contesto uma transação não reconhecida?",
+        "__EMPTY_1": "Para contestar transações não reconhecidas, siga os seguintes passos:\n1. Entrar em Extrato, \n2. selecionar a transação que não reconhece \n3. Clique em contestar transação\n\nNossa equipe avaliará o caso e entrará em contato caso sejam necessárias outras informações. Em até ___ dias te daremos um posicionamento, mas vocé poderá consultar o status da sua solicitação através de _____.",
+        "__EMPTY_2": "Validar com Operacoes Brasil qual sera o prazo",
+        "__EMPTY_3": "OPERATIONS BRASIL"
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Como incluir novos acessos a pessoas?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "Minha solicitação foi reprovada. O que fazer?",
+        "__EMPTY_1": "Se você quiser entender mais detalhes do motivo de reprovação de sua conta, entre em contato com nossa equipe através dos canais de atendimento expostos no site. ",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "EXCLUDE",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "Posso reabrir uma conta encerrada?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "A Dindix aceita empresas de todos os segmentos? Há restrições de CNAE?",
+        "__EMPTY_1": "A Dindix não possui restrições de CNAE e está aberta a empresas de todos os segmentos de atuação. Para garantir um ambiente seguro e confiável para todos os nossos clientes, realizamos um processo de avaliação cadastral e de compliance (KYC) no momento da abertura da conta, conforme exigido pela regulamentação vigente. Empresas que atendam aos critérios dessa avaliação e que estejam em conformidade com a legislação brasileira são bem-vindas à Dindix.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "EXCLUDE",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "Empresas em recuperação judicial podem abrir conta?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Existe cobrança por TED recebida?",
+        "__EMPTY_1": "Não existe cobrança por TED recebidas, apenas pelas pagas.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Existe cobrança por inatividade de conta?",
+        "__EMPTY_1": "Não. A Conta PJ Dindix não tem mensalidade. A cobrança é feita de acordo com os serviços utilizados, como por exemplo envio de TEDs. Por isso, se a conta está inativa, não haverá cobrança.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "EXCLUDE",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "Como serei informado sobre mudanças de tarifas?",
+        "__EMPTY_1": "Só haver",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Gestão da Conta de Pagamento",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Onde encontrar o comprovante de transferencia?",
+        "__EMPTY_1": "No seu extrato, selecione a transação que gostaria de obter o comprovante e clique em Visualizar comprovante.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "PRODUCTO"
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Como cadastrar contatos para transferência?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "PRODUCTO"
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Existe limite de valor?",
+        "__EMPTY_1": "Não existe limite de valor para as transferências tipo TED.",
+        "__EMPTY_2": "Nao vamos limitar? o BACEN nao impoe nenhum limite para transacoes de TED. Observação: Em casos específicos e raros envolvendo instituições de pagamento não autorizadas ou que utilizam serviços tecnológicos terceirizados de conexão, o Banco Central estipulou um limite de R$ 15.000 por operação de TED",
+        "__EMPTY_3": "PRODUCTO/FINANCAS"
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Qual é o horário limite para que a transferência caia no mesmo dia?",
+        "__EMPTY_1": "Para que a transferencia caia no mesmo dia, ela precisa ser realizar até ås 17h do mesmo dia. Depois desse horário, voce pode programar uma transfêrencia para o proximo dia.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "PRODUCTO"
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Quanto tempo demora para cair?",
+        "__EMPTY_1": "Uma transferência via TED costuma cair na conta do destinatário em poucos minutos, podendo levar até 1 hora, desde que seja realizada em um dia útil, entre as 7h30 e as 16h30h. Os valores aportados por transferência TED serão disponibilizados no mesmo dia útil do recebimento, quando creditados até as 16h30; no dia útil seguinte, para créditos após esse horário.\n\nO T&C prevê até 17h para processamento.",
+        "__EMPTY_2": "(copiei a frase do BACEN)",
+        "__EMPTY_3": "OPERATIONS BRASIL"
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Quais são as taxas?",
+        "__EMPTY_1": "TBD",
+        "__EMPTY_2": "",
+        "__EMPTY_3": "PRODUCTO"
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "Após o cancelamento da conta, o que acontece com o saldo remanescente?",
+        "__EMPTY_1": "Antes de solicitar o cancelamento da conta, você deverá providenciar a transferencia do saldo remanescente para outra conta sua via transferência.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "Existe saldo mínimo obrigatório?",
+        "__EMPTY_1": "Não existe saldo mínimo ou limite de saldo na Conta PJ Dindix. ",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "Como faço um aporte de saldo na conta?",
+        "__EMPTY_1": "Para colocar dinheiro na conta, é necessário fazer uma transferência via Pix ou TED desde uma outra conta à sua conta Dindix PJ.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "Como recebo uma TED de outra instituição? Preciso fazer algo?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "É possível receber TEDs fora do horário bancário?",
+        "__EMPTY_1": "Não, as TEDs são realizadas e recebidas apenas na janela de transferência que determina o Banco Central, das 10h às 17h. As TEDs realizadas fora desse horário serão automaticamente agendadas para o próximo dia útil.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "Meu extrato pode ser usado como documento contábil?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "DONE",
+        "__EMPTY": "nueva",
+        "Perguntas Frequentes - Dindix - MVP": "Em quais formatos posso exportar meu extrato?",
+        "__EMPTY_1": "Você pode exportar seu extrato em PDF ou CSV.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Transferências (TED)",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Conta PF",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "A conta tem mensalidade?",
+        "__EMPTY_1": "Não, a conta Dindix PF é totalmente gratuita.",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "A conta Dindix PF ‘e Conta Corrente ou Conta Poupança?",
+        "__EMPTY_1": "A conta Dindix PJ é uma conta de pagamento. Ela permite a realização de saques, pagamentos de contas e transferências entre contas mantidas na mesma instituição e em outras instituições de pagamento ou instituições financeiras (TED e DOC).",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Posso receber salário nela?",
+        "__EMPTY_1": "Sim, apesar de nao ser uma conta-salario, você pode receber o salário na sua conta Dindix PF de duas formas: a empresa para qual você trabalha poderá cadastrar o envio do seu salário para sua conta Dindix PF ou você mesmo poderá configurar uma portabilidade automatica desde o banco onde você recebe seu salário para a sua conta Dindix PF.",
+        "__EMPTY_2": "o BACEN autoriza que seja pagam salarios pela conta, apesar da categoria da conta nao ser \"conta-salario\". No entanto, eu nao sei se precisamos gerar algum relatorio especial por se tratar de portabilidade ou de salario. Sabem dizer?",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Segurança e Acessos",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "IN VALIDATION",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Como entro em contato com o Dindix?",
+        "__EMPTY_1": "A nossa equipe de atendimento está disponível 24 horas por dia, 7 dias por semana. \n- Telefone: Voce acionar meio dos nossos canais de atendimento, no SAC (11) 5000-5000, para Sao Paulo e regiao metropolitana ou no 0800 500 0000, para demais localidades. E para falar com a Ouvidoria, por meio do (11) 5000-5000 para S~ao Paulo e regioes metropolitanas, ou 0800 500 0000 para demais localidades. ",
+        "__EMPTY_2": "Atualizar numeros; teremos atendimento por chat ou email? qual é o operacional por tras?",
+        "__EMPTY_3": "MARKETING\nOPERATIONS BRASIL"
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "O que fazer se suspeitar que minha conta foi acessada indevidamente?",
+        "__EMPTY_1": "Em caso de transaões não autorizadas, a nossa equipe de atendimento está disponível 24 horas por dia, 7 dias por semana. Voce pode reportar qualquer transação suspeita por meio dos nossos canais de atendimento, no SAC (11) 5000-5000, para Sao Paulo e regiao metropolitana ou no 0800 500 0000, para demais localidades. E para falar com a Ouvidoria, por meio do (11) 5000-5000 para S~ao Paulo e regioes metropolitanas, ou 0800 500 0000 para demais localidades. \n\n",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Como funciona o bloqueio de emergência da conta?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "A Dindix tem cobertura do FGC?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Como a Dindix protege meus dados?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Atendimento",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Qual o prazo de resposta da Ouvidoria?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "Como registro uma reclamação formal?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      },
+      {
+        "": "",
+        "__EMPTY": "",
+        "Perguntas Frequentes - Dindix - MVP": "A Dindix está sujeita à regulação do Banco Central?",
+        "__EMPTY_1": "",
+        "__EMPTY_2": "",
+        "__EMPTY_3": ""
+      }
+    ],
+    "Perguntas faltantes": [
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Onboarding / Abertura de Conta:"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Minha solicitação foi reprovada. O que fazer?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Posso reabrir uma conta encerrada?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "A Dindix aceita empresas de todos os segmentos? Há restrições de CNAE?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Empresas em recuperação judicial podem abrir conta?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Operações e Conta:"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Como é feito o encerramento da conta? Qual o prazo para receber o saldo remanescente?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Existe saldo mínimo obrigatório?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Como faço um aporte de saldo na conta?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Como recebo uma TED de outra instituição? Preciso fazer algo?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "O que acontece com TEDs recebidas fora do horário bancário?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Meu extrato pode ser usado como documento contábil?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Em quais formatos posso exportar meu extrato?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Segurança:"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "O que fazer se suspeitar que minha conta foi acessada indevidamente?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Como funciona o bloqueio de emergência da conta?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "A Dindix tem cobertura do FGC?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Como a Dindix protege meus dados?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Tarifas:"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Existe cobrança por TED recebida?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Existe cobrança por inatividade de conta?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Como serei informado sobre mudanças de tarifas?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Atendimento:"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Qual o prazo de resposta da Ouvidoria?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "Como registro uma reclamação formal?"
+      },
+      {
+        "PERGUNTAS AUSENTES QUE DEVERIAM ESTAR NO FAQ": "A Dindix está sujeita à regulação do Banco Central?"
+      }
+    ],
+    "Sheet3": [
+      {
+        "__EMPTY": "Khipu",
+        "Feb": "1.05 bil",
+        "__EMPTY_1": 0.3688092729,
+        "Mar": "1.48 Bil",
+        "__EMPTY_2": 0.3679761313,
+        "Apr": "703 Mil",
+        "__EMPTY_3": 0.2024186582,
+        "May": 0,
+        "__EMPTY_4": 0
+      },
+      {
+        "__EMPTY": "etpay",
+        "Feb": "449 Mil",
+        "__EMPTY_1": 0.15770987,
+        "Mar": "843 Mil",
+        "__EMPTY_2": 0.2095972153,
+        "Apr": "882 Mil",
+        "__EMPTY_3": 0.2539591132,
+        "May": "207 Mi",
+        "__EMPTY_4": 0.4234860884
+      },
+      {
+        "__EMPTY": "Mach",
+        "Feb": "1.02 Bil",
+        "__EMPTY_1": 0.3582718651,
+        "Mar": "998 Mil",
+        "__EMPTY_2": 0.2481352561,
+        "Apr": "947 Mil",
+        "__EMPTY_3": 0.2726749208,
+        "May": "199 Mil",
+        "__EMPTY_4": 0.4071194763
+      },
+      {
+        "__EMPTY": "Banco Security",
+        "Feb": "328 Mil",
+        "__EMPTY_1": 0.1152089919,
+        "Mar": "701 Mil",
+        "__EMPTY_2": 0.1742913973,
+        "Apr": "941 Mil",
+        "__EMPTY_3": 0.2709473078,
+        "May": "82.8 Mil",
+        "__EMPTY_4": 0.1677577741
+      },
+      {
+        "__EMPTY": "",
+        "Feb": 2847,
+        "__EMPTY_1": "",
+        "Mar": 4022,
+        "__EMPTY_2": "",
+        "Apr": 3473,
+        "__EMPTY_3": "",
+        "May": 488.8,
+        "__EMPTY_4": ""
+      }
+    ]
+  }
+}
