@@ -1,0 +1,299 @@
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  .tabs { display: flex; gap: 4px; margin-bottom: 20px; }
+  .tab {
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    background: var(--color-background-secondary);
+    border: 0.5px solid var(--color-border-tertiary);
+    border-radius: var(--border-radius-md);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .tab:hover { background: var(--color-background-primary); }
+  .tab.active {
+    background: #212121;
+    color: #F8F8F3;
+    border-color: #212121;
+  }
+  .panel { display: none; }
+  .panel.active { display: block; }
+  .slide {
+    background: #212121;
+    border-radius: var(--border-radius-lg);
+    padding: 28px 32px 24px;
+    color: #F8F8F3;
+    font-family: var(--font-sans);
+  }
+  .sh {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(248,248,243,0.08);
+  }
+  .sh .bn { font-size: 14px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; color: #00F9FF; }
+  .sh .sl { font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(248,248,243,0.3); }
+  .att { text-align: center; padding: 16px 0 20px; border-bottom: 1px solid rgba(248,248,243,0.08); margin-bottom: 20px; }
+  .att-line { font-size: 24px; font-weight: 500; line-height: 1.25; letter-spacing: -0.3px; }
+  .att-sub { font-size: 11px; color: rgba(248,248,243,0.35); margin-top: 5px; font-style: italic; }
+  .g3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-bottom: 20px; }
+  .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 20px; }
+  .blk { border-left: 2px solid #002DD1; padding-left: 11px; }
+  .blk-l { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: rgba(248,248,243,0.3); margin-bottom: 5px; }
+  .blk-t { font-size: 12px; line-height: 1.55; color: rgba(248,248,243,0.7); }
+  .sl2 { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: rgba(248,248,243,0.25); margin-bottom: 10px; }
+  .vg { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+  .vc { background: rgba(248,248,243,0.03); border: 1px solid rgba(248,248,243,0.07); border-radius: 6px; padding: 11px 13px; }
+  .vc.w2 { grid-column: span 2; }
+  .vn { font-size: 11px; font-weight: 500; color: #00F9FF; margin-bottom: 3px; }
+  .vd { font-size: 10px; line-height: 1.5; color: rgba(248,248,243,0.45); }
+  .pills { display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 14px; }
+  .pill {
+    font-size: 10px;
+    color: rgba(248,248,243,0.45);
+    background: rgba(0,45,209,0.1);
+    border: 1px solid rgba(0,45,209,0.18);
+    border-radius: 100px;
+    padding: 4px 11px;
+    white-space: nowrap;
+  }
+  .pill.cyan { background: rgba(0,249,255,0.08); border-color: rgba(0,249,255,0.2); color: rgba(0,249,255,0.6); }
+  .voc { display: flex; gap: 7px; flex-wrap: wrap; align-items: center; padding-top: 10px; border-top: 1px solid rgba(248,248,243,0.06); }
+  .voc-l { font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(248,248,243,0.2); margin-right: 3px; }
+  .voc-w { font-size: 10px; font-family: var(--font-mono); color: rgba(248,248,243,0.35); }
+  .ft { display: flex; justify-content: space-between; margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(248,248,243,0.06); }
+  .ft span { font-size: 9px; letter-spacing: 1px; text-transform: uppercase; color: rgba(248,248,243,0.18); }
+  .ref-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .ref {
+    font-size: 10px;
+    padding: 5px 11px;
+    border-radius: 4px;
+    background: rgba(248,248,243,0.04);
+    border: 1px solid rgba(248,248,243,0.07);
+  }
+  .ref .rl { color: rgba(248,248,243,0.25); font-size: 9px; text-transform: uppercase; letter-spacing: 1px; }
+  .ref .rn { color: rgba(248,248,243,0.55); font-weight: 500; }
+  .bk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px; }
+  .bk-cell {
+    background: rgba(248,248,243,0.03);
+    border: 1px solid rgba(248,248,243,0.07);
+    border-radius: 6px;
+    padding: 14px 16px;
+  }
+  .bk-cell.full { grid-column: 1 / -1; }
+  .bk-cell.accent { border-color: rgba(0,45,209,0.3); background: rgba(0,45,209,0.06); }
+  .bk-label { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: rgba(248,248,243,0.3); margin-bottom: 6px; }
+  .bk-val { font-size: 12px; line-height: 1.55; color: rgba(248,248,243,0.7); }
+  .bk-val strong { color: #00F9FF; font-weight: 500; }
+  .gc-wrap { display: flex; flex-direction: column; align-items: center; padding: 20px 0 10px; }
+  .gc-ring {
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+  }
+  .gc-why {
+    width: 200px; height: 200px;
+    background: rgba(0,45,209,0.25);
+    border: 1px solid rgba(0,45,209,0.4);
+  }
+  .gc-how {
+    width: 340px; height: 340px;
+    background: rgba(0,45,209,0.1);
+    border: 1px solid rgba(0,45,209,0.2);
+  }
+  .gc-what {
+    width: 480px; height: 480px;
+    background: rgba(248,248,243,0.03);
+    border: 1px solid rgba(248,248,243,0.07);
+  }
+  .gc-label { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: rgba(248,248,243,0.35); margin-bottom: 6px; }
+  .gc-text { font-size: 13px; line-height: 1.5; color: rgba(248,248,243,0.7); max-width: 80%; }
+  .gc-text.sm { font-size: 11px; max-width: 70%; }
+  .gc-side { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-top: 20px; width: 100%; }
+  .persona-row { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: start; margin-bottom: 16px; }
+  .persona-avatar {
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    background: rgba(0,45,209,0.15);
+    border: 1px solid rgba(0,45,209,0.3);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 500; color: #00F9FF;
+    flex-shrink: 0;
+  }
+  .no-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+  .no-item {
+    font-size: 10px;
+    color: rgba(248,248,243,0.4);
+    padding: 6px 10px;
+    background: rgba(248,248,243,0.03);
+    border: 1px solid rgba(248,248,243,0.06);
+    border-radius: 4px;
+    border-left: 2px solid rgba(228,75,75,0.4);
+  }
+</style>
+
+<div class="tabs">
+  <div class="tab active" onclick="showTab(0)">Brand platform</div>
+  <div class="tab" onclick="showTab(1)">Unilever brand key</div>
+  <div class="tab" onclick="showTab(2)">Golden circle</div>
+</div>
+
+<div class="panel active" id="p0">
+<div class="slide">
+  <div class="sh"><span class="bn">Dindix</span><span class="sl">Brand platform · Stage 1 draft</span></div>
+  <div class="att">
+    <div class="att-line">Uma Conta PJ. Considerada.</div>
+    <div class="att-sub">Not a tagline. A standard.</div>
+  </div>
+  <div class="g3">
+    <div class="blk"><div class="blk-l">Mission</div><div class="blk-t">Make a Conta PJ that a Brazilian finance team would choose to keep open.</div></div>
+    <div class="blk"><div class="blk-l">Vision</div><div class="blk-t">A Brazilian business landscape where financial operations are treated as a craft, and the tools reflect that.</div></div>
+    <div class="blk"><div class="blk-l">Promise</div><div class="blk-t">Pix, TED, boletos and the day-to-day movement of money, in one well-considered account.</div></div>
+  </div>
+  <div class="sl2">Personality</div>
+  <div class="persona-row">
+    <div class="persona-avatar">30s</div>
+    <div style="font-size:11px;line-height:1.55;color:rgba(248,248,243,0.55)">Brazilian finance specialist. Trained internationally, returned with taste. Reads Piaui and Valor in the same week. Doesn't pitch. Makes one precise observation and lets the room come to them.</div>
+  </div>
+  <div class="sl2">Values</div>
+  <div class="vg">
+    <div class="vc"><div class="vn">Bem feito</div><div class="vd">Every detail is a decision.</div></div>
+    <div class="vc"><div class="vn">Clareza, nao simplicidade</div><div class="vd">Names things accurately.</div></div>
+    <div class="vc"><div class="vn">Brasileira, sem performance</div><div class="vd">Brazilian by substance.</div></div>
+    <div class="vc w2"><div class="vn">Discricao como forca</div><div class="vd">The work carries the argument.</div></div>
+    <div class="vc"><div class="vn">Crescer por profundidade</div><div class="vd">New products, same character.</div></div>
+  </div>
+  <div class="sl2">Cultural reference stack</div>
+  <div class="ref-row">
+    <div class="ref"><span class="rl">Spine </span><span class="rn">Carhartt WIP</span></div>
+    <div class="ref"><span class="rl">Brain </span><span class="rn">A24 / Mubi</span></div>
+    <div class="ref"><span class="rl">Skin </span><span class="rn">Aesop</span></div>
+    <div class="ref"><span class="rl">Cool </span><span class="rn">Off-White</span></div>
+    <div class="ref"><span class="rl">Roots </span><span class="rn">Osklen / Granado</span></div>
+  </div>
+  <div class="sl2">Tensions</div>
+  <div class="pills">
+    <span class="pill">Confidence without theatre</span>
+    <span class="pill">Modernity without trendiness</span>
+    <span class="pill">Sharpness without aggression</span>
+    <span class="pill">Wit without performance</span>
+  </div>
+  <div class="sl2">No-go list</div>
+  <div class="no-row">
+    <div class="no-item">No samba / empreendedor mythology</div>
+    <div class="no-item">No celebrity / influencers</div>
+    <div class="no-item">No simplifica / descomplica / voar</div>
+    <div class="no-item">No emojis, ever</div>
+  </div>
+  <div class="voc">
+    <span class="voc-l">Register</span>
+    <span class="voc-w">operacao</span><span class="voc-w">conciliacao</span><span class="voc-w">fluxo</span><span class="voc-w">Pix</span><span class="voc-w">TED</span><span class="voc-w">boleto</span><span class="voc-w">equipe financeira</span><span class="voc-w">visibilidade</span>
+  </div>
+  <div class="ft"><span>Confidential</span><span>May 2026</span></div>
+</div>
+</div>
+
+<div class="panel" id="p1">
+<div class="slide">
+  <div class="sh"><span class="bn">Dindix</span><span class="sl">Unilever brand key</span></div>
+  <div class="bk-grid">
+    <div class="bk-cell">
+      <div class="bk-label">Competitive environment</div>
+      <div class="bk-val">Stone (loud coach), Cora (warm utility), Asaas (operator's SaaS), Nubank PJ (product team voice), C6 (corporate-glossy). All compete for bank principalidade. All perform energy, warmth, or aspiration. <strong>None own editorial restraint or taste.</strong></div>
+    </div>
+    <div class="bk-cell">
+      <div class="bk-label">Target</div>
+      <div class="bk-val">Finance teams at Brazilian PMEs (traditional, underserved by digital banks). CFOs, controllers, and ops leads who already operate across 4-6 bank accounts. <strong>Not MEI. Not autonomos.</strong> The buyer who recognizes craft because they practice it.</div>
+    </div>
+    <div class="bk-cell">
+      <div class="bk-label">Insight</div>
+      <div class="bk-val">Brazil digitized payments faster than it could digitize financial control. The unmet need is not another bank account; it's <strong>an operating layer that fits inside a multi-bank reality</strong> without trying to replace it.</div>
+    </div>
+    <div class="bk-cell">
+      <div class="bk-label">Benefits (functional)</div>
+      <div class="bk-val">Pix, TED, boletos, agendamentos in one regulated account. Real-time balance. Statement export for reconciliation. Operates alongside existing banks, not instead of them.</div>
+    </div>
+    <div class="bk-cell">
+      <div class="bk-label">Benefits (emotional)</div>
+      <div class="bk-val">The relief of opening a tool made by someone who shares your professional standards. Recognition, not persuasion. <strong>"This was made by someone who knows my Tuesday."</strong></div>
+    </div>
+    <div class="bk-cell">
+      <div class="bk-label">Values & personality</div>
+      <div class="bk-val">Specialist-challenger archetype. Peer relationship by shared craft. Confidence without theatre. Modernity without trendiness. Sharpness without aggression. Wit without performance. <strong>Piauí register, not advertising Portuguese.</strong></div>
+    </div>
+    <div class="bk-cell">
+      <div class="bk-label">Reasons to believe</div>
+      <div class="bk-val">Operated by a licensed Brazilian payment institution (LaFinteca IP). Direct Pix (not intermediated). Obsessive design discipline across every interface. The brand's editorial confidence is itself a proof point.</div>
+    </div>
+    <div class="bk-cell">
+      <div class="bk-label">Discriminator</div>
+      <div class="bk-val"><strong>Taste as the entire brand argument.</strong> No competitor treats their Conta PJ as a craft object. Dindix is the most well-considered account in the category, and the buyer can feel it in the first three seconds.</div>
+    </div>
+    <div class="bk-cell full accent">
+      <div class="bk-label">Brand essence</div>
+      <div class="bk-val" style="font-size:18px;color:#F8F8F3;text-align:center;padding:8px 0"><strong>Uma Conta PJ. Considerada.</strong></div>
+    </div>
+  </div>
+  <div class="ft"><span>Confidential</span><span>May 2026</span></div>
+</div>
+</div>
+
+<div class="panel" id="p2">
+<div class="slide">
+  <div class="sh"><span class="bn">Dindix</span><span class="sl">Golden circle (Sinek)</span></div>
+  <div class="gc-wrap">
+    <div class="gc-ring gc-what">
+      <div style="position:absolute;top:16px;left:50%;transform:translateX(-50%)">
+        <div class="gc-label">What</div>
+      </div>
+      <div class="gc-ring gc-how" style="position:relative">
+        <div style="position:absolute;top:14px;left:50%;transform:translateX(-50%)">
+          <div class="gc-label">How</div>
+        </div>
+        <div class="gc-ring gc-why">
+          <div class="gc-label">Why</div>
+          <div class="gc-text sm" style="color:rgba(248,248,243,0.85);font-weight:500">Financial operations deserve the same care as the business they support.</div>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:72px;left:50%;transform:translateX(-50%);text-align:center;max-width:420px">
+        <div class="gc-text sm">A regulated Conta PJ with Pix, TED, boletos, agendamentos, and real-time visibility. One account. Operated by a licensed payment institution.</div>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;margin:8px 0 20px">
+    <div style="font-size:11px;color:rgba(248,248,243,0.4);max-width:440px;margin:0 auto;line-height:1.55">
+      <strong style="color:rgba(248,248,243,0.6)">How:</strong> Obsessive design discipline. Elevated Portuguese register. Every interface treated as editorial. Specialist-challenger posture. Peer relationship by shared craft. Taste as the operating principle.
+    </div>
+  </div>
+  <div class="gc-side">
+    <div class="bk-cell">
+      <div class="bk-label">Launch posture</div>
+      <div class="bk-val">"Conta PJ, made with taste." Embrace the simplicity of MVP. Grow into specialist-challenger as the product deepens.</div>
+    </div>
+    <div class="bk-cell">
+      <div class="bk-label">Growth arc</div>
+      <div class="bk-val"><strong>Y1:</strong> This is what a Conta PJ should feel like.<br><strong>Y3:</strong> This is what financial ops should feel like.<br><strong>Y5:</strong> This is what business infra should feel like.</div>
+    </div>
+    <div class="bk-cell">
+      <div class="bk-label">Architecture</div>
+      <div class="bk-val">House of Brands. Dindix standalone. LaFinteca implicit (legal/footer). One unified character across all products from launch.</div>
+    </div>
+  </div>
+  <div class="ft"><span>Confidential</span><span>May 2026</span></div>
+</div>
+</div>
+
+<script>
+function showTab(n) {
+  document.querySelectorAll('.tab').forEach((t,i) => t.classList.toggle('active', i===n));
+  document.querySelectorAll('.panel').forEach((p,i) => p.classList.toggle('active', i===n));
+}
+</script>

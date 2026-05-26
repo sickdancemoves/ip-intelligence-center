@@ -10,6 +10,13 @@ const PARTIALS = join(ROOT, 'partials');
 const DATA = join(ROOT, 'data');
 const PUBLIC = join(ROOT, 'public');
 
+// Chat is gated behind a flag so the static build can ship without a backend.
+// Flip to true (and set ANTHROPIC_API_KEY) when the Pages Function is live.
+const CHAT_ENABLED = process.env.CHAT_ENABLED === 'true';
+
+// Strip a leading "/" so emitted URLs work at any base path (GitHub Pages subpath).
+const rel = (p) => String(p == null ? '' : p).replace(/^\//, '');
+
 // ── Load data ────────────────────────────────────────────────────────────────
 const overview     = JSON.parse(readFileSync(join(DATA, 'overview.json'),                 'utf8'));
 const statistics   = JSON.parse(readFileSync(join(DATA, 'statistics.json'),               'utf8'));
@@ -22,7 +29,7 @@ const stakeholders = JSON.parse(readFileSync(join(DATA, 'stakeholders.json'),   
 const timeline     = JSON.parse(readFileSync(join(DATA, 'timeline.json'),                 'utf8'));
 const manifest     = JSON.parse(readFileSync(join(DATA, 'manifest.json'),                 'utf8'));
 
-const SECTIONS = [
+const ALL_SECTIONS = [
   { id: 'overview',     title: 'Overview',              sub: "Dindix at a glance — what we know, what we're testing." },
   { id: 'market',       title: 'Market & Stats',        sub: 'Brazilian payments landscape, PIX adoption, IP regulation.' },
   { id: 'competitors',  title: 'Competitors',           sub: 'Channel reports + comparative matrix.' },
@@ -36,8 +43,25 @@ const SECTIONS = [
   { id: 'ask',          title: 'Ask',                   sub: 'Full-page chat — grounded in all the data.' },
 ];
 
-const sidebar = readFileSync(join(PARTIALS, 'sidebar.html'), 'utf8');
-const chat = readFileSync(join(PARTIALS, 'chat.html'), 'utf8');
+const SECTIONS = ALL_SECTIONS.filter(s => CHAT_ENABLED || s.id !== 'ask');
+
+const chat = CHAT_ENABLED ? readFileSync(join(PARTIALS, 'chat.html'), 'utf8') : '';
+
+function renderSidebar() {
+  const links = SECTIONS.map((s, i) => {
+    const labels = { market: 'Market &amp; Stats', gtm: 'GTM Plans', stakeholders: 'Stakeholder Insights', product: 'Product Specs' };
+    const label = labels[s.id] || s.title;
+    const active = i === 0 ? ' is-active' : '';
+    return `    <a class="sidebar__link${active}" href="#${s.id}" data-section="${s.id}">${label}</a>`;
+  }).join('\n');
+  return `<aside class="sidebar">
+  <div class="sidebar__logo">IP INTELLIGENCE</div>
+  <div class="sidebar__sub">DINDIX · LaFinteca</div>
+  <nav class="sidebar__nav">
+${links}
+  </nav>
+</aside>`;
+}
 
 // ── HTML helpers (escape only at the leaves where user-derived strings land) ─
 const esc = (s) => String(s == null ? '' : s)
@@ -119,7 +143,7 @@ function renderCompetitors() {
       <div class="drawer__section"><h4>Weaknesses</h4>${list(c.weaknesses)}</div>
       ${c.key_differentiator ? `<div class="drawer__section"><h4>Key differentiator</h4><p>${esc(c.key_differentiator)}</p></div>` : ''}
       ${(c.implications_for_dindix || []).length ? `<div class="drawer__section"><h4 style="color:var(--lf-lime)">Implications for Dindix</h4>${list(c.implications_for_dindix)}</div>` : ''}
-      ${c.channel_report_embed_url ? `<div class="drawer__section"><h4>Full channel report</h4><iframe class="drawer__embed" src="${esc(c.channel_report_embed_url)}"></iframe></div>` : ''}
+      ${c.channel_report_embed_url ? `<div class="drawer__section"><h4>Full channel report</h4><iframe class="drawer__embed" src="${esc(rel(c.channel_report_embed_url))}"></iframe></div>` : ''}
     </div>`).join('');
 
   const insights = competitors.cross_competitor_insights || {};
@@ -218,7 +242,7 @@ function renderBrand() {
   ${(brand.embeds || []).map(e => `
     <div class="card" style="margin-top:16px">
       <div class="card__h">${esc(e.title)}</div>
-      <iframe src="${esc(e.url)}" style="width:100%;height:70vh;border:0;border-radius:8px;background:white;margin-top:8px"></iframe>
+      <iframe src="${esc(rel(e.url))}" style="width:100%;height:70vh;border:0;border-radius:8px;background:white;margin-top:8px"></iframe>
     </div>`).join('')}
 
   ${brand.figma_url ? `<p style="margin-top:16px"><a href="${esc(brand.figma_url)}" style="color:var(--lf-lime)">${esc(brand.figma_url)}</a></p>` : ''}
@@ -437,19 +461,19 @@ const html = `<!doctype html>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>IP Intelligence Center · Dindix</title>
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  ${sidebar}
+  ${renderSidebar()}
   <header class="header">
     <div class="header__title" id="header-title">Overview</div>
-    <button class="header__chat-btn" id="open-chat">Ask the data</button>
+    ${CHAT_ENABLED ? '<button class="header__chat-btn" id="open-chat">Ask the data</button>' : ''}
   </header>
   <main class="main">
     ${sectionsHtml}
   </main>
   ${chat}
-  <script src="/app.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>`;
 

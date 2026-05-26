@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-05-26T00:00:00Z",
+  "milestones": [
+    { "date": "2026-04-30", "kind": "research_artifact", "label": "Brand Guidelines v1 published (visual identity, logo system, palette, typography)", "source_file": "sources/Brand Guidelines - Dindix.pdf" },
+    { "date": "2026-04-30", "kind": "research_artifact", "label": "Stakeholder questionarios collected (Omar, Diego, Dima) — brand alignment intake", "source_files": ["sources/Questionario_Stakeholders_V2 (Omar).pdf", "sources/Questionario_Stakeholders_V3 (Diego).pdf", "sources/Questionario_Stakeholders_V4 (Dima).pdf"] },
+    { "date": "2026-04-30", "kind": "research_artifact", "label": "B2B Digital Bank Research v2 published — TAM, competitive landscape, MVP/Bankeiro target = iGaming + E-commerce + Import/Export", "source_file": "sources/LF Marketing - B2B Digital Bank Research v2.pdf" },
+    { "date": "2026-04-30", "kind": "design_artifact",   "label": "Dindix Landing Page (Internal) Figma file created", "source_file": "sources/Dindix Landing Page (Internal).fig" },
+    { "date": "2026-05-14", "kind": "decision",          "label": "STRATEGIC PIVOT: Brand Foundation finalized — target shifts from iGaming/ecommerce merchants to 'finance teams at Brazilian PMEs' (NOT MEI, NOT autônomos). 'Uma Conta PJ. Considerada.' becomes brand essence.", "source_file": "sources/dindix_brand_foundation.pdf" },
+    { "date": "2026-05-14", "kind": "research_artifact", "label": "Brand Platform — Three Views (Unilever Brand Key + Brand Platform + Golden Circle) drafted", "source_file": "sources/dindix_brand_platform_three_views.html" },
+    { "date": "2026-05-14", "kind": "research_artifact", "label": "Brand Foundation — Unified Print layout produced", "source_file": "sources/dindix_brand_unified_print.html" },
+    { "date": "2026-05-16", "kind": "research_artifact", "label": "Photo Direction v3 published (8MB visual moodboard)", "source_file": "sources/dindix_photo_direction_v3.html" },
+    { "date": "2026-05-22", "kind": "research_artifact", "label": "GTM Plan v1 delivered — two production milestones: M1 (29 Jun 2026, LaFinteca brand) → M2 (Dec 2026, Dindix brand with Pix)", "source_files": ["sources/Dindix_GTM_Plan_LaFinteca.pdf", "sources/Dindix_GTM_Plan_LaFinteca.pptx"] },
+    { "date": "2026-05-25", "kind": "research_artifact", "label": "Competitor channel intelligence reports completed — Asaas, Cora, Conta Simples, Nubank, Stone (5 deep-dives + matrix + brand report v3)", "source_files": ["sources/asaas-channel-report.html", "sources/cora-channel-report.html", "sources/conta-simples-channel-report.html", "sources/nubank-mega-report.html", "sources/stone-channel-report.html", "sources/dindix-competitive-matrix - Competitive Matrix.csv", "sources/dindix_competitive_brand_report_v3.html"] },
+    { "date": "2026-05-25", "kind": "research_artifact", "label": "Brand Platform Matrix CSV compiled", "source_file": "sources/dindix-brand-platform-matrix - Brand Platform Matrix.csv" },
+    { "date": "2026-05-25", "kind": "operational",       "label": "FAQ Dindix working sheet updated — 33 questions across 7 categories, RACI ownership tracked", "source_file": "sources/FAQ Dindix 25052026.xlsx" },
+    { "date": "2026-05-26", "kind": "system",            "label": "IP Intelligence Center built — all 21 source files synthesized into 10 data files + dashboard" },
+    { "date": "2026-06-29", "kind": "future_milestone",  "label": "M1 Production target: Login/Onboarding, Extrato, TED, Receipts under LaFinteca brand (la-finteca.com)" },
+    { "date": "2026-12-01", "kind": "future_milestone",  "label": "M2 Production target (TBC): + Pix under Dindix brand (dindix.com.br)" }
+  ],
+  "themes": [
+    {
+      "theme": "Target pivot (Apr→May 2026)",
+      "narrative": "Marketing research (April) recommended iGaming/E-commerce/Import-Export merchants. Brand foundation (May) pivoted to 'finance teams at Brazilian PMEs.' This is the single most consequential strategic decision in the corpus and is not explicitly reconciled in any document — the dashboard surfaces this gap."
+    },
+    {
+      "theme": "Two-stage launch (LaFinteca → Dindix)",
+      "narrative": "Soft-launch under LaFinteca brand to harden the product (M1, June), then rebrand to Dindix when Pix arrives (M2, December). This protects the Dindix brand premiere from MVP rough edges."
+    },
+    {
+      "theme": "Brand-platform investment ahead of GTM investment",
+      "narrative": "By May 2026 the brand platform (essence, values, voice, visual identity, no-go list, cultural reference stack) is extraordinarily well-developed. The GTM doc, by contrast, is operational only — no funnel, no paid strategy, no positioning vs. competitors. This is the inverse of most fintech launches."
+    }
+  ]
+}

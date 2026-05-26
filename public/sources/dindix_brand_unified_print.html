@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dindix — Brand Foundation (Print)</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300;0,6..12,400;0,6..12,500;0,6..12,600;1,6..12,300;1,6..12,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #002DD1;
+    --blue-mid: #1A45D4;
+    --blue-light: #EEF1FC;
+    --blue-border: #C5CEEE;
+    --cyan: #00B8C1;
+    --cyan-light: #E5F8F9;
+    --cyan-border: #9FD8DC;
+    --ink: #1A1A1A;
+    --ink-60: #666660;
+    --ink-40: #99998F;
+    --ink-20: #CCCCC4;
+    --ink-10: #E8E8E2;
+    --paper: #FFFFFF;
+    --paper-warm: #F8F8F3;
+    --red-border: rgba(180,40,40,0.3);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 13px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .doc {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 48px 40px 80px;
+  }
+
+  /* ── COVER ── */
+  .cover {
+    padding: 52px 0 44px;
+    border-bottom: 1.5px solid var(--ink-10);
+    margin-bottom: 52px;
+    position: relative;
+  }
+  .cover::after {
+    content: '';
+    position: absolute;
+    bottom: -1.5px; left: 0;
+    width: 64px; height: 2px;
+    background: var(--blue);
+  }
+  .cover-eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 20px;
+    font-weight: 600;
+  }
+  .cover-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.5px;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+  .cover-title em {
+    font-style: italic;
+    color: var(--ink-40);
+  }
+  .cover-tagline {
+    font-size: 14px;
+    color: var(--ink-60);
+    font-weight: 300;
+    margin-bottom: 32px;
+    letter-spacing: 0.2px;
+  }
+  .cover-meta {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+  .cover-meta-item {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--ink-40);
+  }
+  .cover-meta-sep {
+    width: 1px;
+    height: 12px;
+    background: var(--ink-20);
+  }
+
+  /* ── SECTION ── */
+  .section {
+    margin-bottom: 52px;
+  }
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 28px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--ink-10);
+    position: relative;
+  }
+  .section-header::after {
+    content: '';
+    position: absolute;
+    bottom: -1px; left: 0;
+    width: 32px; height: 1px;
+    background: var(--blue);
+  }
+  .section-num {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--blue);
+    letter-spacing: 1px;
+    flex-shrink: 0;
+  }
+  .section-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    color: var(--ink);
+    letter-spacing: -0.2px;
+  }
+  .section-desc {
+    font-size: 10px;
+    color: var(--ink-40);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-left: auto;
+    flex-shrink: 0;
+  }
+
+  /* ── ESSENCE HERO ── */
+  .essence-hero {
+    background: var(--blue-light);
+    border: 1px solid var(--blue-border);
+    border-left: 4px solid var(--blue);
+    border-radius: 0 6px 6px 0;
+    padding: 28px 32px;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .essence-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--ink-40);
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  .essence-line {
+    font-family: 'DM Serif Display', serif;
+    font-size: 30px;
+    color: var(--blue);
+    letter-spacing: -0.3px;
+    line-height: 1.15;
+    margin-bottom: 8px;
+  }
+  .essence-note {
+    font-size: 11px;
+    color: var(--ink-60);
+    font-style: italic;
+  }
+
+  /* ── GRIDS ── */
+  .g3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .g2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  /* ── CELL ── */
+  .cell {
+    background: var(--paper-warm);
+    border: 1px solid var(--ink-10);
+    border-radius: 6px;
+    padding: 16px 18px;
+  }
+  .cell.accent-blue {
+    background: var(--blue-light);
+    border-color: var(--blue-border);
+  }
+  .cell.span2 { grid-column: span 2; }
+  .cell.full { grid-column: 1 / -1; }
+  .cell-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ink-40);
+    margin-bottom: 7px;
+    font-weight: 700;
+  }
+  .cell-value {
+    font-size: 12px;
+    line-height: 1.65;
+    color: var(--ink-60);
+  }
+  .cell-value strong { color: var(--blue); font-weight: 600; }
+  .cell-value em { color: var(--ink); font-style: italic; }
+
+  /* ── LEFT-BORDER BLOCK ── */
+  .blk {
+    border-left: 2px solid var(--blue);
+    padding-left: 14px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+  }
+  .blk-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ink-40);
+    margin-bottom: 5px;
+    font-weight: 700;
+  }
+  .blk-text {
+    font-size: 12px;
+    line-height: 1.65;
+    color: var(--ink-60);
+  }
+
+  /* ── PERSONA ── */
+  .persona {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 18px;
+    align-items: start;
+    background: var(--paper-warm);
+    border: 1px solid var(--ink-10);
+    border-radius: 6px;
+    padding: 16px 18px;
+    margin-bottom: 20px;
+  }
+  .persona-avatar {
+    width: 52px; height: 52px;
+    border-radius: 50%;
+    background: var(--blue-light);
+    border: 1px solid var(--blue-border);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 700; color: var(--blue);
+    flex-shrink: 0;
+    letter-spacing: 0.5px;
+  }
+  .persona-text {
+    font-size: 12px;
+    line-height: 1.65;
+    color: var(--ink-60);
+    padding-top: 4px;
+  }
+
+  /* ── VALUES ── */
+  .values-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .val {
+    background: var(--paper-warm);
+    border: 1px solid var(--ink-10);
+    border-radius: 6px;
+    padding: 13px 15px;
+  }
+  .val.span2 { grid-column: span 2; }
+  .val-name {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--blue);
+    margin-bottom: 3px;
+  }
+  .val-desc {
+    font-size: 10px;
+    color: var(--ink-60);
+    line-height: 1.5;
+  }
+
+  /* ── CULTURAL REFS ── */
+  .ref-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .ref-tag {
+    font-size: 10px;
+    padding: 5px 12px;
+    border-radius: 4px;
+    background: var(--paper-warm);
+    border: 1px solid var(--ink-10);
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+  .ref-role {
+    color: var(--ink-40);
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .ref-name { color: var(--ink); font-weight: 600; font-size: 11px; }
+
+  /* ── TENSIONS ── */
+  .tensions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .tension {
+    font-size: 10px;
+    color: var(--blue);
+    background: var(--blue-light);
+    border: 1px solid var(--blue-border);
+    border-radius: 100px;
+    padding: 5px 13px;
+  }
+
+  /* ── NO-GO ── */
+  .nogo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  .nogo-item {
+    font-size: 10px;
+    color: var(--ink-60);
+    padding: 7px 11px;
+    background: var(--paper-warm);
+    border: 1px solid var(--ink-10);
+    border-left: 2px solid var(--red-border);
+    border-radius: 0 4px 4px 0;
+  }
+
+  /* ── VOCAB ── */
+  .vocab {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 12px 0;
+    border-top: 1px solid var(--ink-10);
+    border-bottom: 1px solid var(--ink-10);
+    margin-bottom: 20px;
+  }
+  .vocab-label {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--ink-40);
+    margin-right: 4px;
+    font-weight: 700;
+  }
+  .vocab-word {
+    font-size: 10px;
+    font-family: 'Courier New', monospace;
+    color: var(--ink-60);
+    background: var(--paper-warm);
+    border: 1px solid var(--ink-10);
+    border-radius: 3px;
+    padding: 2px 7px;
+  }
+
+  /* ── INSIGHT ── */
+  .insight {
+    background: var(--cyan-light);
+    border-left: 3px solid var(--cyan);
+    border-radius: 0 6px 6px 0;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+  }
+  .insight-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 6px;
+    font-weight: 700;
+  }
+  .insight-text {
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--ink-60);
+    font-style: italic;
+  }
+  .insight-text strong { font-style: normal; color: var(--ink); }
+
+  /* ── QUOTE ── */
+  .quote {
+    text-align: center;
+    padding: 24px 32px;
+    background: var(--paper-warm);
+    border: 1px solid var(--ink-10);
+    border-radius: 6px;
+    margin-bottom: 14px;
+  }
+  .quote-text {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    line-height: 1.4;
+    color: var(--ink-60);
+    font-style: italic;
+  }
+  .quote-text strong { color: var(--ink); font-style: normal; }
+  .quote-attr {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--ink-40);
+    margin-top: 8px;
+  }
+
+  /* ── GROWTH ARC ── */
+  .arc {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0;
+    margin-bottom: 20px;
+    border: 1px solid var(--ink-10);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .arc-step {
+    padding: 16px 18px;
+    border-right: 1px solid var(--ink-10);
+    background: var(--paper-warm);
+  }
+  .arc-step:first-child { background: var(--blue-light); }
+  .arc-step:last-child { border-right: none; }
+  .arc-year {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 6px;
+    font-weight: 700;
+  }
+  .arc-text {
+    font-size: 11px;
+    color: var(--ink-60);
+    line-height: 1.5;
+  }
+
+  /* ── SUB LABEL ── */
+  .sub-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ink-40);
+    margin-bottom: 12px;
+    font-weight: 700;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    margin-top: 64px;
+    padding-top: 16px;
+    border-top: 1px solid var(--ink-10);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .footer-brand {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--blue);
+    font-weight: 700;
+  }
+  .footer-meta {
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--ink-40);
+  }
+
+  /* ── PRINT STYLES ── */
+  @media print {
+    @page {
+      margin: 20mm 18mm;
+      size: A4;
+    }
+    body { background: white; font-size: 11px; }
+    .doc { padding: 0; max-width: 100%; }
+    .section { page-break-inside: avoid; }
+    .cover { page-break-after: avoid; }
+    .arc, .g2, .g3, .values-grid { page-break-inside: avoid; }
+    .essence-hero { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="doc">
+
+  <!-- COVER -->
+  <div class="cover">
+    <div class="cover-eyebrow">Dindix · Brand Foundation</div>
+    <div class="cover-title">Uma Conta PJ.<br><em>Considerada.</em></div>
+    <div class="cover-tagline">Internal brand document — not a tagline. A standard.</div>
+    <div class="cover-meta">
+      <span class="cover-meta-item">Confidential</span>
+      <div class="cover-meta-sep"></div>
+      <span class="cover-meta-item">May 2026</span>
+      <div class="cover-meta-sep"></div>
+      <span class="cover-meta-item">LaFinteca Group</span>
+    </div>
+  </div>
+
+  <!-- 01: ESSENCE + MVV -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <span class="section-title">Brand Essence & Foundation</span>
+      <span class="section-desc">Brand Platform</span>
+    </div>
+
+    <div class="essence-hero">
+      <div class="essence-label">Brand essence</div>
+      <div class="essence-line">Uma Conta PJ. Considerada.</div>
+      <div class="essence-note">The single idea every product decision, copy line, and design choice must earn.</div>
+    </div>
+
+    <div class="g3">
+      <div class="blk">
+        <div class="blk-label">Mission</div>
+        <div class="blk-text">Make a Conta PJ that a Brazilian finance team would choose to keep open.</div>
+      </div>
+      <div class="blk">
+        <div class="blk-label">Vision</div>
+        <div class="blk-text">A Brazilian business landscape where financial operations are treated as a craft — and the tools reflect that.</div>
+      </div>
+      <div class="blk">
+        <div class="blk-label">Promise</div>
+        <div class="blk-text">Pix, TED, boletos, and the day-to-day movement of money, in one well-considered account.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 02: MARKET CONTEXT -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <span class="section-title">Market Context</span>
+      <span class="section-desc">Brand Key</span>
+    </div>
+
+    <div class="sub-label">Competitive environment</div>
+    <div class="cell" style="margin-bottom:14px">
+      <div class="cell-value">Stone (loud coach), Cora (warm utility), Asaas (operator's SaaS), Nubank PJ (product team voice), C6 (corporate-glossy). All compete for bank <em>principalidade</em>. All perform energy, warmth, or aspiration. <strong>None own editorial restraint or taste.</strong></div>
+    </div>
+
+    <div class="sub-label">Strategic insight</div>
+    <div class="insight">
+      <div class="insight-label">Core insight</div>
+      <div class="insight-text">Brazil digitized payments faster than it could digitize financial control. The unmet need is not another bank account — it's <strong>an operating layer that fits inside a multi-bank reality without trying to replace it.</strong></div>
+    </div>
+
+    <div class="sub-label">Target</div>
+    <div class="cell">
+      <div class="cell-value">Finance teams at Brazilian PMEs — traditional businesses underserved by digital banks. CFOs, controllers, and ops leads who already operate across 4–6 bank accounts. <strong>Not MEI. Not autônomos.</strong> The buyer who recognizes craft because they practice it.</div>
+    </div>
+  </div>
+
+  <!-- 03: PERSONALITY -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <span class="section-title">Personality & Character</span>
+      <span class="section-desc">Brand Platform</span>
+    </div>
+
+    <div class="persona">
+      <div class="persona-avatar">30s</div>
+      <div class="persona-text">Brazilian finance specialist. Trained internationally, returned with taste. Reads <em>Piauí</em> and <em>Valor</em> in the same week. Doesn't pitch. Makes one precise observation and lets the room come to them.</div>
+    </div>
+
+    <div class="sub-label">Values</div>
+    <div class="values-grid">
+      <div class="val">
+        <div class="val-name">Bem feito</div>
+        <div class="val-desc">Every detail is a decision.</div>
+      </div>
+      <div class="val">
+        <div class="val-name">Clareza, não simplicidade</div>
+        <div class="val-desc">Names things accurately.</div>
+      </div>
+      <div class="val">
+        <div class="val-name">Brasileira, sem performance</div>
+        <div class="val-desc">Brazilian by substance.</div>
+      </div>
+      <div class="val span2">
+        <div class="val-name">Discrição como força</div>
+        <div class="val-desc">The work carries the argument.</div>
+      </div>
+      <div class="val">
+        <div class="val-name">Crescer por profundidade</div>
+        <div class="val-desc">New products, same character.</div>
+      </div>
+    </div>
+
+    <div class="sub-label">Brand tensions</div>
+    <div class="tensions">
+      <span class="tension">Confidence without theatre</span>
+      <span class="tension">Modernity without trendiness</span>
+      <span class="tension">Sharpness without aggression</span>
+      <span class="tension">Wit without performance</span>
+    </div>
+  </div>
+
+  <!-- 04: POSITIONING -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <span class="section-title">Positioning & Differentiation</span>
+      <span class="section-desc">Brand Key</span>
+    </div>
+
+    <div class="g2" style="margin-bottom:14px">
+      <div class="cell">
+        <div class="cell-label">Functional benefits</div>
+        <div class="cell-value">Pix, TED, boletos, agendamentos in one regulated account. Real-time balance. Statement export for reconciliation. Operates alongside existing banks — not instead of them.</div>
+      </div>
+      <div class="cell">
+        <div class="cell-label">Emotional benefits</div>
+        <div class="cell-value">The relief of opening a tool made by someone who shares your professional standards. <strong>Recognition, not persuasion.</strong></div>
+      </div>
+    </div>
+
+    <div class="quote">
+      <div class="quote-text">"This was made by someone who <strong>knows my Tuesday.</strong>"</div>
+      <div class="quote-attr">Emotional benefit — the target's felt experience</div>
+    </div>
+
+    <div class="cell accent-blue" style="margin-bottom:14px">
+      <div class="cell-label">Discriminator</div>
+      <div class="cell-value" style="font-size:13px;color:#1A1A1A"><strong>Taste as the entire brand argument.</strong> No competitor treats their Conta PJ as a craft object. Dindix is the most well-considered account in the category — and the buyer can feel it in the first three seconds.</div>
+    </div>
+
+    <div class="cell">
+      <div class="cell-label">Reasons to believe</div>
+      <div class="cell-value">Operated by a licensed Brazilian payment institution (LaFinteca IP). Direct Pix participant — not intermediated. Obsessive design discipline across every interface. The brand's editorial confidence is itself a proof point.</div>
+    </div>
+  </div>
+
+  <!-- 05: VOICE -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <span class="section-title">Voice & Cultural Register</span>
+      <span class="section-desc">Brand Platform</span>
+    </div>
+
+    <div class="cell" style="margin-bottom:14px">
+      <div class="cell-label">Tone of voice</div>
+      <div class="cell-value"><strong>Piauí register, not advertising Portuguese.</strong> Specialist-challenger archetype. Peer relationship by shared craft. The brand speaks as a practitioner to a practitioner — never as a brand speaking down to a customer.</div>
+    </div>
+
+    <div class="sub-label">Cultural reference stack</div>
+    <div class="ref-row">
+      <div class="ref-tag"><span class="ref-role">Spine</span><span class="ref-name">Carhartt WIP</span></div>
+      <div class="ref-tag"><span class="ref-role">Brain</span><span class="ref-name">A24 / Mubi</span></div>
+      <div class="ref-tag"><span class="ref-role">Skin</span><span class="ref-name">Aesop</span></div>
+      <div class="ref-tag"><span class="ref-role">Cool</span><span class="ref-name">Off-White</span></div>
+      <div class="ref-tag"><span class="ref-role">Roots</span><span class="ref-name">Osklen / Granado</span></div>
+    </div>
+
+    <div class="sub-label">Operational register</div>
+    <div class="vocab">
+      <span class="vocab-label">Use</span>
+      <span class="vocab-word">operação</span>
+      <span class="vocab-word">conciliação</span>
+      <span class="vocab-word">fluxo</span>
+      <span class="vocab-word">Pix</span>
+      <span class="vocab-word">TED</span>
+      <span class="vocab-word">boleto</span>
+      <span class="vocab-word">equipe financeira</span>
+      <span class="vocab-word">visibilidade</span>
+      <span class="vocab-word">agendamento</span>
+    </div>
+
+    <div class="sub-label">No-go list</div>
+    <div class="nogo-grid">
+      <div class="nogo-item">No samba / empreendedor mythology</div>
+      <div class="nogo-item">No celebrity / influencers</div>
+      <div class="nogo-item">No simplifica / descomplica / voar</div>
+      <div class="nogo-item">No emojis, ever</div>
+    </div>
+  </div>
+
+  <!-- 06: ARCHITECTURE + ARC -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">06</span>
+      <span class="section-title">Brand Architecture & Growth Arc</span>
+      <span class="section-desc">Platform + Key</span>
+    </div>
+
+    <div class="g2" style="margin-bottom:20px">
+      <div class="cell">
+        <div class="cell-label">Brand architecture</div>
+        <div class="cell-value">House of Brands. Dindix standalone. LaFinteca implicit — legal footer only. One unified character across all products from launch.</div>
+      </div>
+      <div class="cell">
+        <div class="cell-label">Launch posture</div>
+        <div class="cell-value">"Conta PJ, made with taste." Embrace the simplicity of MVP. Grow into specialist-challenger as the product deepens.</div>
+      </div>
+    </div>
+
+    <div class="sub-label">Growth arc</div>
+    <div class="arc">
+      <div class="arc-step">
+        <div class="arc-year">Year 1</div>
+        <div class="arc-text">This is what a Conta PJ should feel like.</div>
+      </div>
+      <div class="arc-step">
+        <div class="arc-year">Year 3</div>
+        <div class="arc-text">This is what financial operations should feel like.</div>
+      </div>
+      <div class="arc-step">
+        <div class="arc-year">Year 5</div>
+        <div class="arc-text">This is what business infrastructure should feel like.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <span class="footer-brand">Dindix</span>
+    <span class="footer-meta">Confidential · Internal use only · May 2026</span>
+  </div>
+
+</div>
+</body>
+</html>

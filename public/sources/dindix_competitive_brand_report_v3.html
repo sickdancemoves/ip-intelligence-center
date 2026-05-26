@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Dindix — Competitive Brand Teardown v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#f5f3ee;--ink:#141210;--ink2:#3d3a34;--ink3:#7a756b;--rule:#ddd8cc;--rule2:#c8c1b0;
+  --paper:#fff;--paper2:#faf8f4;
+  --accent:#5646b8;--c-cora:#7b3fe4;--c-asaas:#1f5fd6;--c-stone:#00aa4f;
+  --c-ip:#0d0d0d;--c-cs:#3b82f6;--c-nu:#8b22c7;--c-c6:#2d2d2d;
+  --c-inter:#ff7a00;--c-efi:#00b4d8;--c-dindix:#d96a3a;
+  --hd:"Libre Baskerville",Georgia,serif;
+  --bd:"DM Sans",-apple-system,sans-serif;
+  --mn:"IBM Plex Mono",Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 14.5px/1.6 var(--bd);-webkit-font-smoothing:antialiased}
+.w{max-width:1100px;margin:0 auto;padding:56px 48px 96px}
+/* Cover */
+.cover{border-bottom:1px solid var(--rule);padding-bottom:40px;margin-bottom:48px}
+.cm{font:500 10px/1 var(--mn);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);display:flex;justify-content:space-between;margin-bottom:28px}
+.cover h1{font:400 48px/1.06 var(--hd);letter-spacing:-.02em;margin-bottom:18px;max-width:760px}
+.cover h1 em{font-style:italic;color:var(--accent)}
+.cover .ld{font:italic 400 18px/1.5 var(--hd);color:var(--ink2);max-width:660px}
+/* TL;DR */
+.tldr{background:var(--paper);border:1px solid var(--rule);border-radius:5px;padding:26px 30px;margin-bottom:56px}
+.tldr h3{font:600 10px/1 var(--mn);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);margin-bottom:16px}
+.tg{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.tc{border-left:2px solid var(--rule);padding-left:12px}
+.tc .tl{font:500 9px/1 var(--mn);letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);margin-bottom:4px}
+.tc .tn{font:400 18px/1.15 var(--hd);margin-bottom:4px}
+.tc .td{font-size:12px;color:var(--ink2);line-height:1.45}
+/* Sections */
+section{margin-bottom:64px}
+.ey{font:500 10px/1 var(--mn);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);margin-bottom:10px}
+h2{font:400 30px/1.15 var(--hd);letter-spacing:-.01em;margin:0 0 22px;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+h3{font:700 20px/1.2 var(--hd);margin:28px 0 10px}
+h4{font:600 12px/1 var(--bd);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin:22px 0 8px}
+p{margin:0 0 12px}
+ul{padding-left:16px;margin:0 0 12px}
+li{margin-bottom:5px;font-size:13.5px}
+/* Brand cards */
+.bc{border-top:3px solid var(--ink);padding-top:24px;margin-bottom:52px}
+.bc.cora{border-color:var(--c-cora)}.bc.asaas{border-color:var(--c-asaas)}.bc.stone{border-color:var(--c-stone)}
+.bc.cs{border-color:var(--c-cs)}.bc.nu{border-color:var(--c-nu)}
+.bh{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:2px}
+.bh .nm{font:400 36px/1.1 var(--hd);letter-spacing:-.01em}
+.bh .ar{font:500 10px/1 var(--mn);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.bt{font:italic 400 16px/1.4 var(--hd);color:var(--ink2);margin-bottom:24px}
+/* Stat grids */
+.sg{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:22px}
+.sg.s4{grid-template-columns:repeat(4,1fr)}
+.st .sl{font:500 9px/1 var(--mn);letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);margin-bottom:3px}
+.st .sv{font:400 20px/1.1 var(--hd)}
+.st .sv.sm{font-size:15px}
+.st .sv.alert{color:#a4422d}
+/* Two-col grid */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:24px}
+/* Pillars */
+.pl{background:var(--paper);border:1px solid var(--rule);padding:12px 14px;border-radius:3px;margin-bottom:8px}
+.pl .pt{font:600 12.5px/1 var(--bd);display:flex;justify-content:space-between;align-items:baseline;margin-bottom:3px}
+.pl .pw{font:400 10px/1 var(--mn);color:var(--ink3)}
+.pl .pp{font-size:12.5px;color:var(--ink2);line-height:1.5}
+/* Pro/con */
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.pc .cl{padding:12px 14px;border-radius:3px;background:var(--paper);border:1px solid var(--rule)}
+.pc .cl h5{margin:0 0 6px;font:600 10px/1 var(--bd);letter-spacing:.1em;text-transform:uppercase}
+.pc .str h5{color:#1f7a3f}.pc .wk h5{color:#a4422d}
+.pc ul{margin:0;padding-left:14px}.pc li{font-size:12.5px;color:var(--ink2)}
+/* Chart blocks */
+.cb{background:var(--paper);border:1px solid var(--rule);border-radius:5px;padding:24px 28px 28px;margin-bottom:24px}
+.cb .ct{font:400 17px/1.2 var(--hd);margin-bottom:3px}
+.cb .cs{font-size:11px;color:var(--ink3);margin-bottom:16px}
+.lgd{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:11px;color:var(--ink2)}
+.lgd .li{display:flex;align-items:center;gap:5px}
+.lgd .dt{width:9px;height:9px;border-radius:50%;display:inline-block}
+/* Tables */
+table.cmp{width:100%;border-collapse:collapse;font-size:12.5px;background:var(--paper);border:1px solid var(--rule)}
+table.cmp th,table.cmp td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+table.cmp th{font:600 10px/1 var(--bd);letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);background:var(--paper2)}
+table.cmp td:first-child{font-weight:500;color:var(--ink);width:18%}
+/* Opening */
+.op{background:linear-gradient(180deg,#f9f6f0 0%,#f0ead9 100%);border:1px solid var(--rule2);border-radius:5px;padding:32px 36px;margin-bottom:28px}
+.op h2{border:none;padding:0;margin:0 0 10px;font-size:26px}
+.op .ld{font:italic 400 17px/1.5 var(--hd);color:var(--ink2);max-width:700px}
+.pr{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.pri{background:var(--paper);border-top:3px solid var(--c-dindix);border-radius:0 0 3px 3px;padding:16px 18px;border:1px solid var(--rule);border-top:3px solid var(--c-dindix)}
+.pri .pn{font:500 9px/1 var(--mn);letter-spacing:.12em;text-transform:uppercase;color:var(--c-dindix);margin-bottom:5px}
+.pri .ptt{font:400 16px/1.2 var(--hd);margin-bottom:6px}
+.pri .pd{font-size:12px;color:var(--ink2);line-height:1.5}
+.pri .ptf{margin-top:8px;padding-top:7px;border-top:1px solid var(--rule);font-size:11px;color:var(--ink3);line-height:1.5}
+.pri .ptf strong{color:var(--ink2)}
+/* Inline highlight */
+.hi{background:#f0eddd;padding:1px 5px;border-radius:2px;font-family:var(--mn);font-size:11px}
+/* Footer */
+.ft{border-top:1px solid var(--rule);margin-top:48px;padding-top:16px;font:400 9px/1 var(--mn);letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);display:flex;justify-content:space-between}
+/* Side legend for quadrant */
+.qg{display:grid;grid-template-columns:1fr 300px;gap:20px;align-items:start}
+.qlp{display:flex;flex-direction:column;gap:0}
+.qlc{padding:10px 14px;border-bottom:1px solid var(--rule);display:flex;gap:8px;align-items:flex-start}
+.qlc:first-child{border-top:1px solid var(--rule)}
+.qld{width:9px;height:9px;border-radius:50%;display:block;flex-shrink:0;margin-top:3px}
+.qli{flex:1;min-width:0}
+.qln{font:600 12px/1.2 var(--bd);margin-bottom:2px}
+.qlp2{font-size:10.5px;color:var(--ink2);line-height:1.4}
+.qlm{font:400 9px/1.3 var(--mn);color:var(--ink3);margin-top:2px}
+
+@media(max-width:800px){
+  .w{padding:28px 20px 64px}.cover h1{font-size:34px}.tg{grid-template-columns:1fr 1fr}
+  .sg{grid-template-columns:repeat(3,1fr)}.g2,.pc,.pr,.qg{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="w">
+
+<!-- ═══ COVER ═══ -->
+<header class="cover">
+  <div class="cm"><span>Marketing Office · Dindix</span><span>Competitive Brand Teardown · v2</span><span>May 2026</span></div>
+  <h1>Five Brazilian PJ playbooks — and the <em>gap</em> Dindix can own.</h1>
+  <p class="ld">A teardown of Cora, Asaas, Stone, Conta Simples, and Nubank across brand, content, LinkedIn, Instagram, campaigns, and channel architecture. Built to define where Dindix should communicate from.</p>
+</header>
+
+<!-- ═══ TL;DR ═══ -->
+<div class="tldr">
+  <h3>One-line read on each</h3>
+  <div class="tg">
+    <div class="tc" style="border-color:var(--c-cora)"><div class="tl">Cora</div><div class="tn">Warm Utility</div><div class="td">Premium brand voice, near-zero publishing machine. Instagram offline. LinkedIn as talent channel only.</div></div>
+    <div class="tc" style="border-color:var(--c-asaas)"><div class="tl">Asaas</div><div class="tn">Operator's SaaS</div><div class="td">Best newsletter moat in the set (42K subs). Dev-ready but dev content absent. Mid-rebrand on Instagram.</div></div>
+    <div class="tc" style="border-color:var(--c-stone)"><div class="tl">Stone</div><div class="tn">Mass Brand</div><div class="td">2.47M LinkedIn followers, 1 post/week. Full Instagram reset. Índice do Varejo is the smartest editorial asset. Zero IR content.</div></div>
+    <div class="tc" style="border-color:var(--c-cs)"><div class="tl">Conta Simples</div><div class="tn">CFO-grade SaaS</div><div class="td">Sharpest ICP targeting. Only brand measuring LinkedIn as pipeline. Claude AI integration = most distinctive content moment in the set.</div></div>
+    <div class="tc" style="border-color:var(--c-dindix)"><div class="tl">Dindix</div><div class="tn">Opening</div><div class="td">CFO-grade, Pix-Direto-native, POV-led. Three viable entry points in the empty far-right corridor.</div></div>
+  </div>
+</div>
+
+<!-- ═══ FRAME ═══ -->
+<section>
+  <div class="ey">01 · The Frame</div>
+  <h2>What we're comparing, and the lens</h2>
+  <p>Five Brazilian PJ fintechs mapped across three layers: <strong>brand system</strong> (identity, promise, voice, values), <strong>channel infrastructure</strong> (LinkedIn, Instagram, newsletters, events), and <strong>content architecture</strong> (pillars, cadence, formats, editorial assets). Nubank sits in the analysis as the structural benchmark, not as a direct competitor to Dindix's ICP.</p>
+  <p>The goal is not to rank these brands but to read what each <em>owns</em>, what each leaves on the table, and where Dindix's positioning has room to land. All channel data was captured on 25 May 2026 from public-facing pages.</p>
+</section>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- ═══ CORA ═══ -->
+<!-- ═══════════════════════════════════════════════ -->
+<section class="bc cora">
+  <div class="ey">02 · Brand deep-dive</div>
+  <div class="bh"><div class="nm">Cora</div><div class="ar">Archetype · Warm Utility</div></div>
+  <div class="bt">"A Conta PJ que entende o que sua empresa precisa."</div>
+
+  <div class="sg">
+    <div class="st"><div class="sl">Founded</div><div class="sv">2019</div></div>
+    <div class="st"><div class="sl">Clients</div><div class="sv">~1.4M PJ</div></div>
+    <div class="st"><div class="sl">LinkedIn</div><div class="sv">91K</div></div>
+    <div class="st"><div class="sl">Instagram</div><div class="sv alert">Offline</div></div>
+    <div class="st"><div class="sl">LI cadence</div><div class="sv alert">~1–2/mo</div></div>
+    <div class="st"><div class="sl">Newsletter</div><div class="sv sm">16K (talent)</div></div>
+  </div>
+
+  <h3>Brand platform</h3>
+  <p>Cora's emotional contract with the Brazilian entrepreneur: <strong>"a gente está do seu lado."</strong> The lexicon ("coragem e coração", "Corajosers", "Coraliados"), the visual warmth, the customer-as-hero storytelling. Positioned against incumbents by being the opposite of corporate: human, small-business-fluent, sin "papelada e tarifas abusivas". Values triangle: <em>simplicidade · acolhimento · liberdade.</em></p>
+
+  <h3>The central paradox</h3>
+  <p>Cora has the creative equity to run a compelling channel strategy. The brand voice is genuinely strong: "O mundo é de quem faz", the Baccarelli CSR story, the emotional SMB manifesto. These are assets most B2B fintech brands spend years trying to build. <strong>The operational machine is not publishing them.</strong> LinkedIn cadence is 1–2 posts per month with a 7-month blackout visible in 2025. Instagram is entirely offline, likely mid-rebrand. The bio URL links to careers, not product. The newsletter "Fala, Recruta!" has published 3 editions ever, and it's talent-only.</p>
+
+  <h3>Channel architecture</h3>
+  <div class="g2">
+    <div>
+      <h4>LinkedIn (primary: talent channel)</h4>
+      <div class="pl"><div class="pt"><span>Employer brand / culture</span><span class="pw">~25%</span></div><div class="pp">Confra da Cora all-hands (269 reactions), parental leave, "Corajosers" team content. LinkedIn's primary job for Cora is recruitment.</div></div>
+      <div class="pl"><div class="pt"><span>Brand / entrepreneurship inspiration</span><span class="pw">~25%</span></div><div class="pp">"O mundo é de quem faz" manifesto video (114 reactions, 31 reposts). Women's Day post. Highest creative quality in the competitive set.</div></div>
+      <div class="pl"><div class="pt"><span>Company milestones / PR</span><span class="pw">~20%</span></div><div class="pp">Breakeven, 60% growth, R$190B transacted. CEO Igor Senra quoted but not personally visible.</div></div>
+      <div class="pl"><div class="pt"><span>Social impact / CSR</span><span class="pw">~15%</span></div><div class="pp">Instituto Baccarelli partnership. Most differentiated brand story in the set — no other PJ fintech has a favela-based cultural CSR partnership. One-time post only.</div></div>
+    </div>
+    <div>
+      <h4>Instagram (offline)</h4>
+      <p style="font-size:13px;color:var(--ink2)">The @cora account was not publicly accessible at time of audit (25 May 2026). A brand going dark on Instagram mid-competitive-cycle, combined with +67% marketing headcount growth on LinkedIn Insights, suggests a rebrand or channel migration in progress. With Stone mid-reset, Asaas mid-refresh, and Cora offline, Instagram is in flux across the entire competitive set.</p>
+      <h4>Key assets</h4>
+      <ul>
+        <li><strong>"Rumo ao Hexa"</strong> — referral campaign for the Coraliados accountant network. Gamified, World-Cup-tied.</li>
+        <li><strong>Influency.me partnership</strong> — sustained influencer push targeting women entrepreneurs.</li>
+        <li><strong>Medium "Cora" publication</strong> — employer-brand essays. Strong internal voice.</li>
+        <li><strong>cora.com.br blog</strong> — SEO engine for PJ pain points. Drives most organic acquisition.</li>
+      </ul>
+      <h4>Voice</h4>
+      <p style="font-size:13px;color:var(--ink2)">Conversational Brazilian Portuguese, casual ("MEEEEESMO!", "vem conhecer"), warm, "a gente" not "nós". Avoids corporate finance language entirely. Cora doesn't sound like a bank. That <em>is</em> the brand.</p>
+    </div>
+  </div>
+
+  <div class="pc">
+    <div class="cl str"><h5>What they own</h5><ul>
+      <li>Emotional intimacy with MEI/ME segment — no one is closer</li>
+      <li>Unified brand voice across every touchpoint</li>
+      <li>Baccarelli CSR story — most differentiated in the set</li>
+      <li>Hashtag architecture (#SejaCora, #TemNaCora) — cheap, coherent</li>
+    </ul></div>
+    <div class="cl wk"><h5>What they leave open</h5><ul>
+      <li>Zero CFO-grade content — ceiling at small-business owner</li>
+      <li>Near-zero publishing cadence (1–2/month LI, 0 IG)</li>
+      <li>CEO Igor Senra invisible on social — founding story untold</li>
+      <li>No developer, integrator, or technical content layer</li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- ═══ ASAAS ═══ -->
+<!-- ═══════════════════════════════════════════════ -->
+<section class="bc asaas">
+  <div class="bh"><div class="nm">Asaas</div><div class="ar">Archetype · Operator's SaaS</div></div>
+  <div class="bt">"Simplificamos o recebimento de cobranças para pessoa física, MEIs e grandes empresas."</div>
+
+  <div class="sg">
+    <div class="st"><div class="sl">Founded</div><div class="sv">2010</div></div>
+    <div class="st"><div class="sl">Clients</div><div class="sv">~200K+</div></div>
+    <div class="st"><div class="sl">LinkedIn</div><div class="sv">147K</div></div>
+    <div class="st"><div class="sl">Instagram</div><div class="sv">57.2K</div></div>
+    <div class="st"><div class="sl">LI cadence</div><div class="sv">3–4/wk</div></div>
+    <div class="st"><div class="sl">Newsletter</div><div class="sv sm">42.5K subs ★</div></div>
+  </div>
+
+  <h3>Brand platform</h3>
+  <p>Asaas operates closer to a vertical SaaS company than a digital bank. Brand contract: <strong>productivity, not friendship</strong>. Internal lexicon ("tripulantes", "Estação Asaas") leans into a space-mission metaphor. External comms stay functional. Values: <em>automation · technical depth · ecosystem.</em></p>
+
+  <h3>The newsletter moat</h3>
+  <p>The single most underrated competitive asymmetry in the dataset: <strong>Nubank has 5.97M LinkedIn followers and zero newsletter subscribers. Asaas has 147K followers and 42,556 newsletter subscribers.</strong> "Radar Asaas" — 16 editions, monthly cadence — is an owned audience inside LinkedIn that no competitor at this scale has built. This is Asaas's most defensible channel asset.</p>
+
+  <h3>Channel architecture</h3>
+  <div class="g2">
+    <div>
+      <h4>LinkedIn (hybrid: employer + product)</h4>
+      <div class="pl"><div class="pt"><span>Employer brand / culture</span><span class="pw">~35%</span></div><div class="pp">Remote First lifestyle, GPTW 2025 (4x), "Um dia como Analista Júnior" day-in-the-life format.</div></div>
+      <div class="pl"><div class="pt"><span>Employee career stories</span><span class="pw">~25%</span></div><div class="pp">"De Engenheiro a Coordenador" (155 reactions). Product Marketing spotlight (119 reactions).</div></div>
+      <div class="pl"><div class="pt"><span>Product / market education</span><span class="pw">~20%</span></div><div class="pp">Radar Asaas cross-posts, "Aceita Px?" post. Thin relative to overall output.</div></div>
+      <div class="pl"><div class="pt"><span>Events (Asaas Connect)</span><span class="pw">~7%</span></div><div class="pp">Asaas Connect 2026 booked: Oct 14, Transamerica Expocenter SP. 3rd edition. Evaristo Costa hosting.</div></div>
+    </div>
+    <div>
+      <h4>Instagram (mid-repositioning)</h4>
+      <div class="pl"><div class="pt"><span>Brand identity / campaign</span><span class="pw">~25%</span></div><div class="pp">Full brand refresh March/April 2026. "Da gestão à evolução" (1.1K likes, 212 comments). Two brand ambassadors (1.8K likes).</div></div>
+      <div class="pl"><div class="pt"><span>"Por Dentro" product education</span><span class="pw">~22%</span></div><div class="pp">NBS vs Código de Serviço explainers, Reforma Tributária carousels. Functional but low engagement.</div></div>
+      <div class="pl"><div class="pt"><span>Business inspiration</span><span class="pw">~20%</span></div><div class="pp">"O imprevisível faz parte do caminho" (1.1K likes, pinned). Aspirational SMB content.</div></div>
+      <div class="pl"><div class="pt"><span>"Café com Asaas" series</span><span class="pw">~12%</span></div><div class="pp">"Live vende mais que e-commerce?" quiz/discussion format. Mid engagement.</div></div>
+      <p style="font-size:12px;color:var(--ink3);margin-top:8px">57.2K followers · 1,122 posts · 2 highlights only (minimal curation) · Two taglines active simultaneously ("Sua empresa lá em cima" + "Da gestão à evolução") — brand refresh not yet consolidated.</p>
+    </div>
+  </div>
+
+  <div class="pc">
+    <div class="cl str"><h5>What they own</h5><ul>
+      <li>Strongest newsletter moat: 42.5K subs, 16 editions, monthly</li>
+      <li>Owned annual event (Asaas Connect, 2K+ attendees)</li>
+      <li>4x GPTW — employer brand credibility doing double duty</li>
+      <li>YouTube dev content (Asaas Dev) — unique in the set</li>
+    </ul></div>
+    <div class="cl wk"><h5>What they leave open</h5><ul>
+      <li>C-suite completely invisible on LinkedIn and Instagram</li>
+      <li>Developer content absent from social despite API platform</li>
+      <li>Two taglines running simultaneously — brand refresh incomplete</li>
+      <li>Almost zero customer storytelling despite 200K+ businesses</li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- ═══ STONE ═══ -->
+<!-- ═══════════════════════════════════════════════ -->
+<section class="bc stone">
+  <div class="bh"><div class="nm">Stone</div><div class="ar">Archetype · Mass Brand</div></div>
+  <div class="bt">"O banco pra quem empreende. Todos os jeitos de vender, conta PJ, crédito e gestão."</div>
+
+  <div class="sg">
+    <div class="st"><div class="sl">Founded</div><div class="sv">2012</div></div>
+    <div class="st"><div class="sl">Clients</div><div class="sv">~4M+</div></div>
+    <div class="st"><div class="sl">LinkedIn</div><div class="sv">2.47M</div></div>
+    <div class="st"><div class="sl">Instagram</div><div class="sv">631K</div></div>
+    <div class="st"><div class="sl">LI cadence</div><div class="sv alert">1–2/wk</div></div>
+    <div class="st"><div class="sl">Newsletter</div><div class="sv alert">None</div></div>
+  </div>
+
+  <h3>Brand platform</h3>
+  <p>Stone is engineered for <strong>cultural ubiquity</strong>. The brand contract is broad and patriotic: "estamos do lado de quem empreende no Brasil." Two-tier architecture: <strong>Stone</strong> for SMEs/mid-market merchants, <strong>Ton</strong> for autônomos. Agency Greenz since 2019. NYSE-listed but runs LinkedIn as if it were a local brand, 100% Portuguese, zero IR content.</p>
+
+  <h3>The Índice do Varejo advantage</h3>
+  <p>A monthly proprietary retail data series that positions Stone as the voice of Brazilian retail health. No other brand in the competitive set publishes a comparable data asset on LinkedIn. It gives financial press, analysts, and retail executives a reason to follow the page that has nothing to do with product promotion. Slow-burn authority play and a genuine moat.</p>
+
+  <h3>Channel architecture</h3>
+  <div class="g2">
+    <div>
+      <h4>LinkedIn (domestic brand + employer)</h4>
+      <div class="pl"><div class="pt"><span>Brand / campaign</span><span class="pw">~28%</span></div><div class="pp">Culture manifesto + visual identity refresh (1,969 reactions, 756 reposts). "Nasceu pra isso" campaign launch (376 reactions, 88 reposts). May 2026.</div></div>
+      <div class="pl"><div class="pt"><span>Retail data (Índice do Varejo)</span><span class="pw">~25%</span></div><div class="pp">Monthly proprietary data series. Jan/Feb/Mar 2026 confirmed. Only consistent editorial format.</div></div>
+      <div class="pl"><div class="pt"><span>Employer brand / culture</span><span class="pw">~20%</span></div><div class="pp">Life tab (3 sections), "Stoners" lexicon, Agentes Especialistas recruiting doc (223 reactions).</div></div>
+      <div class="pl"><div class="pt"><span>Customer / partner stories</span><span class="pw">~12%</span></div><div class="pp">Electrolux Group case study video (192 reactions). "Ritmo Empreendedor" merchant stories.</div></div>
+      <p style="font-size:12px;color:var(--ink3);margin-top:8px">Industry misclassified as "IT Services" instead of Financial Services. No LinkedIn newsletter despite 2.47M followers — massive untapped asset.</p>
+    </div>
+    <div>
+      <h4>Instagram (full brand reset, May 2026)</h4>
+      <div class="pl"><div class="pt"><span>Merchant origin stories</span><span class="pw">~55%</span></div><div class="pp">Cinematic Reels: Rosa (peixaria), Missi (oficina). Dark, film-grain aesthetic. Merchant-tribe storytelling.</div></div>
+      <div class="pl"><div class="pt"><span>Brand identity / campaign</span><span class="pw">~30%</span></div><div class="pp">"Nasceu pra isso" launch. Neon-green-on-dark visual system. High production value.</div></div>
+      <div class="pl"><div class="pt"><span>Product / education</span><span class="pw">~15%</span></div><div class="pp">Thin. Hub de Conteúdo highlight, Calculadora tool. Not the channel's job.</div></div>
+      <p style="font-size:12px;color:var(--ink3);margin-top:8px">18 posts on 631K followers = deliberate feed wipe with rebrand. Old content archived. Bold move: costly in algorithmic history but signals directional clarity. UTM-tagged link-in-bio confirms IG measured as acquisition.</p>
+    </div>
+  </div>
+
+  <div class="pc">
+    <div class="cl str"><h5>What they own</h5><ul>
+      <li>2.47M LinkedIn followers — largest in the competitive set</li>
+      <li>Índice do Varejo — only proprietary data series in the field</li>
+      <li>Instagram rebrand: cinematic merchant-tribe aesthetic</li>
+      <li>Two-tier brand architecture (Stone + Ton) — clean, scalable</li>
+    </ul></div>
+    <div class="cl wk"><h5>What they leave open</h5><ul>
+      <li>1–2 posts/week against 2.47M followers = massive waste</li>
+      <li>No newsletter, no IR content, no English — despite NYSE listing</li>
+      <li>Zero technical/integrator content — CTO buyer dark</li>
+      <li>Founders (André Street, Eduardo Pontes) invisible on channels</li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- ═══ CONTA SIMPLES ═══ -->
+<!-- ═══════════════════════════════════════════════ -->
+<section class="bc cs">
+  <div class="bh"><div class="nm">Conta Simples</div><div class="ar">Archetype · CFO-grade SaaS</div></div>
+  <div class="bt">"O cartão corporativo evoluiu. Agora ele é inteligente."</div>
+
+  <div class="sg">
+    <div class="st"><div class="sl">Founded</div><div class="sv">2018</div></div>
+    <div class="st"><div class="sl">Clients</div><div class="sv">~30K</div></div>
+    <div class="st"><div class="sl">LinkedIn</div><div class="sv">61.4K</div></div>
+    <div class="st"><div class="sl">Instagram</div><div class="sv">72.2K</div></div>
+    <div class="st"><div class="sl">LI cadence</div><div class="sv">3–5/wk ★</div></div>
+    <div class="st"><div class="sl">Newsletter</div><div class="sv sm">9.2K (nascent)</div></div>
+  </div>
+
+  <h3>Brand platform</h3>
+  <p>Conta Simples is the closest brand positioning analogue to Dindix's ambitions. Y Combinator-backed (S20), R$202M Series B, SCD license. Positioned as <strong>"banco + software de gestão de despesas"</strong> for PMEs. The "pre-spend control vs post-spend reconciliation" framing is the sharpest CFO problem statement in the competitive set. Revenue band: R$1M–500M. Values: <em>control · visibility · automation.</em></p>
+
+  <h3>The Claude moment</h3>
+  <p>"A partir de hoje a Conta Simples conecta o financeiro corporativo direto com o Claude." (April 29, 2026). No other B2B fintech in Brazil is positioning AI in the finance workflow this concretely on social media. First-mover advantage in a category that will define the next 3 years of corporate finance software. On Instagram: 4,995 views. On LinkedIn: 52 reactions. The content moment landed; the amplification did not.</p>
+
+  <h3>Channel architecture</h3>
+  <div class="g2">
+    <div>
+      <h4>LinkedIn (demand-gen first)</h4>
+      <div class="pl"><div class="pt"><span>Product education / capability</span><span class="pw">~30%</span></div><div class="pp">"O seu cartão é ferramenta de gestão ou meio de pagamento?" — problem framing posts that function as qualification filters.</div></div>
+      <div class="pl"><div class="pt"><span>Thought leadership / problem framing</span><span class="pw">~25%</span></div><div class="pp">"A governança inteligente não é mais um diferencial, é o padrão" — R$25B milestone (103 reactions). Category-defining language.</div></div>
+      <div class="pl"><div class="pt"><span>AI / tech positioning</span><span class="pw">~15%</span></div><div class="pp">Claude integration launch. AI Champions immersion week (85 reactions, 12 reposts — highest recent). AI as hiring criteria event.</div></div>
+      <div class="pl"><div class="pt"><span>Milestones / PR</span><span class="pw">~20%</span></div><div class="pp">R$500B projection (EXAME), Global Account launch, CB Insights 100 recognition.</div></div>
+      <p style="font-size:12px;color:var(--ink3);margin-top:8px"><strong>Signal:</strong> Bio URL is UTM-tagged to product page (utm_source=linkedin). Conta Simples is the only brand in the set measuring LinkedIn as a pipeline channel. Founder amplification loop: Tognini + Gottschalk personal profiles feeding the brand channel.</p>
+    </div>
+    <div>
+      <h4>Instagram (B2B demand-gen — rare)</h4>
+      <div class="pl"><div class="pt"><span>Corporate card / expense control</span><span class="pw">~35%</span></div><div class="pp">"SE BEBER, NÃO PAGUE" (2,286 views). VHS prop posts. Provocative, newsjacking-driven.</div></div>
+      <div class="pl"><div class="pt"><span>Newsjacking / pain-point provocations</span><span class="pw">~15% ★</span></div><div class="pp">"Gestora de RH demitida após usar conta corporativa para viagens pessoais" — real news as object lesson. Smartest organic mechanic in the set.</div></div>
+      <div class="pl"><div class="pt"><span>Social proof / customer stories</span><span class="pw">~15%</span></div><div class="pp">Cédric Faustino (CFO Daki) on camera (3,157 views). Named CFOs, not anonymous testimonials.</div></div>
+      <div class="pl"><div class="pt"><span>Platform / product education</span><span class="pw">~20%</span></div><div class="pp">"The Simples Core" pinned carousel — three-pillar Venn diagram. Clean product architecture.</div></div>
+      <p style="font-size:12px;color:var(--ink3);margin-top:8px">72.2K followers · 117 posts · Following only 24 accounts (broadcast mode) · Bio has direct "Abra sua conta!" CTA — only brand with explicit acquisition language in IG bio. UTM-tracked. Reels ~70%, carousels ~20%.</p>
+    </div>
+  </div>
+
+  <div class="pc">
+    <div class="cl str"><h5>What they own</h5><ul>
+      <li>Sharpest ICP targeting in the set — speaks to CFOs directly</li>
+      <li>Newsjacking as demand-gen: real expense scandals as content</li>
+      <li>Claude AI integration — first-mover in fintech × AI workflow</li>
+      <li>Founder amplification loop (Tognini + Gottschalk)</li>
+    </ul></div>
+    <div class="cl wk"><h5>What they leave open</h5><ul>
+      <li>Newsletter (9.2K subs) has only 2 editions — massively underutilized</li>
+      <li>No developer or integrator content layer</li>
+      <li>No English-language content despite YC pedigree + Global Account</li>
+      <li>Claude moment landed but amplification was weak</li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- ═══ NUBANK (benchmark) ═══ -->
+<!-- ═══════════════════════════════════════════════ -->
+<section class="bc nu">
+  <div class="bh"><div class="nm">Nubank</div><div class="ar">Benchmark · Consumer Institution</div></div>
+  <div class="bt">"Challenging the status quo to create a new generation of financial services in Latin America."</div>
+
+  <div class="sg">
+    <div class="st"><div class="sl">Clients</div><div class="sv">135M+</div></div>
+    <div class="st"><div class="sl">LinkedIn</div><div class="sv">5.97M</div></div>
+    <div class="st"><div class="sl">Instagram</div><div class="sv">3.5M</div></div>
+    <div class="st"><div class="sl">LI cadence</div><div class="sv">5–7/wk</div></div>
+    <div class="st"><div class="sl">Newsletter</div><div class="sv sm">NuHeadlines (PT+EN)</div></div>
+    <div class="st"><div class="sl">Listing</div><div class="sv">NYSE: NU</div></div>
+  </div>
+
+  <p>Nubank is not a direct Dindix competitor but the structural benchmark everyone in the set implicitly measures against. Two things matter for Dindix's positioning work:</p>
+
+  <h4>What Nubank proves is possible</h4>
+  <ul>
+    <li><strong>Cross-channel brand coherence.</strong> Two completely different channels (LI = institutional/IR, IG = emotional/consumer), one completely consistent brand system. Purple monoculture, "Faz valer" / "Day One" mantra architecture, founding-story narrative. Most brands at this scale allow channel drift. Nubank doesn't.</li>
+    <li><strong>LinkedIn as multi-stakeholder infrastructure.</strong> Six-pillar editorial calendar serving talent, investors, regulators, and B2B partners simultaneously. NuHeadlines in PT + EN. The only brand in the set running LinkedIn as a bilingual IR channel.</li>
+    <li><strong>Instagram as perception defense.</strong> 3.5M followers, zero "abra sua conta" CTAs. Link-in-bio is entirely trust/security links. A brand that has won the acquisition battle and now plays perception defense. Bio: "Nubank. Faz valer." Four words.</li>
+  </ul>
+
+  <h4>What Nubank leaves open that matters for Dindix</h4>
+  <ul>
+    <li><strong>PJ is a bolt-on, not a purpose-built proposition.</strong> Nu Empresas serves 6M CNPJs, but PJ content is a thin layer inside a consumer brand. No CFO-grade editorial. No Pix infrastructure depth.</li>
+    <li><strong>Zero LinkedIn newsletter subscribers</strong> despite 5.97M followers. The newsletter infrastructure exists (NuHeadlines) but it's investor-linked cadence, not audience-building. Asaas owns this space with 42.5K subs.</li>
+    <li><strong>Executive visibility is low.</strong> David Vélez and Cristina Junqueira have personal brands but they're not systematically amplified through the company page. This creates an opening for any competitor with an intentional founder-on-LinkedIn strategy.</li>
+  </ul>
+</section>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- ═══ COMPARATIVE VISUALS ═══ -->
+<!-- ═══════════════════════════════════════════════ -->
+<section>
+  <div class="ey">03 · Comparative Visualizations</div>
+  <h2>Where each brand actually sits</h2>
+
+  <!-- CHART 1: POSITIONING QUADRANT (v2) -->
+  <div class="cb">
+    <div class="ct">Brand positioning quadrant — expanded field</div>
+    <div class="cs">Two axes: emotional ↔ functional (voice register) · corporate ↔ innovator (brand DNA). Bubble size ≈ relative client base. Triangle = Dindix playable zone.</div>
+
+    <div class="qg">
+      <div>
+        <svg viewBox="0 0 620 490" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:620px;height:auto;display:block;">
+        <defs>
+          <style>.ax2{font-family:"DM Sans",sans-serif;font-size:10px;font-weight:700;fill:#141210;letter-spacing:1.2px}.ql2{font-family:"DM Sans",sans-serif;font-size:8px;fill:#c8c1b0;font-weight:600;letter-spacing:.5px}.bl2{font-family:"DM Sans",sans-serif;font-weight:700;fill:#fff}.bs2{font-family:"DM Sans",sans-serif;font-size:8px;fill:rgba(255,255,255,.7)}.dl2{font-family:"DM Sans",sans-serif;font-weight:700;fill:#d96a3a;font-size:10px}</style>
+          <pattern id="g2" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M 30 0 L 0 0 0 30" fill="none" stroke="#eee9df" stroke-width=".4"/></pattern>
+        </defs>
+        <!-- Plot: x 50-570 (520px), y 30-440 (410px). Center: 310, 235 -->
+        <rect x="50" y="30" width="260" height="205" fill="#faf9f6"/>
+        <rect x="310" y="30" width="260" height="205" fill="#f8f7f3"/>
+        <rect x="50" y="235" width="260" height="205" fill="#f8f7f3"/>
+        <rect x="310" y="235" width="260" height="205" fill="#faf9f6"/>
+        <rect x="50" y="30" width="520" height="410" fill="url(#g2)"/>
+        <line x1="310" y1="30" x2="310" y2="440" stroke="#c8c1b0" stroke-width="1"/>
+        <line x1="50" y1="235" x2="570" y2="235" stroke="#c8c1b0" stroke-width="1"/>
+        <text x="310" y="22" text-anchor="middle" class="ax2">EMOTIONAL</text>
+        <text x="310" y="458" text-anchor="middle" class="ax2">FUNCTIONAL</text>
+        <text x="40" y="238" text-anchor="end" class="ax2">CORP.</text>
+        <text x="580" y="238" text-anchor="start" class="ax2">INNOV.</text>
+        <text x="180" y="52" text-anchor="middle" class="ql2">INSTITUTIONAL WARMTH</text>
+        <text x="440" y="52" text-anchor="middle" class="ql2">DIGITAL-NATIVE WARMTH</text>
+        <text x="180" y="430" text-anchor="middle" class="ql2">TRADITIONAL INFRA</text>
+        <text x="440" y="430" text-anchor="middle" class="ql2">TECH-NATIVE INFRA</text>
+
+        <!-- x%→50+520*(x/100), y%→30+410*(y/100) -->
+        <!-- Stone: x32 y22 → (216,120) -->
+        <circle cx="216" cy="120" r="30" fill="#00aa4f" opacity=".84"/>
+        <text x="216" y="117" text-anchor="middle" class="bl2" font-size="11">Stone</text>
+        <text x="216" y="129" text-anchor="middle" class="bs2">~4M</text>
+        <!-- Cora: x62 y26 → (372,137) -->
+        <circle cx="372" cy="137" r="26" fill="#7b3fe4" opacity=".84"/>
+        <text x="372" y="134" text-anchor="middle" class="bl2" font-size="11">Cora</text>
+        <text x="372" y="146" text-anchor="middle" class="bs2">~1.4M</text>
+        <!-- Nubank PJ: x56 y36 → (341,178) -->
+        <circle cx="341" cy="178" r="28" fill="#8b22c7" opacity=".78"/>
+        <text x="341" y="175" text-anchor="middle" class="bl2" font-size="10">Nubank PJ</text>
+        <text x="341" y="186" text-anchor="middle" class="bs2">~100M*</text>
+        <!-- InfinitePay: x72 y30 → (424,153) -->
+        <circle cx="424" cy="150" r="27" fill="#0d0d0d" opacity=".80"/>
+        <text x="424" y="145" text-anchor="middle" class="bl2" font-size="9.5">InfinitePay</text>
+        <text x="424" y="157" text-anchor="middle" class="bs2">~6M</text>
+        <!-- Inter PJ: x30 y48 → (206,227) -->
+        <circle cx="200" cy="224" r="24" fill="#ff7a00" opacity=".80"/>
+        <text x="200" y="221" text-anchor="middle" class="bl2" font-size="10">Inter PJ</text>
+        <text x="200" y="232" text-anchor="middle" class="bs2">~35M*</text>
+        <!-- C6 PJ: x38 y53 → (248,247) -->
+        <circle cx="252" cy="252" r="21" fill="#2d2d2d" opacity=".75"/>
+        <text x="252" y="250" text-anchor="middle" class="bl2" font-size="10">C6 PJ</text>
+        <text x="252" y="260" text-anchor="middle" class="bs2">~30M*</text>
+        <!-- Conta Simples: x66 y62 → (393,284) -->
+        <circle cx="393" cy="284" r="19" fill="#3b82f6" opacity=".82"/>
+        <text x="393" y="280" text-anchor="middle" class="bl2" font-size="8.5">Conta</text>
+        <text x="393" y="290" text-anchor="middle" class="bl2" font-size="8.5">Simples</text>
+        <!-- Asaas: x68 y70 → (404,317) -->
+        <circle cx="406" cy="322" r="23" fill="#1f5fd6" opacity=".84"/>
+        <text x="406" y="319" text-anchor="middle" class="bl2" font-size="11">Asaas</text>
+        <text x="406" y="331" text-anchor="middle" class="bs2">~200K</text>
+        <!-- Efí: x58 y82 → (352,366) -->
+        <circle cx="355" cy="370" r="17" fill="#00b4d8" opacity=".78"/>
+        <text x="355" y="368" text-anchor="middle" class="bl2" font-size="9.5">Efí</text>
+        <text x="355" y="378" text-anchor="middle" class="bs2">Bank</text>
+
+        <!-- DINDIX ZONE -->
+        <polygon points="500,360 490,295 520,248" fill="#d96a3a" fill-opacity=".07" stroke="#d96a3a" stroke-width="1.2" stroke-dasharray="4 2.5"/>
+        <circle cx="500" cy="360" r="14" fill="none" stroke="#d96a3a" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="500" y="358" text-anchor="middle" class="dl2">A</text>
+        <circle cx="490" cy="295" r="14" fill="none" stroke="#d96a3a" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="490" y="293" text-anchor="middle" class="dl2">B</text>
+        <circle cx="520" cy="248" r="14" fill="none" stroke="#d96a3a" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="520" y="246" text-anchor="middle" class="dl2">C</text>
+        <text x="536" y="310" font-family="DM Sans,sans-serif" font-size="8" fill="#d96a3a" font-style="italic">Dindix</text>
+        <text x="536" y="320" font-family="DM Sans,sans-serif" font-size="8" fill="#d96a3a" font-style="italic">playable zone</text>
+        <text x="50" y="478" font-family="DM Sans,sans-serif" font-size="7.5" fill="#aaa">* Total user base (PF+PJ). PJ-specific counts not disclosed.</text>
+        </svg>
+      </div>
+
+      <!-- Side legend -->
+      <div class="qlp">
+        <div class="qlc"><span class="qld" style="background:#00aa4f"></span><div class="qli"><div class="qln">Stone</div><div class="qlp2">Mass cultural brand. TV + BBB. Patriotic narrative. Two-tier: Stone + Ton.</div><div class="qlm">NYSE:STNE · LI 2.47M · IG 631K</div></div></div>
+        <div class="qlc"><span class="qld" style="background:#7b3fe4"></span><div class="qli"><div class="qln">Cora</div><div class="qlp2">Warm utility. PJ-only for MEI/ME. Strong voice, near-zero publishing.</div><div class="qlm">LI 91K · IG offline · 1-2 posts/mo</div></div></div>
+        <div class="qlc"><span class="qld" style="background:#8b22c7"></span><div class="qli"><div class="qln">Nubank PJ</div><div class="qlp2">Consumer icon extending to PJ. 6M CNPJs. PJ is bolt-on, not purpose-built.</div><div class="qlm">NYSE:NU · LI 5.97M · IG 3.5M</div></div></div>
+        <div class="qlc"><span class="qld" style="background:#0d0d0d"></span><div class="qli"><div class="qln">InfinitePay</div><div class="qlp2">AI-native by CloudWalk. Tap-to-Phone. JIM assistant. Fastest growth.</div><div class="qlm">$1.3B ann. rev · 6M users · Open Finance #1</div></div></div>
+        <div class="qlc"><span class="qld" style="background:#ff7a00"></span><div class="qli"><div class="qln">Inter PJ</div><div class="qlp2">Digital pioneer turned super-app. Broad horizontal. PJ is one vertical.</div><div class="qlm">NASDAQ:INTR · Super-app model</div></div></div>
+        <div class="qlc"><span class="qld" style="background:#2d2d2d"></span><div class="qli"><div class="qln">C6 Bank PJ</div><div class="qlp2">"Most complete" digital bank. Átomos points. Global account. Corporate-coded.</div><div class="qlm">Full banking license · Carbon tiers</div></div></div>
+        <div class="qlc"><span class="qld" style="background:#3b82f6"></span><div class="qli"><div class="qln">Conta Simples</div><div class="qlp2">CFO-grade. Expense SaaS + bank. Y Combinator. Claude AI integration.</div><div class="qlm">R$202M Series B · ~30K · SCD license</div></div></div>
+        <div class="qlc"><span class="qld" style="background:#1f5fd6"></span><div class="qli"><div class="qln">Asaas</div><div class="qlp2">Operator's SaaS. Automation-first. Best newsletter moat (42.5K subs).</div><div class="qlm">R$820M Series C · Joinville · IP+SCD</div></div></div>
+        <div class="qlc"><span class="qld" style="background:#00b4d8"></span><div class="qli"><div class="qln">Efí Bank</div><div class="qlp2">API-first infra (ex-Gerencianet). Strong dev docs. Near-zero brand.</div><div class="qlm">Ouro Preto · GPTW · Gerencianet Holding</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHART 2: SOCIAL CHANNEL METRICS TABLE -->
+  <div class="cb">
+    <div class="ct">Channel infrastructure — side-by-side</div>
+    <div class="cs">Quantitative snapshot of each brand's social and editorial assets, as of 25 May 2026.</div>
+    <table class="cmp">
+      <thead><tr>
+        <th>Metric</th><th style="color:var(--c-cora)">Cora</th><th style="color:var(--c-asaas)">Asaas</th><th style="color:var(--c-stone)">Stone</th><th style="color:var(--c-cs)">Conta Simples</th><th style="color:var(--c-nu)">Nubank</th>
+      </tr></thead>
+      <tbody>
+        <tr><td>LinkedIn followers</td><td>91K</td><td>147K</td><td>2.47M</td><td>61.4K</td><td>5.97M</td></tr>
+        <tr><td>LinkedIn cadence</td><td style="color:#a4422d">1–2/mo</td><td>3–4/wk</td><td style="color:#a4422d">1–2/wk</td><td><strong>3–5/wk</strong></td><td>5–7/wk</td></tr>
+        <tr><td>LinkedIn newsletter</td><td>16K (talent only, 3 eds)</td><td><strong>42.5K (16 eds) ★</strong></td><td style="color:#a4422d">None</td><td>9.2K (2 eds)</td><td>NuHeadlines (PT+EN)</td></tr>
+        <tr><td>LinkedIn primary audience</td><td>Talent (~40%)</td><td>Talent (~40%)</td><td>Merchants</td><td><strong>CFOs (~50%)</strong></td><td>Talent + Investors</td></tr>
+        <tr><td>Instagram followers</td><td style="color:#a4422d">Offline</td><td>57.2K</td><td>631K</td><td>72.2K</td><td>3.5M</td></tr>
+        <tr><td>Instagram status</td><td style="color:#a4422d">Mid-rebrand</td><td>Mid-refresh</td><td>Full reset (18 posts)</td><td>Active (117 posts)</td><td>Mature (1,184 posts)</td></tr>
+        <tr><td>Instagram mode</td><td>—</td><td>Brand-equity shift</td><td>Cinematic merchant-tribe</td><td><strong>B2B demand-gen</strong></td><td>Perception defense</td></tr>
+        <tr><td>Bio URL intent</td><td style="color:#a4422d">Careers page</td><td>Acquisition (no UTM)</td><td>Acquisition (UTM)</td><td><strong>Pipeline (UTM)</strong></td><td>Trust/security only</td></tr>
+        <tr><td>CEO/founder on LinkedIn</td><td style="color:#a4422d">Invisible</td><td style="color:#a4422d">Invisible</td><td style="color:#a4422d">Invisible</td><td><strong>Active (Tognini + Gottschalk)</strong></td><td>Low (Vélez/Junqueira personal but decoupled)</td></tr>
+        <tr><td>Event franchise</td><td>None</td><td><strong>Asaas Connect (3 eds)</strong></td><td>BBB/Globo integration</td><td>SaaStr presence</td><td>NRF, internal events</td></tr>
+        <tr><td>Proprietary data asset</td><td>None</td><td>None</td><td><strong>Índice do Varejo ★</strong></td><td>Visa/CS Panorama study</td><td>Earnings (public)</td></tr>
+        <tr><td>Developer content</td><td style="color:#a4422d">None</td><td>YouTube only (not social)</td><td style="color:#a4422d">None</td><td style="color:#a4422d">None</td><td style="color:#a4422d">None</td></tr>
+        <tr><td>Most distinctive asset</td><td>Baccarelli CSR story</td><td>Radar Asaas newsletter</td><td>Índice do Varejo data</td><td>Claude AI integration</td><td>Cross-channel coherence</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CHART 3: CONTENT PILLAR MIX -->
+  <div class="cb">
+    <div class="ct">Content pillar mix — share of voice across owned channels</div>
+    <div class="cs">Estimated weight of each brand's content categories. Reveals where each brand actually spends its production hours.</div>
+    <svg viewBox="0 0 700 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;height:auto;display:block;font-family:'DM Sans',sans-serif;">
+      <g font-size="10" fill="#3d3a34">
+        <rect x="30" y="16" width="10" height="10" fill="#141210"/><text x="46" y="25">Tutorials / product ed.</text>
+        <rect x="190" y="16" width="10" height="10" fill="#5646b8"/><text x="206" y="25">Brand / customer stories</text>
+        <rect x="370" y="16" width="10" height="10" fill="#d96a3a"/><text x="386" y="25">Thought leadership / editorial</text>
+        <rect x="580" y="16" width="10" height="10" fill="#00aa4f"/><text x="596" y="25">Campaigns / events</text>
+      </g>
+      <!-- Cora -->
+      <text x="100" y="62" text-anchor="end" font-weight="600" font-size="12">Cora</text>
+      <g transform="translate(110,48)"><rect x="0" y="0" width="260" height="18" fill="#141210"/><rect x="260" y="0" width="130" height="18" fill="#5646b8"/><rect x="390" y="0" width="52" height="18" fill="#d96a3a"/><rect x="442" y="0" width="78" height="18" fill="#00aa4f"/>
+      <text x="130" y="12" text-anchor="middle" fill="#fff" font-size="9">50%</text><text x="325" y="12" text-anchor="middle" fill="#fff" font-size="9">25%</text></g>
+      <!-- Asaas -->
+      <text x="100" y="102" text-anchor="end" font-weight="600" font-size="12">Asaas</text>
+      <g transform="translate(110,88)"><rect x="0" y="0" width="286" height="18" fill="#141210"/><rect x="286" y="0" width="26" height="18" fill="#5646b8"/><rect x="312" y="0" width="104" height="18" fill="#d96a3a"/><rect x="416" y="0" width="104" height="18" fill="#00aa4f"/>
+      <text x="143" y="12" text-anchor="middle" fill="#fff" font-size="9">55%</text><text x="364" y="12" text-anchor="middle" fill="#fff" font-size="9">20%</text></g>
+      <!-- Stone -->
+      <text x="100" y="142" text-anchor="end" font-weight="600" font-size="12">Stone</text>
+      <g transform="translate(110,128)"><rect x="0" y="0" width="52" height="18" fill="#141210"/><rect x="52" y="0" width="156" height="18" fill="#5646b8"/><rect x="208" y="0" width="78" height="18" fill="#d96a3a"/><rect x="286" y="0" width="234" height="18" fill="#00aa4f"/>
+      <text x="130" y="12" text-anchor="middle" fill="#fff" font-size="9">30%</text><text x="403" y="12" text-anchor="middle" fill="#fff" font-size="9">45%</text></g>
+      <!-- Conta Simples -->
+      <text x="100" y="182" text-anchor="end" font-weight="600" font-size="12">Conta Simples</text>
+      <g transform="translate(110,168)"><rect x="0" y="0" width="156" height="18" fill="#141210"/><rect x="156" y="0" width="78" height="18" fill="#5646b8"/><rect x="234" y="0" width="182" height="18" fill="#d96a3a"/><rect x="416" y="0" width="104" height="18" fill="#00aa4f"/>
+      <text x="78" y="12" text-anchor="middle" fill="#fff" font-size="9">30%</text><text x="325" y="12" text-anchor="middle" fill="#fff" font-size="9">35%</text></g>
+      <!-- Separator -->
+      <line x1="30" y1="204" x2="630" y2="204" stroke="#c8c1b0" stroke-dasharray="3 3"/>
+      <!-- Dindix proposed -->
+      <text x="100" y="232" text-anchor="end" font-weight="600" font-size="12" fill="#d96a3a">Dindix (proposed)</text>
+      <g transform="translate(110,218)"><rect x="0" y="0" width="104" height="18" fill="#141210" opacity=".5"/><rect x="104" y="0" width="78" height="18" fill="#5646b8" opacity=".5"/><rect x="182" y="0" width="260" height="18" fill="#d96a3a"/><rect x="442" y="0" width="78" height="18" fill="#00aa4f" opacity=".5"/>
+      <text x="52" y="12" text-anchor="middle" fill="#fff" font-size="9">20%</text><text x="312" y="12" text-anchor="middle" fill="#fff" font-size="9">50%</text></g>
+      <text x="350" y="270" text-anchor="middle" font-size="10" font-style="italic" fill="#3d3a34">Dindix inverts the field: editorial / category education becomes the load-bearing pillar.</text>
+      <text x="350" y="286" text-anchor="middle" font-size="9" fill="#7a756b">Conta Simples is the only competitor approaching this mix (35% thought leadership). But their editorial lens</text>
+      <text x="350" y="300" text-anchor="middle" font-size="9" fill="#7a756b">is expense management, not payment infrastructure. The Pix Direto category remains unowned.</text>
+    </svg>
+  </div>
+
+  <!-- CHART 4: BRAND SYSTEM COMPARISON TABLE -->
+  <div class="cb">
+    <div class="ct">Brand system, side-by-side</div>
+    <div class="cs">The dimensions that shape commercial outcomes.</div>
+    <table class="cmp">
+      <thead><tr><th>Dimension</th><th style="color:var(--c-cora)">Cora</th><th style="color:var(--c-asaas)">Asaas</th><th style="color:var(--c-stone)">Stone</th><th style="color:var(--c-cs)">Conta Simples</th></tr></thead>
+      <tbody>
+        <tr><td>Brand archetype</td><td>Warm utility</td><td>Operator's SaaS</td><td>Mass cultural brand</td><td>CFO-grade SaaS</td></tr>
+        <tr><td>Core promise</td><td>Empreender mais leve</td><td>Automate the back office</td><td>Specialist in who empreende</td><td>Pre-spend control, not post-spend reconciliation</td></tr>
+        <tr><td>ICP center</td><td>MEI / small ME</td><td>PME + contadores + integrators</td><td>Autônomos (Ton) + merchants (Stone)</td><td>CFOs at R$1M–500M PMEs</td></tr>
+        <tr><td>Brand voice</td><td>Conversational, "a gente"</td><td>Functional, technical</td><td>Patriotic, emotional</td><td>Sharp, problem-framing</td></tr>
+        <tr><td>Signature lexicon</td><td>Corajosers · #SejaCora</td><td>Tripulantes · Estação Asaas</td><td>"Da maquininha a tudo"</td><td>"Faça Simples"</td></tr>
+        <tr><td>Heroic asset</td><td>Customer-as-hero films</td><td>Asaas Connect event</td><td>Celebrity-led TV</td><td>Claude AI integration</td></tr>
+        <tr><td>LinkedIn newsletter</td><td>Fala, Recruta! (talent, 3 eds)</td><td><strong>Radar Asaas (42.5K, 16 eds)</strong></td><td>None</td><td>CS News (9.2K, 2 eds)</td></tr>
+        <tr><td>Instagram posture</td><td>Offline</td><td>Mid-refresh → brand equity</td><td>Full reset → merchant-tribe</td><td>Active → B2B demand-gen</td></tr>
+        <tr><td>Founder visibility</td><td>Background</td><td>C-suite invisible</td><td>Background</td><td><strong>Active loop (Tognini + Gottschalk)</strong></td></tr>
+        <tr><td>Most replicable for Dindix</td><td>Hashtag system</td><td><strong>Newsletter + event + dev layer</strong></td><td>Two-tier architecture logic</td><td><strong>CFO-grade voice + newsjacking format</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- ═══ DINDIX OPENING ═══ -->
+<!-- ═══════════════════════════════════════════════ -->
+<section>
+  <div class="ey">04 · The strategic opening</div>
+  <div class="op">
+    <h2>The empty space Dindix can own</h2>
+    <p class="ld">None of the five competitors owns CFO-grade, Pix-Direto-native, POV-led communication for Brazilian B2B payments. The space is empty. Three entry points, one playable zone.</p>
+
+    <h4 style="margin-top:24px">What the competitive map says</h4>
+    <p>Cora went deep on emotional intimacy but capped at MEI and is now dark on social. Asaas built the most defensible newsletter moat but stays muted at the brand level and invisible at the C-suite. Stone has the largest audience and the only proprietary data series but publishes at a fraction of its capacity. Conta Simples speaks the CFO's language more fluently than anyone, but through expense management, not payment infrastructure. None of them own the Pix Direto category.</p>
+    <p>Dindix's ICP — <strong>EPPs with real volume and reconciliation pain</strong> — sits between Conta Simples's addressable market (CFO of a growing PME) and Asaas's product architecture (payment infra + API ecosystem). The voice should be sharper than Asaas, more technical than Conta Simples, and more editorial than either.</p>
+
+    <h4>Three entry points</h4>
+    <div class="pr">
+      <div class="pri">
+        <div class="pn">Position A</div>
+        <div class="ptt">Embedded Infrastructure</div>
+        <div class="pd">Dindix as invisible-by-design payment rails. The brand recedes; the API surface and settlement architecture do the talking. Developer docs, webhook reliability, reconciliation SLAs. Voice: precise, zero ornamentation. Stripe/Adyen register.</div>
+        <div class="ptf"><strong>Wins:</strong> Product-led growth, developer trust, integration lock-in.<br><strong>Trades:</strong> Near-zero brand awareness with the CFO. Requires product maturity.</div>
+      </div>
+      <div class="pri">
+        <div class="pn">Position B</div>
+        <div class="ptt">Vertical Intelligence</div>
+        <div class="pd">The payments operating system that understands your vertical. Functional credibility (Pix Direto, reconciliation, multi-bank visibility) wrapped in a voice that speaks the CFO's language: cost of intermediation, settlement economics, operational leverage. Category education as the editorial engine.</div>
+        <div class="ptf"><strong>Wins:</strong> Pipeline + brand simultaneously. Differentiated from Asaas and Conta Simples. Defensible editorial moat.<br><strong>Trades:</strong> Requires sustained content investment. Voice calibration is precise.</div>
+      </div>
+      <div class="pri">
+        <div class="pn">Position C</div>
+        <div class="ptt">Category Architect</div>
+        <div class="pd">Dindix as the brand that defines what Pix Direto means for Brazilian B2B. POV-led, editorial-first. The Finsider DNA applied to a product brand. Closer to the center line — more personality, more narrative movement, less pure-tech.</div>
+        <div class="ptf"><strong>Wins:</strong> Owns the category before competitors define it. Highest differentiation ceiling. Earns media organically.<br><strong>Trades:</strong> May outpace product readiness. Needs proof points fast.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SYNTHESIS: WHAT TO STEAL ═══ -->
+<section>
+  <div class="ey">05 · Synthesis</div>
+  <h2>What to take from each, in one line</h2>
+  <table class="cmp" style="margin-top:14px;">
+    <thead><tr><th>Source</th><th>What Dindix should steal</th><th>Why it fits</th></tr></thead>
+    <tbody>
+      <tr><td style="color:var(--c-cora)">Cora</td><td>Hashtag architecture (<span class="hi">#TemNaCora</span> model)</td><td>Low-cost way to organize explainer content into discoverable series. E.g. <span class="hi">#DentroDoDindix</span>, <span class="hi">#PixDireto</span>.</td></tr>
+      <tr><td style="color:var(--c-asaas)">Asaas</td><td>LinkedIn newsletter as owned-audience moat</td><td>Radar Asaas proves the model: 42.5K subs on 147K followers. A monthly "Dindix Radar" for CFOs on Pix infra, settlement economics, and category education would compound faster than any other single investment.</td></tr>
+      <tr><td style="color:var(--c-asaas)">Asaas</td><td>Developer content layer + annual event</td><td>"Dindix Dev" track (API quickstarts, webhook flows) for the technical buyer. Year 2: invitation-only operator summit (50–100 CFOs).</td></tr>
+      <tr><td style="color:var(--c-stone)">Stone</td><td>Proprietary data asset (Índice do Varejo model)</td><td>A monthly Pix Direto market data brief — transaction volumes, intermediation costs, settlement benchmarks — would position Dindix as the industry's reference point. Zero competitors own this for Pix infra.</td></tr>
+      <tr><td style="color:var(--c-stone)">Stone</td><td>Two-tier brand architecture</td><td>The Stone ↔ Ton split is the structural reference for LaFinteca Group → Dindix. Endorsed by parent, distinct creative universe.</td></tr>
+      <tr><td style="color:var(--c-cs)">Conta Simples</td><td>CFO-grade voice + newsjacking format</td><td>The "pre-spend control" problem framing and real-news-as-object-lesson mechanic are directly applicable to Pix Direto ("how much did your PSP intermediation cost you last month?"). Adapt the register, change the category.</td></tr>
+      <tr><td style="color:var(--c-cs)">Conta Simples</td><td>Founder amplification loop</td><td>Tognini + Gottschalk personal profiles feeding the brand channel is the most intentional executive strategy in the set. Diego / Dima should build the same loop for Dindix.</td></tr>
+      <tr><td style="color:var(--c-nu)">Nubank</td><td>Cross-channel brand coherence (aspiration)</td><td>Two completely different channels, one completely consistent brand system. When Dindix has LI + IG + newsletter running, the brand system should transfer without drift.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ═══ EXPLICIT NO-GO'S ═══ -->
+<section>
+  <div class="ey">06 · Guardrails</div>
+  <h2>What Dindix should explicitly not do</h2>
+  <ul>
+    <li><strong>No celebrity ambassadors.</strong> Wrong ICP, wrong budget, wrong signal. The CFO of a R$50M e-commerce doesn't pick payment infra because of Luciano Huck.</li>
+    <li><strong>No "coragem-and-coração" warmth tier.</strong> Undersells competence to the finance-ops buyer. Dindix is warm through clarity, not through emotional padding.</li>
+    <li><strong>No tutorial-first channel strategy.</strong> Until product depth and customer volume justify it, content should pull buyers in, not service existing ones. Tutorials are a Year 2 bet.</li>
+    <li><strong>No LinkedIn-as-talent-channel posture.</strong> Cora and Asaas both default to employer brand on LinkedIn. Dindix should launch LinkedIn as a pipeline channel from day one, like Conta Simples.</li>
+    <li><strong>No mass-market posture.</strong> Dindix is a focused operator brand, not a household name. The voice should be confident, not loud.</li>
+    <li><strong>No dual taglines.</strong> Asaas is currently running two ("Sua empresa lá em cima" + "Da gestão à evolução"). Dindix launches with one line, one system, from the start.</li>
+  </ul>
+</section>
+
+<div class="ft"><span>Internal · Strategy</span><span>Dindix Competitive Brand Teardown</span><span>v2 · May 2026</span></div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,99 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-05-26T00:00:00Z",
+  "document_note": "The 'Dindix_GTM_Plan_LaFinteca.pdf' is operationally a Launch Sequence + Comms Plan, not a marketing-funnel GTM in the classic Tier1/Tier2/Tier3 phasing sense. It maps the two production milestones and the customer-journey comms deliverables required at each one. Structured below to reflect the actual document.",
+  "production_milestones": [
+    {
+      "id": "m1-soft-launch",
+      "name": "Milestone 1 — Soft Launch under LaFinteca",
+      "go_live_target": "2026-06-29",
+      "domain": "www.la-finteca.com",
+      "look_and_feel": "LaFinteca",
+      "features": ["Login / Onboarding", "Extrato (Balance)", "TED", "Receipts"]
+    },
+    {
+      "id": "m2-dindix-launch",
+      "name": "Milestone 2 — Dindix Brand Launch",
+      "go_live_target": "2026-12 (TBC)",
+      "domain": "www.dindix.com.br",
+      "look_and_feel": "Dindix",
+      "features": ["+ Pix (added to M1 feature set)"]
+    }
+  ],
+  "scope": {
+    "included": [
+      "Client Area (web/app)",
+      "Embedded UI comms (SMS / E-mail)",
+      "Fixed content at website (e.g. FAQ)",
+      "Social Media first look & feel",
+      "Legal Terms and policies",
+      "Customer support script and comms"
+    ],
+    "excluded": ["UI fixed content (handled separately)"]
+  },
+  "customer_journeys": [
+    {
+      "area": "Client Area — Login",
+      "steps": [
+        { "journey": "First access",                     "deliverable": "E-mail Authentication, E-mail validation, SMS device validation, PDF Terms & Conditions, PDF Privacy Policy, E-mail Forgot login", "lafinteca": "Must have", "dindix": "Must have" },
+        { "journey": "SMS device authentication",        "deliverable": "SMS device validation", "lafinteca": "Must have", "dindix": "Must have" },
+        { "journey": "Accepting terms and policies",     "deliverable": "Terms & Conditions, Privacy Policy", "lafinteca": "Must have", "dindix": "Nice to have" },
+        { "journey": "Forgot login",                     "deliverable": "E-mail Forgot login", "lafinteca": "Must have", "dindix": "Nice to have" }
+      ]
+    },
+    {
+      "area": "Client Area — Onboarding PJ & Extrato",
+      "steps": [
+        { "journey": "Onboarding PJ — Cadastro finalizado", "deliverable": "E-mail account registration complete, E-mail account successfully created, Terms & Conditions (text), Privacy Policy (text)", "lafinteca": "Must have", "dindix": "Must have" },
+        { "journey": "Extrato — Terms, conditions, privacy policy", "deliverable": "Terms & Conditions, Privacy Policy", "lafinteca": "Must have", "dindix": "Nice to have" },
+        { "journey": "Extrato — View transaction receipt", "deliverable": "PDF Transaction receipt, PDF Balance history extraction", "lafinteca": "Must have", "dindix": "Must have" }
+      ]
+    },
+    {
+      "area": "External — First Contact & Social Media",
+      "steps": [
+        { "journey": "First Contact — Website / FAQ", "deliverable": "Product Spec TED, Product Spec PJ Account, FAQ, LaFinteca articles, Publications in media (+ Product Spec PIX at M2)", "lafinteca": "Must have", "dindix": "Must have" },
+        { "journey": "Social Media — Search for news, Instagram, LinkedIn", "deliverable": "Comms for Instagram, Comms for LinkedIn", "lafinteca": "Nice to have", "dindix": "Nice to have" }
+      ]
+    },
+    {
+      "area": "External — Customer Support",
+      "steps": [
+        { "journey": "Contestar Transação", "deliverable": "Script contestar transação, WhatsApp(?)", "lafinteca": "Must have", "dindix": "Must have" },
+        { "journey": "General Support",     "deliverable": "Script SAC, Script Ouvidoria, Prompts Twilio", "lafinteca": "Nice to have", "dindix": "Nice to have" }
+      ],
+      "note": "Additional support flows to be defined by commercial team."
+    }
+  ],
+  "key_user_flows": [
+    { "name": "TED",         "steps": ["Transferir", "Para quem", "Quanto", "Confirmação", "Transferência concluída", "Comprovante"] },
+    { "name": "EXTRATO",     "steps": ["Início", "Exportar extrato"] },
+    { "name": "LOGIN",       "steps": ["First access", "Device Authentication"] },
+    { "name": "ONBOARDING",  "steps": ["Escolhe tipo de conta", "Preenche CNPJ e celular", "Autenticação", "Informa Dados Empresa, Sócios, Procurador", "Confirmação de dados", "Criação de senha", "Cadastro finalizado"] },
+    { "name": "COMPROVANTES","steps": ["Início", "Comprovantes"] }
+  ],
+  "channels_implied": [
+    { "channel": "Owned web (la-finteca.com → dindix.com.br)", "strategy": "Two-stage domain transition — soft launch under LaFinteca to harden the product, then rebrand to Dindix at M2 with Pix as the headline feature." },
+    { "channel": "Email", "strategy": "Transactional + onboarding comms (authentication, account created, terms)." },
+    { "channel": "SMS",   "strategy": "Device validation and account security." },
+    { "channel": "Instagram + LinkedIn", "strategy": "First look & feel only — Nice to have at both milestones. Not the demand-gen engine at launch." },
+    { "channel": "WhatsApp / Twilio", "strategy": "Customer support and Ouvidoria scripts; deferred to Nice-to-have." },
+    { "channel": "FAQ + Product Specs", "strategy": "Static content on the marketing site; mandatory at both milestones." }
+  ],
+  "narrative_pillars_implied": [
+    "Discreet professionalism — comms are utilitarian, not promotional",
+    "Two-stage trust build — LaFinteca soft launch credentializes the IP, then Dindix carries the brand-led launch",
+    "Pix as the feature that unlocks Dindix proper — M2 is when the brand goes live"
+  ],
+  "gaps_and_open_questions": [
+    "Marketing-funnel GTM (awareness → consideration → conversion) is not in the current document — only product launch comms",
+    "M2 date is marked 'December?' — not finalized",
+    "Social media is Nice-to-have at both milestones — paid acquisition strategy not defined",
+    "No competitive launch positioning vs. Cora/Asaas/Conta Simples mentioned",
+    "WhatsApp support flagged with '??' — channel ownership undecided"
+  ],
+  "source_files": [
+    "sources/Dindix_GTM_Plan_LaFinteca.pdf",
+    "sources/Dindix_GTM_Plan_LaFinteca.pptx"
+  ]
+}

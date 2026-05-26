@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asaas — Full Channel Intelligence Report</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+:root{
+  --brand:#2B4BF2;--brand-dark:#0a1a6e;--brand-mid:#1a35c7;--brand-soft:#eef1fe;--brand-line:#c5cef9;
+  --ink:#0d0d0d;--muted:#4a4a4a;--faint:#888;--white:#fff;--page:#f4f6ff;--card:#fff;
+  --warn:#c75000;--warn-bg:#fff3ec;--ok:#0d7a3e;--ok-bg:#e6f9ee;
+  --nu:#820AD1;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--page);color:var(--ink);line-height:1.6;font-size:15px;}
+nav{position:sticky;top:0;z-index:100;background:var(--brand-dark);display:flex;align-items:center;padding:0 40px;height:50px;overflow-x:auto;}
+nav a{color:rgba(255,255,255,0.6);text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:0 14px;height:50px;display:flex;align-items:center;border-bottom:3px solid transparent;white-space:nowrap;transition:all .15s;}
+nav a:hover{color:#fff;}
+nav a.active{color:#7eb3ff;border-bottom-color:#7eb3ff;}
+.nav-brand{font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:800;color:#fff!important;letter-spacing:.01em!important;text-transform:none!important;padding-right:20px!important;border-right:1px solid rgba(255,255,255,0.15);margin-right:8px;}
+.page{max-width:1080px;margin:0 auto;padding:48px 32px 80px;}
+.cover{background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand) 100%);border-radius:20px;padding:60px 56px;margin-bottom:48px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;top:-80px;right:-40px;width:300px;height:300px;background:radial-gradient(circle,rgba(255,255,255,0.08) 0%,transparent 70%);border-radius:50%;}
+.cover-eyebrow{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:16px;}
+.cover h1{font-size:54px;color:#fff;line-height:1.0;margin-bottom:16px;font-weight:800;letter-spacing:-.02em;}
+.cover h1 span{color:#7eb3ff;}
+.cover-sub{color:rgba(255,255,255,0.72);font-size:15px;max-width:580px;line-height:1.65;margin-bottom:28px;}
+.cover-meta{display:flex;gap:24px;flex-wrap:wrap;}
+.cover-meta-item{font-size:12px;color:rgba(255,255,255,0.5);}
+.cover-meta-item strong{color:rgba(255,255,255,0.9);font-weight:600;}
+.cover-tag{display:inline-block;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.85);font-size:11px;font-weight:600;padding:3px 10px;border-radius:999px;letter-spacing:.05em;margin-right:6px;margin-top:16px;}
+.part-divider{display:flex;align-items:center;gap:16px;margin:48px 0 40px;}
+.part-divider-line{flex:1;height:1px;background:var(--brand-line);}
+.part-divider-label{background:var(--brand-dark);color:#7eb3ff;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 16px;border-radius:999px;}
+.section-wrap{margin-bottom:52px;}
+.section-header{display:flex;align-items:center;gap:14px;margin-bottom:22px;padding-bottom:14px;border-bottom:2px solid var(--brand-soft);}
+.section-num{width:34px;height:34px;background:var(--brand);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0;}
+.section-header h2{font-size:26px;font-weight:800;color:var(--brand-dark);line-height:1.1;letter-spacing:-.01em;}
+.section-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand);margin-bottom:4px;}
+.kpi-grid{display:grid;gap:12px;margin:20px 0;}
+.kpi-grid-4{grid-template-columns:repeat(4,1fr);}
+.kpi-grid-3{grid-template-columns:repeat(3,1fr);}
+.kpi{background:var(--brand-soft);border-radius:10px;padding:18px 16px;text-align:center;}
+.kpi .n{font-size:26px;font-weight:800;color:var(--brand-dark);display:block;line-height:1.1;margin-bottom:5px;}
+.kpi .l{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;display:block;}
+.kpi.nu{background:#f5eafe;}.kpi.nu .n{color:#3F0C5C;}
+.kpi.star{background:var(--ok-bg);border:2px solid var(--ok);}.kpi.star .n{color:var(--ok);}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px;}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.07em;padding:10px 14px;text-align:left;border-bottom:2px solid var(--brand-line);}
+td{padding:10px 14px;border-bottom:1px solid var(--brand-line);vertical-align:top;line-height:1.55;}
+tr:nth-child(even) td{background:#f8f9ff;}
+tr:last-child td{border-bottom:none;}
+.callout{background:var(--brand-soft);border-left:4px solid var(--brand);padding:16px 20px;border-radius:0 8px 8px 0;margin:18px 0;font-size:14px;line-height:1.65;}
+.callout strong{color:var(--brand-dark);}
+.callout.warn{background:var(--warn-bg);border-left-color:var(--warn);}
+.callout.warn strong{color:var(--warn);}
+.callout.ok{background:var(--ok-bg);border-left-color:var(--ok);}
+.callout.ok strong{color:var(--ok);}
+.callout.dark{background:var(--brand-dark);border-left-color:#7eb3ff;color:rgba(255,255,255,0.85);}
+.callout.dark strong{color:#7eb3ff;}
+.card{background:var(--card);border:1px solid var(--brand-line);border-radius:12px;padding:20px 22px;}
+.card h4{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:12px;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:16px 0;}
+.three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:16px 0;}
+.bar{display:inline-block;height:9px;background:var(--brand);border-radius:4px;vertical-align:middle;margin-right:8px;opacity:.85;}
+.swot{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px;}
+.swot-cell{padding:18px 20px;border-radius:8px;border:1px solid;}
+.swot-cell h4{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;}
+.swot-cell ul{padding-left:16px;}
+.swot-cell li{font-size:13.5px;margin:5px 0;line-height:1.5;}
+.swot .s{background:#e6f9ee;border-color:#9ed8b4;}.swot .s h4{color:#0d7a3e;}
+.swot .w{background:#fff3ec;border-color:#ffc09e;}.swot .w h4{color:#c75000;}
+.swot .o{background:#eef1fe;border-color:#b0bef8;}.swot .o h4{color:#1a35c7;}
+.swot .t{background:#fce4ec;border-color:#f48fb1;}.swot .t h4{color:#ad1457;}
+.verdict{background:var(--brand-dark);border-radius:12px;padding:28px 32px;margin:22px 0;color:rgba(255,255,255,0.85);font-size:14px;line-height:1.7;position:relative;overflow:hidden;}
+.verdict::before{content:'';position:absolute;top:-40px;right:-40px;width:200px;height:200px;background:radial-gradient(circle,rgba(43,75,242,0.3) 0%,transparent 70%);border-radius:50%;}
+.verdict h3{font-size:19px;color:#7eb3ff;font-weight:800;margin-bottom:10px;}
+.verdict strong{color:#fff;}
+.bench-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0;}
+.bench-cell{border-radius:8px;padding:14px 16px;}
+.bench-cell .bl{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px;}
+.bench-asaas{background:var(--brand-soft);}.bench-asaas .bl{color:var(--brand-mid);}
+.bench-nu{background:#f5eafe;}.bench-nu .bl{color:#5a0ea0;}
+.bench-cell p{font-size:13.5px;line-height:1.6;}
+.rec-list{list-style:none;padding:0;}
+.rec-list li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--brand-line);font-size:14px;line-height:1.6;align-items:flex-start;}
+.rec-list li:last-child{border-bottom:none;}
+.rec-num{width:26px;height:26px;background:var(--brand);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;margin-top:1px;}
+.report-footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--brand-line);color:var(--faint);font-size:12px;line-height:1.7;}
+p{margin:10px 0;font-size:14px;line-height:1.65;}
+ul{padding-left:20px;}
+li{margin:5px 0;font-size:14px;line-height:1.55;}
+h3{font-size:17px;font-weight:700;color:var(--brand-dark);margin:22px 0 8px;}
+.star-badge{display:inline-block;background:var(--ok-bg);color:var(--ok);font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;margin-left:6px;vertical-align:middle;letter-spacing:.05em;border:1px solid var(--ok);}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#cover" class="nav-brand">Asaas</a>
+  <a href="#summary">Summary</a>
+  <a href="#li-profile">LI Profile</a>
+  <a href="#li-audience">Audience</a>
+  <a href="#li-cadence">Cadence</a>
+  <a href="#li-pillars">Pillars</a>
+  <a href="#li-engagement">Engagement</a>
+  <a href="#li-exec">Executives</a>
+  <a href="#li-newsletter">Newsletter</a>
+  <a href="#li-talent">Talent</a>
+  <a href="#ig-profile">IG Profile</a>
+  <a href="#ig-content">IG Content</a>
+  <a href="#ig-engagement">IG Engagement</a>
+  <a href="#ig-identity">IG Identity</a>
+  <a href="#swot">SWOT</a>
+  <a href="#verdict">Verdict</a>
+</nav>
+<div class="page">
+
+<div class="cover" id="cover">
+  <div class="cover-eyebrow">Full Channel Intelligence Report</div>
+  <h1>Asaas<span>.</span></h1>
+  <p class="cover-sub">LinkedIn + Instagram channel audit for Asaas — Brazilian fintech platform for financial management and payment collection targeting SMBs, MEIs, and freelancers. Benchmarked against Nubank throughout. All data from public-facing pages.</p>
+  <div class="cover-meta">
+    <div class="cover-meta-item"><strong>Captured</strong> 25 May 2026</div>
+    <div class="cover-meta-item"><strong>LinkedIn followers</strong> 147K</div>
+    <div class="cover-meta-item"><strong>Instagram followers</strong> 57.2K</div>
+    <div class="cover-meta-item"><strong>Newsletter subscribers</strong> 42,556</div>
+  </div>
+  <div>
+    <span class="cover-tag">Payments &amp; Collections</span>
+    <span class="cover-tag">SMB / MEI</span>
+    <span class="cover-tag">Joinville, SC</span>
+    <span class="cover-tag">Founded 2010</span>
+  </div>
+</div>
+
+<!-- SUMMARY -->
+<div class="section-wrap" id="summary">
+  <div class="section-header">
+    <div class="section-num">1</div>
+    <div><div class="section-label">Overview</div><h2>Executive Summary</h2></div>
+  </div>
+  <p>Asaas operates LinkedIn primarily as an employer brand and talent pipeline channel, with a secondary layer of product awareness content for SMB entrepreneurs. Instagram is mid-repositioning — a full brand refresh launched in March/April 2026 is shifting the channel from functional/educational to brand-equity driven. The single most distinctive asset in the Asaas channel portfolio is the LinkedIn newsletter <em>Radar Asaas</em>: 42,556 subscribers, 16 editions, monthly cadence — an owned audience inside LinkedIn that no competitor at this scale has built. The single biggest gap is complete C-suite invisibility on both channels.</p>
+  <div class="kpi-grid kpi-grid-4">
+    <div class="kpi star"><span class="n">42,556</span><span class="l">LinkedIn newsletter subs ★</span></div>
+    <div class="kpi"><span class="n">147K</span><span class="l">LinkedIn followers</span></div>
+    <div class="kpi"><span class="n">57.2K</span><span class="l">Instagram followers</span></div>
+    <div class="kpi"><span class="n">26</span><span class="l">Open LinkedIn roles</span></div>
+  </div>
+  <div class="kpi-grid kpi-grid-4">
+    <div class="kpi nu"><span class="n">5.97M</span><span class="l">Nubank LI (benchmark)</span></div>
+    <div class="kpi nu"><span class="n">3.5M</span><span class="l">Nubank IG (benchmark)</span></div>
+    <div class="kpi nu"><span class="n">0</span><span class="l">Nubank newsletter subs</span></div>
+    <div class="kpi nu"><span class="n">190</span><span class="l">Nubank open roles</span></div>
+  </div>
+  <div class="callout ok"><strong>Newsletter moat:</strong> Nubank has 5.97M LinkedIn followers and zero LinkedIn newsletter subscribers. Asaas has 147K followers and 42,556 newsletter subscribers. This is the most underrated competitive asymmetry in the entire dataset.</div>
+</div>
+
+<!-- PART I -->
+<div class="part-divider">
+  <div class="part-divider-line"></div>
+  <div class="part-divider-label">Part I — LinkedIn</div>
+  <div class="part-divider-line"></div>
+</div>
+
+<!-- LI PROFILE -->
+<div class="section-wrap" id="li-profile">
+  <div class="section-header">
+    <div class="section-num">2</div>
+    <div><div class="section-label">LinkedIn</div><h2>Profile Setup</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Field</th><th>Asaas</th><th>Nubank benchmark</th></tr></thead>
+    <tbody>
+      <tr><td>Handle</td><td>/company/asaas</td><td>/company/nubank</td></tr>
+      <tr><td>Followers</td><td>146,557 (~147K)</td><td>5,965,601</td></tr>
+      <tr><td>Associated members</td><td>1,364</td><td>11,787</td></tr>
+      <tr><td>Tagline</td><td><em>"Simplificamos o recebimento de cobranças para pessoa física, MEIs e grandes empresas."</em></td><td><em>"Challenging the status quo…Join our revolution."</em></td></tr>
+      <tr><td>HQ</td><td>Joinville, Santa Catarina</td><td>São Paulo, SP</td></tr>
+      <tr><td>Founded</td><td>2010</td><td>2013</td></tr>
+      <tr><td>Verified</td><td>✅ Jun 15, 2023</td><td>✅ Aug 16, 2023</td></tr>
+      <tr><td>Newsletter <span class="star-badge">★ Key asset</span></td><td>✅ Radar Asaas — 42,556 subscribers, 16 editions, monthly</td><td>✅ NuHeadlines (PT + EN) — investor-linked cadence</td></tr>
+      <tr><td>Products tab</td><td>✅ "ASAAS" Payment Processing Software</td><td>❌ None</td></tr>
+      <tr><td>Events tab</td><td>✅ Asaas Connect 2026 (Oct 14, Transamerica Expocenter, SP)</td><td>❌ None</td></tr>
+      <tr><td>Life tab</td><td>❌ Not enabled</td><td>✅ Active</td></tr>
+      <tr><td>Website</td><td>asaas.com (UTM-tagged)</td><td>nubank.com.br</td></tr>
+      <tr><td>Cover image</td><td>"Da gestão à evolução" + 4× GPTW Brazil 2025 badges</td><td>Brand purple with financial metrics</td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><strong>Cover doing double duty:</strong> The GPTW badges embedded in the cover image serve both employer brand and product credibility simultaneously — signaling "safe place to work" and "stable, trusted company" to two different audiences in the same frame. Smart use of limited real estate.</div>
+</div>
+
+<!-- LI AUDIENCE -->
+<div class="section-wrap" id="li-audience">
+  <div class="section-header">
+    <div class="section-num">3</div>
+    <div><div class="section-label">LinkedIn</div><h2>Audience Architecture</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Tier</th><th>Audience</th><th>Evidence</th><th>Share est.</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Primary</strong></td><td>Tech talent — engineers, PMs, data scientists</td><td>26 open roles; employer brand is ~35–40% of all posts; GPTW badges in cover; Remote First content</td><td>~40%</td></tr>
+      <tr><td><strong>Primary</strong></td><td>SMB owners / MEI / autônomos</td><td>Radar Asaas newsletter (entrepreneurs); product education posts; tagline names all three segments</td><td>~35%</td></tr>
+      <tr><td><strong>Secondary</strong></td><td>HR/People professionals</td><td>L&amp;D content; workforce planning; Carreira em Órbita series; Estação Asaas</td><td>~15%</td></tr>
+      <tr><td><strong>Tertiary</strong></td><td>B2B partners / integrators</td><td>HostGator as featured customer; API mentioned in Highlights but no developer content in feed</td><td>~10%</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn"><strong>Tagline gap:</strong> The tagline is functional-descriptive only ("Simplificamos o recebimento de cobranças…") — no movement language, no recruiting hook, no challenger framing. Nubank's tagline recruits two audiences simultaneously. Asaas's tagline describes a product to nobody in particular.</div>
+</div>
+
+<!-- LI CADENCE -->
+<div class="section-wrap" id="li-cadence">
+  <div class="section-header">
+    <div class="section-num">4</div>
+    <div><div class="section-label">LinkedIn</div><h2>Posting Cadence &amp; Recurrence</h2></div>
+  </div>
+  <div class="kpi-grid kpi-grid-3">
+    <div class="kpi"><span class="n">3–4</span><span class="l">Posts / week</span></div>
+    <div class="kpi star"><span class="n">16</span><span class="l">Newsletter editions published</span></div>
+    <div class="kpi"><span class="n">3</span><span class="l">Confirmed editorial series</span></div>
+  </div>
+  <table>
+    <thead><tr><th>Series / Rhythm</th><th>Frequency</th><th>Function</th></tr></thead>
+    <tbody>
+      <tr><td>Radar Asaas newsletter <span class="star-badge">★</span></td><td>Monthly — 16 editions</td><td>Owned-audience anchor for entrepreneurs. 42,556 subscribers. The most developed newsletter in the competitive set.</td></tr>
+      <tr><td>Carreira em Órbita</td><td>Recurring (career/productivity advice)</td><td>Talent attraction — career content for tech professionals via linked newsletter articles.</td></tr>
+      <tr><td>Estação Asaas</td><td>Recurring (internal culture stories)</td><td>Employer brand — named internal culture and people stories.</td></tr>
+      <tr><td>Um dia como [role]</td><td>Recurring</td><td>Day-in-the-life format — "Um dia como Analista Júnior" — high-engagement employer brand.</td></tr>
+      <tr><td>Product / market posts</td><td>~1–2 per month</td><td>Radar Asaas newsletter cross-posts; payment method explainers. Thin relative to overall output.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- LI PILLARS -->
+<div class="section-wrap" id="li-pillars">
+  <div class="section-header">
+    <div class="section-num">5</div>
+    <div><div class="section-label">LinkedIn</div><h2>Content Pillars</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Pillar</th><th>Share</th><th>Visual</th><th>Top examples</th></tr></thead>
+    <tbody>
+      <tr><td>Employer Brand / Culture</td><td>~35%</td><td><span class="bar" style="width:112px"></span></td><td>Remote First lifestyle doc (112 reactions); GPTW 2025 badges; "Vivendo o Remote First" (3-page doc)</td></tr>
+      <tr><td>Employee Career Stories</td><td>~25%</td><td><span class="bar" style="width:80px"></span></td><td>"De Engenheiro a Coordenador" — 155 reactions, 9 comments; Product Marketing spotlight — 119 reactions, 17 comments</td></tr>
+      <tr><td>Product / Market Education</td><td>~20%</td><td><span class="bar" style="width:64px"></span></td><td>"Aceita Px?" post; Radar Asaas cross-posts; "Como é trabalhar com Product Marketing no Asaas?"</td></tr>
+      <tr><td>Open Roles / Talent Acquisition</td><td>~10%</td><td><span class="bar" style="width:32px"></span></td><td>"VAGAS NO ASAAS CHAMANDO…" job roundup; Estação Asaas internal hiring process (104 reactions)</td></tr>
+      <tr><td>Thought Leadership / Events</td><td>~7%</td><td><span class="bar" style="width:22px"></span></td><td>Asaas Connect 2026 promo (88 reactions); "Como aumentamos o uso consciente de IA" (61 reactions)</td></tr>
+      <tr><td>Carreira em Órbita (career advice)</td><td>~3%</td><td><span class="bar" style="width:10px"></span></td><td>Productivity tips for tech professionals linked to newsletter</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn"><strong>Developer content: completely absent.</strong> Asaas is a SaaS platform with a significant partner/integrator ecosystem, yet there is not a single developer-facing post, API tutorial, webhook guide, or integration spotlight in the visible feed. This leaves a large B2B acquisition surface dark — and is the biggest content gap relative to the platform's actual product architecture.</div>
+</div>
+
+<!-- LI ENGAGEMENT -->
+<div class="section-wrap" id="li-engagement">
+  <div class="section-header">
+    <div class="section-num">6</div>
+    <div><div class="section-label">LinkedIn</div><h2>Engagement Patterns</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Rank</th><th>Post</th><th>Format</th><th>Reactions</th><th>Comments</th><th>Reposts</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>"De Engenheiro a Coordenador" (Renato Fritola career progression)</td><td>Static image</td><td><strong>155</strong></td><td>9</td><td>1</td></tr>
+      <tr><td>2</td><td>"Como é trabalhar com Product Marketing no Asaas?" (Amanda Steuernagel)</td><td>Static image</td><td><strong>119</strong></td><td>17</td><td>5</td></tr>
+      <tr><td>3</td><td>Remote First lifestyle (Érica Ruschel &amp; Helena Pacheco)</td><td>Document / 3 pages</td><td>112</td><td>2</td><td>—</td></tr>
+      <tr><td>4</td><td>Estação Asaas — internal hiring process</td><td>Document / 4 pages</td><td>104</td><td>—</td><td>—</td></tr>
+      <tr><td>5</td><td>Asaas Connect 2026 event promo</td><td>Branded visual</td><td>88</td><td>1</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <p>Named individual employee career story posts consistently outperform product and hiring content. The "De Engenheiro a Coordenador" format — internal promotion journeys with a specific person named in the headline — generates the highest absolute reaction count and above-average comments. This is a repeatable, low-cost, high-engagement format that Asaas has not fully systematized.</p>
+</div>
+
+<!-- LI EXEC -->
+<div class="section-wrap" id="li-exec">
+  <div class="section-header">
+    <div class="section-num">7</div>
+    <div><div class="section-label">LinkedIn</div><h2>Executive Presence</h2></div>
+  </div>
+  <div class="callout warn"><strong>CEO Garcia Paes: completely invisible.</strong> No posts by or featuring the CEO or any C-suite member are visible in the scrolled feed window. Asaas is a 16-year-old fintech with a strong product, a meaningful newsletter, and a well-developed employer brand series — all running without any executive anchor. This is the most significant structural gap in the LinkedIn channel.</div>
+  <div class="bench-row">
+    <div class="bench-cell bench-asaas">
+      <div class="bl">Asaas</div>
+      <p>C-suite invisible on company page. Employee spotlights feature named individual contributors (Pamella, Renato, Amanda, Érica, Helena) — strong format but no leadership anchor to amplify reach. No founder-to-brand flywheel exists.</p>
+    </div>
+    <div class="bench-cell bench-nu">
+      <div class="bl">Nubank benchmark</div>
+      <p>David Vélez referenced in ~7 posts. Personal profile amplification for major announcements. Brand is inseparable from founding narrative. Even without posting directly, Vélez's name does consistent strategic work on every quarterly results post.</p>
+    </div>
+  </div>
+</div>
+
+<!-- LI NEWSLETTER -->
+<div class="section-wrap" id="li-newsletter">
+  <div class="section-header">
+    <div class="section-num">8</div>
+    <div><div class="section-label">LinkedIn · Key asset</div><h2>Radar Asaas Newsletter</h2></div>
+  </div>
+  <div class="callout ok"><strong>The most underrated asset in Brazilian fintech LinkedIn.</strong> 42,556 subscribers, 16 editions, monthly cadence — Asaas has built an owned audience inside LinkedIn that positions it as a thought leader for entrepreneurs, not just a payments tool. No competitor is doing this at comparable scale or consistency.</div>
+  <div class="three-col">
+    <div class="card">
+      <h4>Scale</h4>
+      <p>42,556 subscribers vs. Cora (16,169 / 3 editions), Conta Simples (9,193 / 2 editions), Stone (0), Nubank (0 on LinkedIn). Category leader by a significant margin.</p>
+    </div>
+    <div class="card">
+      <h4>Audience served</h4>
+      <p>Entrepreneurs and SMB owners — not exclusively Asaas users. Covers market topics (Pix, EU/Mercosul integration, retail trends) that give non-customers a reason to subscribe.</p>
+    </div>
+    <div class="card">
+      <h4>Strategic value</h4>
+      <p>Converts passive followers into active subscribers. Creates a direct communication channel inside LinkedIn that bypasses algorithmic variability. Compounds over time in a way that follower counts do not.</p>
+    </div>
+  </div>
+</div>
+
+<!-- LI TALENT -->
+<div class="section-wrap" id="li-talent">
+  <div class="section-header">
+    <div class="section-num">9</div>
+    <div><div class="section-label">LinkedIn</div><h2>Talent &amp; Insights Data</h2></div>
+  </div>
+  <div class="kpi-grid kpi-grid-4">
+    <div class="kpi"><span class="n">26</span><span class="l">Open LinkedIn roles</span></div>
+    <div class="kpi"><span class="n">1,364</span><span class="l">Associated members</span></div>
+    <div class="kpi"><span class="n">Remote</span><span class="l">Primary work model (Brazil)</span></div>
+    <div class="kpi"><span class="n">Joinville</span><span class="l">HQ / hybrid ops roles</span></div>
+  </div>
+  <table>
+    <thead><tr><th>Function</th><th>Open roles visible</th><th>Signal</th></tr></thead>
+    <tbody>
+      <tr><td>Engineering / Tech</td><td>Full Stack Sênior, Tech Leader, SRE Lead, Analytics Engineer, GRC Tech Leader</td><td>5+ roles — infrastructure scaling and compliance maturity (IPO readiness language in Tax Manager JD)</td></tr>
+      <tr><td>Product</td><td>PM - Funding (FIDCs), Group PM</td><td>FIDC role signals credit/capital markets expansion</td></tr>
+      <tr><td>People &amp; Culture</td><td>L&amp;D Sênior - OKRs, Workforce Planning Pleno, UX Researcher Senior</td><td>Organizational scaling — multiple L&amp;D / WFP roles</td></tr>
+      <tr><td>Data</td><td>Data Scientist Sênior - Crédito</td><td>Credit risk scoring investment</td></tr>
+      <tr><td>Design / Content</td><td>Content Designer Senior (AI)</td><td>AI-native content capability being built</td></tr>
+      <tr><td>Finance / Tax</td><td>Tax Manager</td><td>JD contains "IPO Readiness &amp; SOX" — IPO preparation signal</td></tr>
+    </tbody>
+  </table>
+  <div class="callout dark"><strong>IPO signal:</strong> The Tax Manager job description contains explicit "IPO Readiness &amp; SOX" language. Combined with the FIDC product role and the GRC/risk infrastructure hiring, Asaas appears to be building the financial and compliance scaffolding for a public market event. This is not visible in any channel content — a missed opportunity to build investor-grade narrative ahead of any eventual listing.</div>
+</div>
+
+<!-- PART II -->
+<div class="part-divider">
+  <div class="part-divider-line"></div>
+  <div class="part-divider-label">Part II — Instagram</div>
+  <div class="part-divider-line"></div>
+</div>
+
+<!-- IG PROFILE -->
+<div class="section-wrap" id="ig-profile">
+  <div class="section-header">
+    <div class="section-num">10</div>
+    <div><div class="section-label">Instagram · @asaas.brasil</div><h2>Profile Setup</h2></div>
+  </div>
+  <div class="kpi-grid kpi-grid-4">
+    <div class="kpi"><span class="n">57.2K</span><span class="l">Followers</span></div>
+    <div class="kpi"><span class="n">1,122</span><span class="l">Posts</span></div>
+    <div class="kpi"><span class="n">2</span><span class="l">Story highlights</span></div>
+    <div class="kpi"><span class="n">683</span><span class="l">Following</span></div>
+  </div>
+  <table>
+    <thead><tr><th>Field</th><th>Observed</th><th>Read</th></tr></thead>
+    <tbody>
+      <tr><td>Bio (exact)</td><td><em>"Plataforma Financeira e Operacional para Empresas. Asaas. Sua empresa lá em cima."</em></td><td>Product category + brand tagline. B2B framing explicit ("para Empresas"). No consumer signal.</td></tr>
+      <tr><td>Active taglines</td><td>"Sua empresa lá em cima" (bio/campaign) + "Da gestão à evolução" (brand refresh)</td><td>Two taglines active simultaneously — brand refresh not yet consolidated to single line.</td></tr>
+      <tr><td>Highlights (2)</td><td>Atendimento · Sobre o Asaas</td><td>Minimal. Utility-first (support contact) + brand pitch. No product demos, no customer stories pinned.</td></tr>
+      <tr><td>Link in bio</td><td>linkbio.co multi-link hub</td><td>Acquisition-oriented but not UTM-tracked to IG specifically in visible setup.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- IG CONTENT -->
+<div class="section-wrap" id="ig-content">
+  <div class="section-header">
+    <div class="section-num">11</div>
+    <div><div class="section-label">Instagram</div><h2>Content Pillars &amp; Format Mix</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Pillar</th><th>Share</th><th>Visual</th><th>Examples</th></tr></thead>
+    <tbody>
+      <tr><td>Brand Identity / Campaign</td><td>~25%</td><td><span class="bar" style="width:80px"></span></td><td>Brand refresh Reel "Da gestão à evolução" (1.1K likes, 212 comments); Two brand ambassadors "É isso que o Asaas faz" (1.8K likes)</td></tr>
+      <tr><td>Product Education ("Por Dentro" series)</td><td>~22%</td><td><span class="bar" style="width:70px"></span></td><td>"NBS e Código de Serviço: Qual a diferença?" (53 likes); "Nova Reforma Tributária" carousel (39 likes)</td></tr>
+      <tr><td>Business Inspiration / SMB Aspiration</td><td>~20%</td><td><span class="bar" style="width:64px"></span></td><td>"O imprevisível faz parte do caminho" (1.1K likes, pinned); "Crescer com confiança e consistência"</td></tr>
+      <tr><td>Café com Asaas (educational series)</td><td>~12%</td><td><span class="bar" style="width:38px"></span></td><td>"Live vende mais que e-commerce?" (40 likes, 17 comments); "Isso ou aquilo?" quiz-style video</td></tr>
+      <tr><td>Partnerships / Sponsorships</td><td>~12%</td><td><span class="bar" style="width:38px"></span></td><td>Copa Sul-Americana/SBT sponsorship; Asaas Connect speaker reveal; Red Bulls Bragantino futsal</td></tr>
+      <tr><td>Social Proof / UGC / Influencer</td><td>~9%</td><td><span class="bar" style="width:29px"></span></td><td>Fernanda Gentil carousel repost; Evaristo Costa "Arrume-se comigo pra trabalhar" repost</td></tr>
+    </tbody>
+  </table>
+  <h3>Format mix</h3>
+  <table>
+    <thead><tr><th>Format</th><th>Share</th><th>Role</th></tr></thead>
+    <tbody>
+      <tr><td>Reels</td><td>~55%</td><td>Dominant — brand campaign hero content and educational series ("Por Dentro," "Café com Asaas")</td></tr>
+      <tr><td>Carousel (static)</td><td>~30%</td><td>Product explainers, event announcements, brand recaps</td></tr>
+      <tr><td>Static single image</td><td>~10%</td><td>Sponsorship announcements, quotes, partnership logos</td></tr>
+      <tr><td>Reposts / UGC</td><td>~5%</td><td>Influencer content pulled into feed (Fernanda Gentil, Evaristo Costa)</td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><strong>Brand vs. education engagement gap:</strong> Brand campaign Reels (1.8K likes) vs. "Por Dentro" product explainers (53 likes). A 34x difference. The channel is telling Asaas exactly where its Instagram equity lives — and it is not in functional content. This gap is the primary argument for the April 2026 repositioning from informational to brand-equity-driven.</div>
+</div>
+
+<!-- IG ENGAGEMENT -->
+<div class="section-wrap" id="ig-engagement">
+  <div class="section-header">
+    <div class="section-num">12</div>
+    <div><div class="section-label">Instagram</div><h2>Engagement &amp; Audience Signals</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Rank</th><th>Post</th><th>Format</th><th>Likes</th><th>Comments</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Brand campaign — two ambassadors, "É isso que o Asaas faz"</td><td>Reel (Apr 7)</td><td><strong>1,838</strong></td><td>160</td></tr>
+      <tr><td>2</td><td>Brand identity refresh — "Da gestão à evolução" abstract logo</td><td>Reel (Mar 31)</td><td><strong>1,100</strong></td><td>212</td></tr>
+      <tr><td>3</td><td>Logo evolution 2010→2026 — "Quem está com o Asaas em 2026?"</td><td>Reel (May 8)</td><td>191</td><td>19</td></tr>
+    </tbody>
+  </table>
+  <div class="two-col">
+    <div class="card">
+      <h4>Comment profile</h4>
+      <ul>
+        <li>Business owners with loyalty signals: "Nóssss, desde 2011 👏👏"</li>
+        <li>Emotional/reactive emoji from SMB operators</li>
+        <li>Real user criticism visible: @advogadovinicios calling for platform/support improvements</li>
+        <li>@evaristocostaoficial (verified) active in likes and comments</li>
+        <li>100% Brazilian Portuguese — domestic-only channel</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Influencer ecosystem</h4>
+      <ul>
+        <li>Fernanda Gentil — mainstream TV presenter, repost</li>
+        <li>Evaristo Costa — verified journalist, engagement and "arrume-se comigo" repost</li>
+        <li>Karla Marques (Cimed) — speaker at Asaas Connect</li>
+        <li>João Branco — speaker at Asaas Connect</li>
+        <li>Brand ambassador talent: professional models in April campaign (not named SMB owners)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- IG IDENTITY -->
+<div class="section-wrap" id="ig-identity">
+  <div class="section-header">
+    <div class="section-num">13</div>
+    <div><div class="section-label">Instagram</div><h2>Visual Identity &amp; Highlights</h2></div>
+  </div>
+  <div class="two-col">
+    <div class="card">
+      <h4>Visual system</h4>
+      <ul>
+        <li>Primary: electric blue (#2B4BF2) + off-white/cream + light blue gradients</li>
+        <li>Brand refresh introduced softer cream/parchment background for "Sobre o Asaas" content</li>
+        <li>Large "A" logomark as background/watermark element throughout</li>
+        <li>Campaign talent: professional models on blue gradient backgrounds — aspirational customer archetype, not named employees</li>
+        <li>~45% faces/people vs ~55% graphic/typographic</li>
+        <li>Most "enterprise" palette in the competitive set — closer to corporate SaaS than consumer neobank</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Story highlights — 2 pinned (minimal)</h4>
+      <ul>
+        <li><strong>Atendimento:</strong> Contact info for PJ and PF support (0800 number, WhatsApp, email). Purely functional.</li>
+        <li><strong>Sobre o Asaas:</strong> 3-slide brand pitch — product features → positioning → R$170M for PMEs + R$1B investment + API integration + CTA to website.</li>
+        <li>No product demos, no customer testimonials, no tutorial content pinned.</li>
+        <li>Two highlights is the thinnest strategy in the competitive set — a significant missed opportunity for a brand with 1,122 posts to curate.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- PART III -->
+<div class="part-divider">
+  <div class="part-divider-line"></div>
+  <div class="part-divider-label">Part III — SWOT &amp; Verdict</div>
+  <div class="part-divider-line"></div>
+</div>
+
+<!-- SWOT -->
+<div class="section-wrap" id="swot">
+  <div class="section-header">
+    <div class="section-num">14</div>
+    <div><div class="section-label">Cross-channel</div><h2>SWOT</h2></div>
+  </div>
+  <div class="swot">
+    <div class="swot-cell s">
+      <h4>Strengths</h4>
+      <ul>
+        <li>Radar Asaas newsletter: 42,556 subscribers, 16 editions — category-leading owned audience on LinkedIn</li>
+        <li>Named employee career story format consistently outperforms all other content types</li>
+        <li>4× GPTW Brazil 2025 awards — strongest employer brand signals in competitive set</li>
+        <li>Products tab active on LinkedIn — only brand in set with this feature enabled</li>
+        <li>Remote First model attracts talent nationally despite Joinville HQ</li>
+        <li>Instagram brand campaign (Apr 2026) shows strong emotional resonance: 1.8K likes, 160 comments</li>
+        <li>Asaas Connect 2026 — proprietary B2B event signals category ambition</li>
+      </ul>
+    </div>
+    <div class="swot-cell w">
+      <h4>Weaknesses</h4>
+      <ul>
+        <li>CEO and C-suite invisible on both channels — no executive anchor</li>
+        <li>Zero developer/API content despite SaaS platform positioning</li>
+        <li>No Life tab on LinkedIn — missing structured employer-brand real estate</li>
+        <li>Instagram: only 2 highlights for a 1,122-post brand — massive curation gap</li>
+        <li>Two simultaneous taglines ("Sua empresa lá em cima" + "Da gestão à evolução") — brand messaging not consolidated</li>
+        <li>Product education content (35% of Instagram) drives 30–40x less engagement than brand content</li>
+        <li>IPO readiness signal in job descriptions has no corresponding narrative on either channel</li>
+      </ul>
+    </div>
+    <div class="swot-cell o">
+      <h4>Opportunities</h4>
+      <ul>
+        <li>Activate CEO on LinkedIn — even quarterly posts would compound dramatically given existing newsletter platform</li>
+        <li>Build a developer content track for LinkedIn and Instagram — API, webhooks, integration stories</li>
+        <li>Enable Life tab on LinkedIn — free employer brand real estate currently unused</li>
+        <li>Expand Instagram highlights to 6–8 categories: product demo, customer story, event archive, FAQ</li>
+        <li>Consolidate brand tagline to "Sua empresa lá em cima" and retire competing messaging</li>
+        <li>Begin building investor-grade narrative ahead of any IPO event — the audience infrastructure (newsletter, 147K followers) already exists</li>
+      </ul>
+    </div>
+    <div class="swot-cell t">
+      <h4>Threats</h4>
+      <ul>
+        <li>Conta Simples building sharper B2B product narrative at similar scale with stronger founder visibility</li>
+        <li>Asaas Connect risks being a one-off event asset rather than a recurring category-ownership moment</li>
+        <li>Instagram repositioning (brand over education) could alienate existing SMB audience that came for functional content</li>
+        <li>Copa Sul-Americana sponsorship creates cultural reach but may dilute the enterprise/B2B brand positioning</li>
+        <li>Without executive voice, newsletter growth ceiling is the brand's own credibility — not amplifiable</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- VERDICT -->
+<div class="section-wrap" id="verdict">
+  <div class="section-header">
+    <div class="section-num">15</div>
+    <div><div class="section-label">Cross-channel</div><h2>Strategic Verdict</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Dimension</th><th>LinkedIn</th><th>Instagram</th></tr></thead>
+    <tbody>
+      <tr><td>Primary job</td><td>Talent pipeline + entrepreneur thought leadership (via newsletter)</td><td>Brand legitimacy signal to evaluating SMB owners — mid-repositioning to brand-equity</td></tr>
+      <tr><td>Biggest asset</td><td>Radar Asaas — 42,556 newsletter subscribers (no competitor equivalent)</td><td>April 2026 brand campaign — 1.8K likes, strong emotional resonance</td></tr>
+      <tr><td>Biggest gap</td><td>Zero CEO/C-suite visibility — no executive anchor for a mature brand</td><td>Only 2 highlights for 1,122-post brand; two competing taglines active</td></tr>
+      <tr><td>Strategic posture</td><td>Mature employer brand + newsletter engine, underutilized product demand-gen</td><td>Mid-repositioning from informational to brand-equity driven</td></tr>
+    </tbody>
+  </table>
+  <div class="verdict">
+    <h3>LinkedIn — The newsletter moat is the story. The CEO gap is the ceiling.</h3>
+    <p>Asaas has built the most strategically distinctive LinkedIn asset in Brazilian B2B fintech: 42,556 newsletter subscribers over 16 editions, for a brand with 147K followers. Nubank — with 5.97M followers — has zero LinkedIn newsletter subscribers. That asymmetry is the single most interesting competitive observation in this entire dataset. The ceiling on that asset is executive amplification: without a CEO or founder voice to anchor the newsletter narrative and drive personal-profile amplification, the channel's growth compounds slowly. One quarterly CEO post referencing Radar Asaas would generate more incremental newsletter subscriptions than any paid campaign.</p>
+  </div>
+  <div class="verdict" style="margin-top:14px;">
+    <h3>Instagram — Right diagnosis (brand over education), execution still catching up</h3>
+    <p>The April 2026 brand relaunch is the correct strategic call — the data was already telling Asaas that brand content drives 30–40x more engagement than product explainers. The "Sua empresa lá em cima" line is cleaner than the incumbents' functional descriptions and the blue visual system is coherent. The gaps are operational: two active taglines, two story highlights for a 1,122-post brand, and campaign talent that is aspirational but anonymous (models, not named SMB owners). Adding 4–6 more highlights, consolidating to one tagline, and putting a real Asaas customer on camera would close those gaps without a budget increase.</p>
+  </div>
+  <h3>Strategic recommendations</h3>
+  <ul class="rec-list">
+    <li><div class="rec-num">1</div><div><strong>Get the CEO on LinkedIn.</strong> Garcia Paes doesn't need to post weekly — one post per quarter tied to Radar Asaas editions would create an executive-to-newsletter amplification loop that no competitor can replicate at this scale.</div></li>
+    <li><div class="rec-num">2</div><div><strong>Build a developer content track.</strong> API, webhooks, integration stories, partner case studies. Asaas is a SaaS platform — the integrator ecosystem is an acquisition channel that is currently completely dark on social.</div></li>
+    <li><div class="rec-num">3</div><div><strong>Enable the LinkedIn Life tab.</strong> Free employer-brand real estate. Asaas has 4× GPTW awards and a strong Remote First narrative — it deserves a dedicated showcase beyond the cover image.</div></li>
+    <li><div class="rec-num">4</div><div><strong>Consolidate to one tagline.</strong> Retire "Da gestão à evolução" as a campaign hook and establish "Sua empresa lá em cima" as the single, consistent brand line across both channels.</div></li>
+    <li><div class="rec-num">5</div><div><strong>Expand Instagram highlights to 6–8 categories.</strong> Product demo, customer testimonials, event archive, FAQ/Dúvidas, Café com Asaas, Asaas Connect. 1,122 posts of content is sitting unlabeled and uncurated for new visitors.</div></li>
+    <li><div class="rec-num">6</div><div><strong>Start building investor narrative now.</strong> The IPO readiness signal is in the job descriptions. The newsletter infrastructure exists. Begin threading a capital-markets narrative into Radar Asaas — quietly, consistently — before any formal announcement requires it.</div></li>
+  </ul>
+  <div class="report-footer">
+    Methodology: LinkedIn analysis based on Asaas's public LinkedIn company page — Posts feed, About, Jobs, Products, People, Insights, and Newsletter tabs. Instagram analysis based on the public @asaas.brasil profile — feed, Story Highlights, link-in-bio, and post-level engagement data. All data captured 25 May 2026. Benchmarked against Nubank (linkedin.com/company/nubank; instagram.com/nubank) throughout.
+  </div>
+</div>
+
+</div>
+<script>
+const navLinks=document.querySelectorAll('nav a[href^="#"]');
+const observer=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){const id=e.target.id;navLinks.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+id));}});},{rootMargin:'-20% 0px -70% 0px'});
+document.querySelectorAll('[id]').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>

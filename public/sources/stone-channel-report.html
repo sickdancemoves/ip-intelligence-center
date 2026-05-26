@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stone — Full Channel Intelligence Report</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+:root{
+  --brand:#00E676;--brand-dark:#1a4d2e;--brand-mid:#0a7a3a;--brand-soft:#e8faf0;--brand-line:#b2dfcc;
+  --ink:#0d0d0d;--muted:#4a4a4a;--faint:#888;--white:#fff;--page:#f5f9f6;--card:#fff;
+  --warn:#e65c00;--warn-bg:#fff3e0;--ok:#1a7a3a;--ok-bg:#e8faf0;
+  --nu:#820AD1;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Inter',sans-serif;background:var(--page);color:var(--ink);line-height:1.6;font-size:15px;}
+nav{position:sticky;top:0;z-index:100;background:var(--brand-dark);display:flex;align-items:center;padding:0 40px;height:50px;overflow-x:auto;gap:0;}
+nav a{color:rgba(255,255,255,0.6);text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:0 14px;height:50px;display:flex;align-items:center;border-bottom:3px solid transparent;white-space:nowrap;transition:all .15s;}
+nav a:hover{color:#fff;}
+nav a.active{color:var(--brand);border-bottom-color:var(--brand);}
+.nav-brand{font-family:'Syne',sans-serif;font-size:16px;font-weight:800;color:#fff!important;letter-spacing:.02em!important;text-transform:none!important;padding-right:20px!important;border-right:1px solid rgba(255,255,255,0.15);margin-right:8px;}
+.page{max-width:1080px;margin:0 auto;padding:48px 32px 80px;}
+.cover{background:var(--brand-dark);border-radius:20px;padding:60px 56px;margin-bottom:48px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;top:-60px;right:-60px;width:320px;height:320px;background:radial-gradient(circle,rgba(0,230,118,0.15) 0%,transparent 70%);border-radius:50%;}
+.cover::after{content:'';position:absolute;bottom:-40px;left:30%;width:200px;height:200px;background:radial-gradient(circle,rgba(0,230,118,0.08) 0%,transparent 70%);border-radius:50%;}
+.cover-eyebrow{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);margin-bottom:16px;}
+.cover h1{font-family:'Syne',sans-serif;font-size:56px;color:#fff;line-height:1.0;margin-bottom:16px;font-weight:800;}
+.cover h1 span{color:var(--brand);}
+.cover-sub{color:rgba(255,255,255,0.7);font-size:15px;max-width:580px;line-height:1.65;margin-bottom:28px;}
+.cover-meta{display:flex;gap:24px;flex-wrap:wrap;}
+.cover-meta-item{font-size:12px;color:rgba(255,255,255,0.5);}
+.cover-meta-item strong{color:rgba(255,255,255,0.9);font-weight:500;}
+.cover-tag{display:inline-block;background:rgba(0,230,118,0.15);border:1px solid rgba(0,230,118,0.3);color:var(--brand);font-size:11px;font-weight:600;padding:3px 10px;border-radius:999px;letter-spacing:.05em;margin-right:6px;margin-top:16px;}
+.part-divider{display:flex;align-items:center;gap:16px;margin:48px 0 40px;}
+.part-divider-line{flex:1;height:1px;background:var(--brand-line);}
+.part-divider-label{background:var(--brand-dark);color:var(--brand);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 16px;border-radius:999px;}
+.section-wrap{margin-bottom:52px;}
+.section-header{display:flex;align-items:center;gap:14px;margin-bottom:22px;padding-bottom:14px;border-bottom:2px solid var(--brand-soft);}
+.section-num{width:34px;height:34px;background:var(--brand);color:var(--brand-dark);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0;}
+.section-header h2{font-family:'Syne',sans-serif;font-size:26px;font-weight:700;color:var(--brand-dark);line-height:1.1;}
+.section-label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-mid);margin-bottom:4px;}
+.kpi-grid{display:grid;gap:12px;margin:20px 0;}
+.kpi-grid-4{grid-template-columns:repeat(4,1fr);}
+.kpi-grid-3{grid-template-columns:repeat(3,1fr);}
+.kpi{background:var(--brand-soft);border-radius:10px;padding:18px 16px;text-align:center;}
+.kpi .n{font-family:'Syne',sans-serif;font-size:26px;font-weight:700;color:var(--brand-dark);display:block;line-height:1.1;margin-bottom:5px;}
+.kpi .l{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;display:block;}
+.kpi.nu{background:#f5eafe;}.kpi.nu .n{color:#3F0C5C;}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px;}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.07em;padding:10px 14px;text-align:left;border-bottom:2px solid var(--brand-line);}
+td{padding:10px 14px;border-bottom:1px solid var(--brand-line);vertical-align:top;line-height:1.55;}
+tr:nth-child(even) td{background:#f9fdf9;}
+tr:last-child td{border-bottom:none;}
+.callout{background:var(--brand-soft);border-left:4px solid var(--brand);padding:16px 20px;border-radius:0 8px 8px 0;margin:18px 0;font-size:14px;line-height:1.65;}
+.callout strong{color:var(--brand-dark);}
+.callout.warn{background:var(--warn-bg);border-left-color:var(--warn);}
+.callout.warn strong{color:var(--warn);}
+.callout.dark{background:var(--brand-dark);border-left-color:var(--brand);color:rgba(255,255,255,0.85);}
+.callout.dark strong{color:var(--brand);}
+.card{background:var(--card);border:1px solid var(--brand-line);border-radius:12px;padding:20px 22px;}
+.card h4{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:12px;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:16px 0;}
+.three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:16px 0;}
+.bar{display:inline-block;height:9px;background:var(--brand);border-radius:4px;vertical-align:middle;margin-right:8px;opacity:.85;}
+.bar.nu{background:var(--nu);}
+.swot{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px;}
+.swot-cell{padding:18px 20px;border-radius:8px;border:1px solid;}
+.swot-cell h4{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;}
+.swot-cell ul{padding-left:16px;}
+.swot-cell li{font-size:13.5px;margin:5px 0;line-height:1.5;}
+.swot .s{background:#e8faf0;border-color:#b2dfcc;}.swot .s h4{color:#0a7a3a;}
+.swot .w{background:#fff3e0;border-color:#ffcc80;}.swot .w h4{color:#e65c00;}
+.swot .o{background:#e3f2fd;border-color:#90caf9;}.swot .o h4{color:#1565c0;}
+.swot .t{background:#fce4ec;border-color:#f48fb1;}.swot .t h4{color:#ad1457;}
+.verdict{background:var(--brand-dark);border-radius:12px;padding:28px 32px;margin:22px 0;color:rgba(255,255,255,0.85);font-size:14px;line-height:1.7;position:relative;overflow:hidden;}
+.verdict::before{content:'';position:absolute;top:-40px;right:-40px;width:200px;height:200px;background:radial-gradient(circle,rgba(0,230,118,0.15) 0%,transparent 70%);border-radius:50%;}
+.verdict h3{font-family:'Syne',sans-serif;font-size:19px;color:var(--brand);font-weight:700;margin-bottom:10px;}
+.verdict strong{color:#fff;}
+.bench-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0;}
+.bench-cell{border-radius:8px;padding:14px 16px;}
+.bench-cell .bl{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px;}
+.bench-stone{background:var(--brand-soft);}.bench-stone .bl{color:var(--brand-mid);}
+.bench-nu{background:#f5eafe;}.bench-nu .bl{color:#5a0ea0;}
+.bench-cell p{font-size:13.5px;line-height:1.6;color:var(--ink);}
+.rec-list{list-style:none;padding:0;}
+.rec-list li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--brand-line);font-size:14px;line-height:1.6;align-items:flex-start;}
+.rec-list li:last-child{border-bottom:none;}
+.rec-num{width:26px;height:26px;background:var(--brand);color:var(--brand-dark);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;margin-top:1px;}
+.report-footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--brand-line);color:var(--faint);font-size:12px;line-height:1.7;}
+p{margin:10px 0;font-size:14px;line-height:1.65;}
+ul{padding-left:20px;}
+li{margin:5px 0;font-size:14px;line-height:1.55;}
+h3{font-family:'Syne',sans-serif;font-size:17px;font-weight:700;color:var(--brand-dark);margin:22px 0 8px;}
+.flag{display:inline-block;background:#fce4ec;color:#ad1457;font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;margin-left:6px;vertical-align:middle;letter-spacing:.05em;}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#cover" class="nav-brand">Stone</a>
+  <a href="#summary">Summary</a>
+  <a href="#li-profile">LI Profile</a>
+  <a href="#li-audience">Audience</a>
+  <a href="#li-cadence">Cadence</a>
+  <a href="#li-pillars">Pillars</a>
+  <a href="#li-engagement">Engagement</a>
+  <a href="#li-exec">Executives</a>
+  <a href="#li-voice">Voice</a>
+  <a href="#li-talent">Talent</a>
+  <a href="#ig-profile">IG Profile</a>
+  <a href="#ig-content">IG Content</a>
+  <a href="#ig-engagement">IG Engagement</a>
+  <a href="#ig-identity">IG Identity</a>
+  <a href="#swot">SWOT</a>
+  <a href="#verdict">Verdict</a>
+</nav>
+<div class="page">
+
+<div class="cover" id="cover">
+  <div class="cover-eyebrow">Full Channel Intelligence Report</div>
+  <h1>Stone<span>.</span></h1>
+  <p class="cover-sub">LinkedIn + Instagram channel audit for Stone Co. — NYSE-listed Brazilian payments and financial services company. Benchmarked against Nubank throughout. All data observed from public-facing pages.</p>
+  <div class="cover-meta">
+    <div class="cover-meta-item"><strong>Captured</strong> 25 May 2026</div>
+    <div class="cover-meta-item"><strong>LinkedIn followers</strong> 2.47M</div>
+    <div class="cover-meta-item"><strong>Instagram followers</strong> 631K</div>
+    <div class="cover-meta-item"><strong>NYSE</strong> STNE</div>
+  </div>
+  <div>
+    <span class="cover-tag">Payments & Acquiring</span>
+    <span class="cover-tag">SMB / Merchants</span>
+    <span class="cover-tag">Brazil-domestic</span>
+    <span class="cover-tag">Founded 2012</span>
+  </div>
+</div>
+
+<!-- SUMMARY -->
+<div class="section-wrap" id="summary">
+  <div class="section-header">
+    <div class="section-num">1</div>
+    <div><div class="section-label">Overview</div><h2>Executive Summary</h2></div>
+  </div>
+  <p>Stone operates LinkedIn as a domestic brand and employer channel — not an IR tool, despite NYSE listing. Instagram has been relaunched simultaneously with a full brand identity refresh (May 2026), pivoting toward cinematic merchant-tribe storytelling. Both channels are 100% Portuguese, 100% merchant-facing, and entirely disconnected from any investor or international communication strategy. The channel profile is coherent but significantly underpowered relative to Stone's market position.</p>
+  <div class="kpi-grid kpi-grid-4">
+    <div class="kpi"><span class="n">2.47M</span><span class="l">LinkedIn followers</span></div>
+    <div class="kpi"><span class="n">631K</span><span class="l">Instagram followers</span></div>
+    <div class="kpi"><span class="n">421</span><span class="l">Open LinkedIn roles</span></div>
+    <div class="kpi"><span class="n">1,381</span><span class="l">New hires Apr '26</span></div>
+  </div>
+  <div class="kpi-grid kpi-grid-4">
+    <div class="kpi nu"><span class="n">5.97M</span><span class="l">Nubank LI (benchmark)</span></div>
+    <div class="kpi nu"><span class="n">3.5M</span><span class="l">Nubank IG (benchmark)</span></div>
+    <div class="kpi nu"><span class="n">190</span><span class="l">Nubank open roles</span></div>
+    <div class="kpi nu"><span class="n">1,710</span><span class="l">Nubank hires Apr '26</span></div>
+  </div>
+</div>
+
+<!-- PART I: LINKEDIN -->
+<div class="part-divider">
+  <div class="part-divider-line"></div>
+  <div class="part-divider-label">Part I — LinkedIn</div>
+  <div class="part-divider-line"></div>
+</div>
+
+<!-- LI PROFILE -->
+<div class="section-wrap" id="li-profile">
+  <div class="section-header">
+    <div class="section-num">2</div>
+    <div><div class="section-label">LinkedIn</div><h2>Profile Setup</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Field</th><th>Stone</th><th>Nubank benchmark</th></tr></thead>
+    <tbody>
+      <tr><td>Handle</td><td>/company/stone-co</td><td>/company/nubank</td></tr>
+      <tr><td>Followers</td><td>2,471,379</td><td>5,965,601</td></tr>
+      <tr><td>Associated members</td><td>13,875</td><td>11,787</td></tr>
+      <tr><td>Tagline</td><td><em>"Pra quem empreende."</em></td><td><em>"Challenging the status quo…"</em></td></tr>
+      <tr><td>Industry <span class="flag">⚠ Error</span></td><td>IT Services and IT Consulting</td><td>Financial Services</td></tr>
+      <tr><td>HQ</td><td>São Paulo, SP</td><td>São Paulo, SP</td></tr>
+      <tr><td>Founded</td><td>2012</td><td>2013</td></tr>
+      <tr><td>Verified</td><td>✅ Mar 1, 2023</td><td>✅ Aug 16, 2023</td></tr>
+      <tr><td>Life tab</td><td>✅ Active (3 sections)</td><td>✅ Active</td></tr>
+      <tr><td>Newsletter</td><td>❌ None</td><td>✅ NuHeadlines (PT + EN)</td></tr>
+      <tr><td>Affiliated pages</td><td>Ton (Acquisition)</td><td>Nu Colombia, Nu México</td></tr>
+      <tr><td>Language</td><td>100% Portuguese</td><td>Bilingual PT + EN</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn"><strong>Industry misclassification:</strong> Stone is listed as "IT Services and IT Consulting" — not Financial Services. For a NYSE-listed payments institution that calls itself a bank on its own cover image, this misclassifies it for LinkedIn's discovery and targeting algorithms. Small operational oversight, significant algorithmic consequence.</div>
+  <div class="callout"><strong>Cover image read:</strong> Dark cinematic photo of a merchant at a coffee counter; Stone POS terminal visible; bold neon-green type reads "O BANCO / PARA QUEM EMPREENDE." High-production, brand-defining first impression. The cover is doing more strategic work than the tagline.</div>
+</div>
+
+<!-- LI AUDIENCE -->
+<div class="section-wrap" id="li-audience">
+  <div class="section-header">
+    <div class="section-num">3</div>
+    <div><div class="section-label">LinkedIn</div><h2>Audience Architecture</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Tier</th><th>Audience</th><th>Evidence</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Primary</strong></td><td>Brazilian SMB merchants and entrepreneurs</td><td>Every copy signal — bio, cover, posts — addresses the <em>empreendedor</em> persona. "Pra quem empreende" is the entire tagline.</td></tr>
+      <tr><td><strong>Primary</strong></td><td>Prospective employees ("Stoners")</td><td>Life tab with 3 named sections; Agentes Especialistas recruiting doc; employer brand content ~20% of feed.</td></tr>
+      <tr><td><strong>Secondary</strong></td><td>Retail sector professionals</td><td>Índice do Varejo data series — monthly retail index attracting sector analysts and press.</td></tr>
+      <tr><td><strong>Absent</strong></td><td>Investors / financial press</td><td>No IR content, no English posts, no labeled earnings format — despite NYSE listing (STNE).</td></tr>
+    </tbody>
+  </table>
+  <div class="bench-row">
+    <div class="bench-cell bench-stone">
+      <div class="bl">Stone approach</div>
+      <p>100% domestic-facing. LinkedIn is a brand + employer channel. No bilingual operation, no investor communication layer. Stone is a NYSE company running LinkedIn as if it were a local brand.</p>
+    </div>
+    <div class="bench-cell bench-nu">
+      <div class="bl">Nubank benchmark</div>
+      <p>Dual-audience architecture: talent + investors as co-primary. English-language posts serve global capital markets. NuHeadlines newsletter is IR infrastructure. LinkedIn does strategic heavy lifting on two fronts simultaneously.</p>
+    </div>
+  </div>
+</div>
+
+<!-- LI CADENCE -->
+<div class="section-wrap" id="li-cadence">
+  <div class="section-header">
+    <div class="section-num">4</div>
+    <div><div class="section-label">LinkedIn</div><h2>Posting Cadence &amp; Recurrence</h2></div>
+  </div>
+  <div class="kpi-grid kpi-grid-3">
+    <div class="kpi"><span class="n">1–2</span><span class="l">Posts / week</span></div>
+    <div class="kpi"><span class="n">Monthly</span><span class="l">Índice do Varejo cadence</span></div>
+    <div class="kpi"><span class="n">0</span><span class="l">Newsletters published</span></div>
+  </div>
+  <table>
+    <thead><tr><th>Rhythm</th><th>Frequency</th><th>Function</th></tr></thead>
+    <tbody>
+      <tr><td>Índice do Varejo (retail data report)</td><td>Monthly — Jan, Feb, Mar 2026 confirmed</td><td>Proprietary authority asset. Positions Stone as voice of Brazilian retail health. The only consistent editorial format in the feed.</td></tr>
+      <tr><td>Ritmo Empreendedor (customer stories)</td><td>Sporadic — ~monthly</td><td>Brand storytelling. Merchant narrative format. Highest narrative quality in the feed.</td></tr>
+      <tr><td>Brand / campaign launches</td><td>Burst-driven (major campaigns)</td><td>"Nasceu pra isso" launch (May 2026) and culture manifesto (1w prior) — both high-engagement moments.</td></tr>
+      <tr><td>Employer brand / talent</td><td>~1 per month</td><td>Life tab + Agentes Especialistas recruitment doc. Not a systematic EVP program.</td></tr>
+      <tr><td>ESG / sustainability</td><td>Annual (Relatório de Sustentabilidade)</td><td>2025 report: 6-page document. Signals governance maturity but low recurrence.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn"><strong>Cadence gap:</strong> 1–2 posts/week against Nubank's 5–7/week. Stone has a 2.47M-follower audience and is leaving the vast majority of its organic reach potential unused. The "Nasceu pra isso" campaign suggests the channel is entering a higher-investment phase — but cadence needs to at minimum double to sustain it.</div>
+</div>
+
+<!-- LI PILLARS -->
+<div class="section-wrap" id="li-pillars">
+  <div class="section-header">
+    <div class="section-num">5</div>
+    <div><div class="section-label">LinkedIn</div><h2>Content Pillars</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Pillar</th><th>Share</th><th>Visual</th><th>Top examples</th></tr></thead>
+    <tbody>
+      <tr><td>Brand / Campaign</td><td>~28%</td><td><span class="bar" style="width:90px"></span></td><td>Culture manifesto + visual identity (1,969 reactions, 756 reposts); "Nasceu pra isso" campaign launch (376 reactions, 88 reposts)</td></tr>
+      <tr><td>Merchant Economy &amp; Retail Data</td><td>~25%</td><td><span class="bar" style="width:80px"></span></td><td>Índice do Varejo Mar 2026 (94 reactions); Jan 2026 edition (133 reactions, 8 reposts)</td></tr>
+      <tr><td>Employer Brand &amp; Culture</td><td>~20%</td><td><span class="bar" style="width:64px"></span></td><td>Agentes Especialistas recruiting doc (223 reactions, 31 comments); Life tab sections (Commercial, RC, Stone Tech)</td></tr>
+      <tr><td>Customer / Partner Stories</td><td>~12%</td><td><span class="bar" style="width:38px"></span></td><td>Electrolux Group case study video (192 reactions, 15 reposts); Ritmo Empreendedor — women entrepreneurs (114 reactions)</td></tr>
+      <tr><td>Sustainability / ESG</td><td>~10%</td><td><span class="bar" style="width:32px"></span></td><td>Relatório de Sustentabilidade 2025 (158 reactions, 19 reposts)</td></tr>
+      <tr><td>Events &amp; Ecosystem</td><td>~5%</td><td><span class="bar" style="width:16px"></span></td><td>NRF 2026 / Nasdaq MarketSite (289 reactions, 37 reposts); AUTOCOM 2026 (262 reactions, 23 reposts)</td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><strong>The Índice do Varejo advantage:</strong> A monthly proprietary retail data series gives Stone a reason for financial press, analysts, and retail executives to follow the page that has nothing to do with product promotion. No other brand in the Brazilian fintech/payments competitive set publishes a comparable data series on LinkedIn. It is a slow-burn authority play and a genuine moat.</div>
+</div>
+
+<!-- LI ENGAGEMENT -->
+<div class="section-wrap" id="li-engagement">
+  <div class="section-header">
+    <div class="section-num">6</div>
+    <div><div class="section-label">LinkedIn</div><h2>Engagement Patterns</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Rank</th><th>Post</th><th>Format</th><th>Reactions</th><th>Comments</th><th>Reposts</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Culture manifesto + visual identity reveal</td><td>Video</td><td><strong>1,969</strong></td><td>111</td><td><strong>756</strong></td></tr>
+      <tr><td>2</td><td>"Nasceu pra isso" campaign — ambassador reveal</td><td>Video</td><td><strong>376</strong></td><td>4</td><td>88</td></tr>
+      <tr><td>3</td><td>NRF 2026 / Insights by Stone at Nasdaq MarketSite</td><td>Video</td><td>289</td><td>13</td><td>37</td></tr>
+      <tr><td>4</td><td>Agentes Especialistas recruiting doc</td><td>Document</td><td>223</td><td>31</td><td>17</td></tr>
+      <tr><td>5</td><td>Electrolux Group case study video</td><td>Video</td><td>192</td><td>11</td><td>15</td></tr>
+    </tbody>
+  </table>
+  <p>Reposts are dominated by identity and culture content — the manifesto post's 756 reposts are the highest in this entire competitive set by a wide margin. Employees sharing internal-pride content is the primary repost mechanism. Data posts (Índice do Varejo) generate minimal engagement but likely serve a professional-authority and organic-search function, not engagement optimization.</p>
+</div>
+
+<!-- LI EXEC -->
+<div class="section-wrap" id="li-exec">
+  <div class="section-header">
+    <div class="section-num">7</div>
+    <div><div class="section-label">LinkedIn</div><h2>Executive Presence</h2></div>
+  </div>
+  <div class="callout warn"><strong>Founders completely absent.</strong> André Street and Eduardo Pontes do not appear in any visible LinkedIn post from the company page. No executive quotes, no bylines, no thought leadership pieces. The only named employee in company posts is Danilo Leite (Head de Parcerias) in one event video. Brand ambassadors featured are all external entrepreneurs (Luciano Huck, Natalia Martins, Alfredo Soares, Rony Meisler) — not Stone leadership.</div>
+  <div class="bench-row">
+    <div class="bench-cell bench-stone">
+      <div class="bl">Stone</div>
+      <p>Founders invisible. Brand ambassadors are external entrepreneurs. No executive op-eds, no thought leadership, no personal-profile amplification visible. Zero founder-to-brand flywheel.</p>
+    </div>
+    <div class="bench-cell bench-nu">
+      <div class="bl">Nubank benchmark</div>
+      <p>David Vélez referenced in ~7 posts. Origin story (Junqueira + Wible + Vélez, 2013) reused at every anniversary. Personal profile amplification for major announcements. The brand is inseparable from the founding narrative.</p>
+    </div>
+  </div>
+</div>
+
+<!-- LI VOICE -->
+<div class="section-wrap" id="li-voice">
+  <div class="section-header">
+    <div class="section-num">8</div>
+    <div><div class="section-label">LinkedIn</div><h2>Voice &amp; Visual Identity</h2></div>
+  </div>
+  <div class="two-col">
+    <div class="card">
+      <h4>Brand language</h4>
+      <ul>
+        <li><em>"Pra quem empreende"</em> — tagline; sign-off on every post</li>
+        <li><em>"Nasceu pra isso"</em> — active campaign hook (May 2026)</li>
+        <li><em>"O banco pra quem empreende"</em> — cover + campaign copy</li>
+        <li><em>"Cabeça de dono"</em> — culture value; mirrors customer language</li>
+        <li><em>"O cliente é a razão"</em> — core value, manifesto post</li>
+        <li><em>"Quem faz"</em> / <em>"pra quem faz"</em> — employer + campaign</li>
+        <li>💚 green heart emoji as brand color signal</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Visual system</h4>
+      <ul>
+        <li>Primary: neon/electric lime green (#b5ff3c range)</li>
+        <li>Secondary: deep forest green and near-black for backgrounds</li>
+        <li>Cover: dark cinematic merchant photography + neon green type</li>
+        <li>Video-dominant content strategy (no text-only posts observed)</li>
+        <li>New visual identity active as of May 2026 rebrand</li>
+        <li>Thin green stripe borders the cover at top and bottom</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- LI TALENT -->
+<div class="section-wrap" id="li-talent">
+  <div class="section-header">
+    <div class="section-num">9</div>
+    <div><div class="section-label">LinkedIn</div><h2>Talent &amp; Insights Data</h2></div>
+  </div>
+  <div class="kpi-grid kpi-grid-4">
+    <div class="kpi"><span class="n">421</span><span class="l">Open LinkedIn roles</span></div>
+    <div class="kpi"><span class="n">1,381</span><span class="l">New hires Apr '26</span></div>
+    <div class="kpi"><span class="n">−31%</span><span class="l">6-month headcount growth</span></div>
+    <div class="kpi"><span class="n">10K+</span><span class="l">Employees claimed (About)</span></div>
+  </div>
+  <div class="callout warn"><strong>Headcount anomaly:</strong> LinkedIn Insights shows −31% 6-month headcount growth — a significant decline signal for a company claiming 10,000+ employees. This could reflect Insights methodology, post-acquisition restructuring (Ton), or actual reduction. Warrants monitoring. Stone's About text still claims "mais de 10 mil pessoas."</div>
+  <table>
+    <thead><tr><th>Function</th><th>Open roles signal</th><th>6-month growth</th></tr></thead>
+    <tbody>
+      <tr><td>AI / GenAI Engineering</td><td>Staff AI Engineer, [GenAI] Sênior AI Engineer</td><td>High — all recent postings [GenAI]-tagged</td></tr>
+      <tr><td>Data Science</td><td>Sênior/Lead Data Scientist</td><td>Active</td></tr>
+      <tr><td>Sales</td><td>160 openings (24% of total)</td><td>+214%</td></tr>
+      <tr><td>Real Estate</td><td>124 openings (18%)</td><td>>+1,000% — likely new vertical</td></tr>
+      <tr><td>Entrepreneurship function</td><td>98 openings</td><td>+2,350% — "Nasceu pra isso" ecosystem build-out</td></tr>
+      <tr><td>Consulting</td><td>194 openings (29%)</td><td>Leading function by volume</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- PART II: INSTAGRAM -->
+<div class="part-divider">
+  <div class="part-divider-line"></div>
+  <div class="part-divider-label">Part II — Instagram</div>
+  <div class="part-divider-line"></div>
+</div>
+
+<!-- IG PROFILE -->
+<div class="section-wrap" id="ig-profile">
+  <div class="section-header">
+    <div class="section-num">10</div>
+    <div><div class="section-label">Instagram · @stone</div><h2>Profile Setup</h2></div>
+  </div>
+  <div class="kpi-grid kpi-grid-4">
+    <div class="kpi"><span class="n">631K</span><span class="l">Followers</span></div>
+    <div class="kpi"><span class="n">18</span><span class="l">Posts (relaunched feed)</span></div>
+    <div class="kpi"><span class="n">4</span><span class="l">Story highlights</span></div>
+    <div class="kpi"><span class="n">4,172</span><span class="l">Following</span></div>
+  </div>
+  <table>
+    <thead><tr><th>Field</th><th>Observed</th><th>Read</th></tr></thead>
+    <tbody>
+      <tr><td>Bio (exact)</td><td><em>"O banco pra quem empreende. Todos os jeitos de vender, conta PJ, crédito e gestão pensados para quem faz negócio, independente do tamanho."</em></td><td>Full product taxonomy embedded in bio. "Independente do tamanho" explicitly signals micro-to-mid market scope.</td></tr>
+      <tr><td>Link in bio</td><td>linktr.ee/stonepagamentos (UTM-tagged: utm_source=ig)</td><td>UTM tracking confirms Instagram is measured as an acquisition channel.</td></tr>
+      <tr><td>Highlights (4)</td><td>Calculadora · Clientes · Hub de Conteúdo · Atendimento</td><td>Four highlights map to the merchant buyer journey: tool → proof → education → support.</td></tr>
+      <tr><td>18 posts</td><td>Account appears relaunched with brand identity refresh</td><td>Low post count at 631K followers signals deliberate feed reset — old content wiped or archived with the rebrand.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout dark"><strong>Feed reset as brand reset:</strong> 18 posts on a 631K-follower account is not a new account — it is a deliberate architectural clean-up. Stone appears to have archived or deleted its pre-rebrand content library to launch the new visual identity on a clean slate. Bold move. Costly in terms of algorithmic history but sends a clear signal of directional change.</div>
+</div>
+
+<!-- IG CONTENT -->
+<div class="section-wrap" id="ig-content">
+  <div class="section-header">
+    <div class="section-num">11</div>
+    <div><div class="section-label">Instagram</div><h2>Content Pillars &amp; Format Mix</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Pillar</th><th>Share</th><th>Visual</th><th>Examples</th></tr></thead>
+    <tbody>
+      <tr><td>Merchant origin stories</td><td>~55%</td><td><span class="bar" style="width:88px"></span></td><td>Rosa (peixaria): "O Negócio que Mudou a Vida de Rosa e dos Filhos" — Reel, 115 likes; Missi (oficina): "Ela Transformou Paixão em Negócio" — Reel, 138 likes</td></tr>
+      <tr><td>Brand relaunch / manifesto</td><td>~17%</td><td><span class="bar" style="width:27px"></span></td><td>Logo/identity reveal Reel — 3K likes, highest-engagement post; Manifesto Reel "Tem banco que enxerga número…" — 1.5K likes</td></tr>
+      <tr><td>Influencer / creator collabs</td><td>~17%</td><td><span class="bar" style="width:27px"></span></td><td>@artlunogueira: "Viver de arte exige muito mais do que talento: exige gestão" — 324 likes; @nataliabeauty ambassador reveal</td></tr>
+      <tr><td>Inspirational carousel</td><td>~6%</td><td><span class="bar" style="width:10px"></span></td><td>"Quantas vezes tentaram te dizer que uma ideia…não era pra você?" — 523 likes, 81 comments, 64 reposts</td></tr>
+      <tr><td>Product (via Highlights only)</td><td>Highlights</td><td>—</td><td>Calculadora de Preços demo story; Hub de Conteúdo SMB tips</td></tr>
+    </tbody>
+  </table>
+  <h3>Format mix</h3>
+  <table>
+    <thead><tr><th>Format</th><th>Share</th><th>Role</th></tr></thead>
+    <tbody>
+      <tr><td>Reels</td><td>~89%</td><td>Dominant. Cinematic merchant stories, brand films, influencer collabs.</td></tr>
+      <tr><td>Carousel</td><td>~6%</td><td>Inspirational/motivational content — lone format test in current 18-post grid.</td></tr>
+      <tr><td>Static</td><td>~6%</td><td>Minimal — possibly brand identity reveal single graphic.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><strong>Production quality:</strong> High-end brand studio. Merchant story Reels feature cinematic lighting, professional photography, custom on-screen typography (neon green/lime on dark backgrounds), and original audio. Visual quality is indistinguishable from a Tier 1 CPG brand campaign — not typical SMB fintech social content. This is a significant investment signal.</div>
+</div>
+
+<!-- IG ENGAGEMENT -->
+<div class="section-wrap" id="ig-engagement">
+  <div class="section-header">
+    <div class="section-num">12</div>
+    <div><div class="section-label">Instagram</div><h2>Engagement &amp; Audience Signals</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Rank</th><th>Post</th><th>Format</th><th>Likes</th><th>Comments</th><th>Reposts</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Brand identity / logo reveal Reel</td><td>Reel</td><td><strong>3,000</strong></td><td>231</td><td><strong>499</strong></td></tr>
+      <tr><td>2</td><td>Brand manifesto Reel ("O Banco Pra Quem Empreende")</td><td>Reel</td><td><strong>1,500</strong></td><td>108</td><td>227</td></tr>
+      <tr><td>3</td><td>Inspirational carousel ("Quantas vezes tentaram te dizer…")</td><td>Carousel</td><td>523</td><td>81</td><td>64</td></tr>
+      <tr><td>4</td><td>Merchant story: Missi (oficina mecânica)</td><td>Reel</td><td>138</td><td>—</td><td>—</td></tr>
+      <tr><td>5</td><td>Merchant story: Rosa (peixaria)</td><td>Reel</td><td>115</td><td>—</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <div class="two-col">
+    <div class="card">
+      <h4>Comment profile</h4>
+      <ul>
+        <li>Rebrand comments dominated by Stone employees: "Orgulho em pertencer 💚," "minha casinha verde 💚"</li>
+        <li>Carousel comments from broader entrepreneurial audience</li>
+        <li>Influencer collabs attract creator fanbases</li>
+        <li>No visible complaints or service-issue comments in sample</li>
+        <li>100% Brazilian Portuguese — entirely domestic-audience channel</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Influencer ecosystem</h4>
+      <ul>
+        <li>@nataliabeauty — beauty entrepreneur, official ambassador</li>
+        <li>@artlunogueira — artist/craftsperson</li>
+        <li>@amandasantos.amd — omnichannel retailer</li>
+        <li>@alfredosoares — e-commerce education influencer; DM automation CTA</li>
+        <li>Luciano Huck — existing ambassador (brand campaign)</li>
+        <li>All positioned as merchant customers, not lifestyle/entertainment talent</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- IG IDENTITY -->
+<div class="section-wrap" id="ig-identity">
+  <div class="section-header">
+    <div class="section-num">13</div>
+    <div><div class="section-label">Instagram</div><h2>Visual Identity &amp; Highlights</h2></div>
+  </div>
+  <div class="two-col">
+    <div class="card">
+      <h4>Green system — three registers</h4>
+      <ul>
+        <li>Deep forest green (#1a4d2e) — background fields in brand/identity posts</li>
+        <li>Electric lime / neon green (#b5ff3c) — dominant "energy" color on Reel title cards</li>
+        <li>Standard brand green — logo and CTAs</li>
+        <li>Lime-on-dark-background is the signature visual fingerprint of the rebrand</li>
+        <li>~70% people/faces, ~30% graphic</li>
+        <li>Merchant story template: lime frame border → cinematic merchant photo → bold white/green headline in bottom third</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Story highlights — 4 pinned</h4>
+      <ul>
+        <li><strong>Calculadora</strong> — Calculadora de Preços tool demo; poll + product mockup. Lead-gen story sequence.</li>
+        <li><strong>Clientes</strong> — Merchant testimonials; 80-year family business featured. Long-form customer story format.</li>
+        <li><strong>Hub de Conteúdo</strong> — Educational tips for merchants on digital marketing and social media.</li>
+        <li><strong>Atendimento</strong> — Customer service directory; WhatsApp number displayed. Direct support access.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- PART III -->
+<div class="part-divider">
+  <div class="part-divider-line"></div>
+  <div class="part-divider-label">Part III — SWOT &amp; Verdict</div>
+  <div class="part-divider-line"></div>
+</div>
+
+<!-- SWOT -->
+<div class="section-wrap" id="swot">
+  <div class="section-header">
+    <div class="section-num">14</div>
+    <div><div class="section-label">Cross-channel</div><h2>SWOT</h2></div>
+  </div>
+  <div class="swot">
+    <div class="swot-cell s">
+      <h4>Strengths</h4>
+      <ul>
+        <li>2.47M LinkedIn followers — second only to Nubank in Brazilian fintech</li>
+        <li>Índice do Varejo is a genuine authority moat — no competitor equivalent</li>
+        <li>Culture manifesto video: 1,969 reactions, 756 reposts — highest repost count in the competitive set</li>
+        <li>Instagram production quality rivals Tier 1 CPG brands</li>
+        <li>Green visual system perfectly consistent across both channels</li>
+        <li>Life tab active with 3 named employer-brand sections</li>
+        <li>421 open roles — robust hiring signal</li>
+      </ul>
+    </div>
+    <div class="swot-cell w">
+      <h4>Weaknesses</h4>
+      <ul>
+        <li>LinkedIn industry misclassified as "IT Services" — algorithmic penalty</li>
+        <li>Zero newsletter — owned audience on LinkedIn is zero</li>
+        <li>Founders entirely invisible on both channels</li>
+        <li>No investor/IR communication despite NYSE listing</li>
+        <li>100% Portuguese — no international or investor-facing content</li>
+        <li>LinkedIn cadence (1–2/week) underpowered for 2.47M followers</li>
+        <li>−31% 6-month headcount signal on Insights unexplained</li>
+      </ul>
+    </div>
+    <div class="swot-cell o">
+      <h4>Opportunities</h4>
+      <ul>
+        <li>Launch a LinkedIn newsletter — zero competition in the competitive set except Asaas</li>
+        <li>Activate founders (Street, Pontes) on LinkedIn — massive organic reach upside</li>
+        <li>Build English-language IR content layer for STNE investor community</li>
+        <li>Fix industry classification to Financial Services</li>
+        <li>Expand Índice do Varejo into a branded media property with its own LinkedIn newsletter</li>
+        <li>Use Instagram's strong green identity to build merchant community campaigns</li>
+      </ul>
+    </div>
+    <div class="swot-cell t">
+      <h4>Threats</h4>
+      <ul>
+        <li>Nubank's 5.97M LinkedIn following creates a structural brand visibility gap</li>
+        <li>Conta Simples + Asaas building stronger B2B product narratives at lower scale</li>
+        <li>Instagram feed reset (18 posts) loses algorithmic history and SEO equity</li>
+        <li>−31% headcount Insights signal could attract negative press if unexplained</li>
+        <li>Merchant ambassador program depends on creator relationships that can dissolve</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- VERDICT -->
+<div class="section-wrap" id="verdict">
+  <div class="section-header">
+    <div class="section-num">15</div>
+    <div><div class="section-label">Cross-channel</div><h2>Strategic Verdict</h2></div>
+  </div>
+  <table>
+    <thead><tr><th>Dimension</th><th>LinkedIn</th><th>Instagram</th></tr></thead>
+    <tbody>
+      <tr><td>Primary job</td><td>Brand amplification + talent attraction</td><td>Merchant tribe identity + emotional brand-building</td></tr>
+      <tr><td>Primary audience</td><td>Brazilian merchants + prospective Stoners</td><td>Brazilian SMB owners (100% domestic PT)</td></tr>
+      <tr><td>Highest-engagement moment</td><td>Culture manifesto: 1,969 reactions, 756 reposts</td><td>Brand identity reveal Reel: 3K likes, 499 reposts</td></tr>
+      <tr><td>Biggest gap</td><td>No founders, no newsletter, no IR layer, wrong industry tag</td><td>Only 18 posts — algorithmic history reset, minimal archive</td></tr>
+      <tr><td>Strategic posture</td><td>Brand channel in high-investment phase (campaign launch)</td><td>Relaunched channel — burst cadence during rebrand week</td></tr>
+    </tbody>
+  </table>
+  <div class="verdict">
+    <h3>LinkedIn — Structurally underpowered for a NYSE company, commercially coherent for a merchant brand</h3>
+    <p>Stone has the second-largest LinkedIn audience in Brazilian fintech and the most distinctive proprietary content asset in the competitive set (Índice do Varejo). But it is running a domestic brand channel while NYSE-listed, leaving the entire investor and international stakeholder surface completely dark. The absence of a newsletter, founders, and IR content is not a resource problem — it is a deliberate strategy that prioritizes the merchant brand over the capital market narrative. That trade-off is defensible, but it costs Stone the compounding returns that NuHeadlines is quietly building for Nubank.</p>
+  </div>
+  <div class="verdict" style="margin-top:14px;">
+    <h3>Instagram — Cinematic merchant storytelling machine, freshly relaunched</h3>
+    <p>The Instagram rebrand is the most visually ambitious move in the competitive set. 18 posts, 631K followers, CPG-grade production quality, and a three-register green visual system that holds perfectly. The "Nasceu pra isso" merchant identity framework is strong — framing entrepreneurship as innate identity, not just occupation, gives Stone's brand a cultural rootedness that no fintech competitor has tried to build on Instagram. The strategic weakness is also the strategic bet: with only 18 posts, there is no content history, no archive, and no algorithmic momentum. If the campaign sustains at high production cadence, this could be the strongest B2B Instagram in Brazilian fintech within 6 months.</p>
+  </div>
+  <h3>Strategic recommendations</h3>
+  <ul class="rec-list">
+    <li><div class="rec-num">1</div><div><strong>Fix the industry tag.</strong> Change LinkedIn classification from "IT Services and IT Consulting" to "Financial Services." 15 minutes of work, significant algorithmic consequence.</div></li>
+    <li><div class="rec-num">2</div><div><strong>Launch a LinkedIn newsletter.</strong> The Índice do Varejo already has the format and the cadence — package it as a subscriber newsletter and build a direct owned audience inside LinkedIn. No competitor is doing this well at Stone's scale.</div></li>
+    <li><div class="rec-num">3</div><div><strong>Make the founders visible.</strong> André Street and Eduardo Pontes have founding stories that would resonate on LinkedIn. Even quarterly op-eds amplified from personal profiles would generate organic reach that no paid campaign can replicate.</div></li>
+    <li><div class="rec-num">4</div><div><strong>Build an EN-language IR content layer.</strong> STNE investors exist. They are currently getting zero social signal from the company's LinkedIn. One monthly English post tied to the IR calendar would cost almost nothing and serve a completely unaddressed stakeholder group.</div></li>
+    <li><div class="rec-num">5</div><div><strong>Sustain the Instagram production cadence.</strong> The rebrand posts are performing well but 18 posts is a thin foundation. The channel needs to establish a weekly rhythm at the same production quality to build the algorithmic momentum that makes the investment worthwhile.</div></li>
+  </ul>
+  <div class="report-footer">
+    Methodology: LinkedIn analysis based on Stone's public LinkedIn company page — Posts feed, About, Jobs, Life, People, and Insights tabs. Instagram analysis based on the public @stone profile — feed, Story Highlights, link-in-bio, and post-level engagement data where visible. All data captured 25 May 2026. Quantitative figures are directional based on visible counts. Benchmarked against Nubank (linkedin.com/company/nubank; instagram.com/nubank) throughout.
+  </div>
+</div>
+
+</div>
+<script>
+const navLinks=document.querySelectorAll('nav a[href^="#"]');
+const observer=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){const id=e.target.id;navLinks.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+id));}});},{rootMargin:'-20% 0px -70% 0px'});
+document.querySelectorAll('[id]').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>

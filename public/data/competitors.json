@@ -1,0 +1,442 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-05-26T00:00:00Z",
+  "schema_note": "Source channel reports are LinkedIn + Instagram audits (May 25 2026). Schema reflects channel/marketing intelligence rather than product pricing. Pricing data not present in current corpus.",
+  "competitors": [
+    {
+      "id": "nubank",
+      "name": "Nubank",
+      "ticker": "NYSE: NU",
+      "category": "B2C Neobank (growing PJ via Nu Empresas)",
+      "founded": 2013,
+      "hq": "São Paulo, SP",
+      "scale": {
+        "customers": "135M+",
+        "linkedin_followers": 5965601,
+        "instagram_followers": 3500000,
+        "linkedin_associated_members": 11787,
+        "linkedin_newsletter_subscribers": "Active (NuHeadlines PT+EN)",
+        "linkedin_open_roles": 190,
+        "instagram_posts": 1184
+      },
+      "positioning": "Mission-driven Latin American financial-inclusion bank scaling into a globally credible institution. 'It's always Day One.'",
+      "tagline_linkedin": "Challenging the status quo to create a new generation of financial services in Latin America. Join our revolution.",
+      "tagline_instagram": "Nubank. Faz valer.",
+      "brand_language": ["Faz valer", "It's always Day One", "#BuildingNu", "descomplicar", "Day One"],
+      "visual_identity": {
+        "primary_color": "#820AD1",
+        "system_note": "Purple monoculture across channels; consistent Helvetica-family typography; large display type on solid purple"
+      },
+      "linkedin_strategy": "IR credibility engine + recruiting funnel for engineering/data/design talent. Six-pillar editorial (financial performance, awards, AI/engineering, brand sponsorship, mission/inclusion, employer brand). 5-7 posts/week, bilingual PT+EN.",
+      "instagram_strategy": "Mass-market emotional brand-building for Brazilian consumers. Zero acquisition CTAs in bio — won the growth game, now defending trust. Single highlight ('Segurança'). PT-only, ~4-6 posts/week.",
+      "content_pillars": [
+        { "name": "Financial & business performance", "share_pct": 22 },
+        { "name": "Awards & third-party validation", "share_pct": 18 },
+        { "name": "Tech, AI & engineering culture", "share_pct": 18 },
+        { "name": "Brand, sponsorship & cultural relevance", "share_pct": 15 },
+        { "name": "Mission & financial inclusion", "share_pct": 14 },
+        { "name": "Employer brand & talent", "share_pct": 13 }
+      ],
+      "sponsorships": ["Mercedes-AMG PETRONAS F1", "Inter Miami CF (Nu Stadium)", "Nubank Parque (Palmeiras arena)", "BBB (via Modo LATAM Pass)", "Febraban"],
+      "executive_visibility": "Institutional — David Vélez referenced ~7 times in sample but never posts under corporate handle. Personal-profile amplification for major moments. Other named: Cristina Junqueira, Carl Rivera (CPO), Ethan Eismann (CDO), Roberto Campos Neto (Vice Chair).",
+      "newsletter": {
+        "name": "NuHeadlines",
+        "languages": "PT + EN",
+        "cadence": "Monthly",
+        "role": "Owned-audience anchor; IR-linked"
+      },
+      "talent_signal": {
+        "new_hires_april_2026": 1710,
+        "headcount_growth_6mo_pct": 51,
+        "engineering_openings_growth_6mo_pct": 664,
+        "marketing_openings_growth_6mo_pct": 700
+      },
+      "strengths": [
+        "Largest financial-services LinkedIn audience in Brazil — 40% ahead of Itaú",
+        "Verified, fully built-out page using every premium LinkedIn feature",
+        "NuHeadlines = owned subscribed audience inside LinkedIn",
+        "Disciplined bilingual cadence (PT + EN)",
+        "Two channels, completely consistent brand system (purple + Faz valer / Day One)"
+      ],
+      "weaknesses": [
+        "CEO doesn't post from corporate handle — leaves authenticity on the table",
+        "EN content underperforms PT by 30-50% on reactions",
+        "End-customer voice largely absent — Life tab is corporate-heavy",
+        "Pinned milestone posts function as unmanaged customer support queue (4,714 comments on 112M post)",
+        "Subsidiary pages (Nu México, Nu Colombia) under-utilized"
+      ],
+      "key_differentiator": "The most coherent brand-system-across-channels in the entire competitive set. Same purple, same mantras, two completely different registers without confusion.",
+      "implications_for_dindix": [
+        "Bilingual PT+EN is table stakes if international/investor surface matters",
+        "Newsletter inside LinkedIn is a moat play — Nubank has scale but Asaas wins on this metric",
+        "Don't over-invest in sponsorships — they peak engagement but can reframe a 'banking for everyone' brand as luxury"
+      ],
+      "source_files": [
+        "sources/nubank-mega-report.html",
+        "sources/dindix-competitive-matrix - Competitive Matrix.csv",
+        "sources/dindix_competitive_brand_report_v3.html"
+      ],
+      "channel_report_embed_url": "/sources/nubank-mega-report.html",
+      "last_updated_in_research": "2026-05-25"
+    },
+    {
+      "id": "stone",
+      "name": "Stone Co.",
+      "ticker": "NYSE: STNE",
+      "category": "Payments & Acquiring (Brazil-domestic)",
+      "founded": 2012,
+      "hq": "São Paulo, SP",
+      "scale": {
+        "employees_claimed": "10,000+",
+        "linkedin_followers": 2471379,
+        "instagram_followers": 631000,
+        "linkedin_associated_members": 13875,
+        "linkedin_open_roles": 421,
+        "new_hires_april_2026": 1381,
+        "instagram_posts_visible": 18
+      },
+      "positioning": "'O banco pra quem empreende.' Merchant-tribe identity, cinematic SMB storytelling. Mid-rebrand (May 2026) — 'Nasceu pra isso' campaign frames entrepreneurship as innate identity.",
+      "tagline": "Pra quem empreende.",
+      "brand_language": ["Pra quem empreende", "Nasceu pra isso", "Cabeça de dono", "O cliente é a razão", "Modo Stone", "Bota pra girar", "Jeito Stone (5 valores)", "burrocracia"],
+      "visual_identity": {
+        "primary_color": "#b5ff3c (electric lime)",
+        "secondary": "Deep forest green, near-black",
+        "system_note": "Three-register green system. Lime-on-dark is the rebrand fingerprint. Cinematic merchant photography + bold neon type."
+      },
+      "linkedin_strategy": "Domestic brand + employer channel — NOT an IR tool despite NYSE listing. 100% PT. 1-2 posts/week (underpowered for 2.47M followers). Índice do Varejo monthly retail data is the proprietary authority asset.",
+      "instagram_strategy": "Relaunched May 2026 with full brand identity refresh. 18 posts on 631K followers = deliberate feed reset. CPG-grade production quality. Reels-dominant (89%). Merchant origin stories as anchor content. UTM-tagged bio link.",
+      "content_pillars": [
+        { "name": "Brand / Campaign", "share_pct": 28 },
+        { "name": "Merchant Economy & Retail Data (Índice do Varejo)", "share_pct": 25 },
+        { "name": "Employer Brand & Culture", "share_pct": 20 },
+        { "name": "Customer / Partner Stories (Ritmo Empreendedor)", "share_pct": 12 },
+        { "name": "Sustainability / ESG", "share_pct": 10 },
+        { "name": "Events & Ecosystem", "share_pct": 5 }
+      ],
+      "sponsorships": ["BBB 23/24/25 (master, R$124M 2025)", "Domingão com Huck", "Web Summit Rio", "ABF Franchising Expo", "Stone Partner Summit", "Brazil at Silicon Valley"],
+      "ambassadors": ["Luciano Huck (Jan 2025)", "Beatriz Reis (Bia do Brás)", "Natalia Martins", "Alfredo Soares", "Rony Meisler", "@nataliabeauty"],
+      "agencies": ["Greenz (AOR exclusivo)", "O2 Filmes (productions)", "Untitled", "Kaus"],
+      "executive_visibility": "Founders entirely invisible. André Street and Eduardo Pontes do not appear in any visible LinkedIn post from the company page. Brand ambassadors are external entrepreneurs, not Stone leadership. Zero founder-to-brand flywheel.",
+      "newsletter": {
+        "name": null,
+        "subscribers": 0,
+        "note": "No newsletter — significant gap given 2.47M follower base"
+      },
+      "strengths": [
+        "Índice do Varejo is a genuine authority moat — no competitor equivalent",
+        "Culture manifesto: 1,969 reactions, 756 reposts (highest in set)",
+        "Instagram production quality rivals Tier 1 CPG brands",
+        "Green visual system perfectly consistent across both channels",
+        "Brand-platform maturity Tier 1 — fully codified"
+      ],
+      "weaknesses": [
+        "LinkedIn industry misclassified as 'IT Services' — algorithmic penalty",
+        "Zero newsletter — owned audience on LinkedIn is zero",
+        "Founders entirely invisible on both channels",
+        "No investor/IR communication despite NYSE listing",
+        "LinkedIn cadence (1-2/week) underpowered for 2.47M followers",
+        "−31% 6-month headcount signal on Insights unexplained"
+      ],
+      "key_differentiator": "Codified culture system ('Jeito Stone' + 5 valores + published book) and the Green Angels door-to-door salesforce — true merchant-tribe operating model, not just messaging.",
+      "implications_for_dindix": [
+        "Codifying internal culture into named, durable assets (a 'Jeito Dindix') compounds for years",
+        "A proprietary monthly data report (like Índice do Varejo) is a low-cost, high-authority play",
+        "Don't make Stone's founder-invisibility mistake — activate founders early"
+      ],
+      "source_files": [
+        "sources/stone-channel-report.html",
+        "sources/dindix-competitive-matrix - Competitive Matrix.csv",
+        "sources/dindix_competitive_brand_report_v3.html"
+      ],
+      "channel_report_embed_url": "/sources/stone-channel-report.html",
+      "last_updated_in_research": "2026-05-25"
+    },
+    {
+      "id": "asaas",
+      "name": "Asaas",
+      "category": "Payments & Collections Platform (SMB / MEI / freelancers)",
+      "founded": 2010,
+      "hq": "Joinville, SC",
+      "scale": {
+        "linkedin_followers": 147000,
+        "instagram_followers": 57200,
+        "linkedin_newsletter_subscribers": 42556,
+        "linkedin_newsletter_editions": 16,
+        "linkedin_associated_members": 1364,
+        "linkedin_open_roles": 26
+      },
+      "positioning": "B2B financial-operations platform for entrepreneurs. Mid-repositioning (March/April 2026 brand refresh) from functional/educational to brand-equity driven.",
+      "tagline_current": "Sua empresa lá em cima.",
+      "tagline_campaign": "Da gestão à evolução.",
+      "tagline_linkedin": "Simplificamos o recebimento de cobranças para pessoa física, MEIs e grandes empresas.",
+      "brand_language": ["Sua empresa lá em cima", "Da gestão à evolução", "Aceita Px?", "Plataforma Financeira e Operacional", "Asaas Connect"],
+      "visual_identity": {
+        "primary_color": "#2B4BF2 (electric blue)",
+        "secondary": "Off-white/cream + light blue gradients",
+        "system_note": "Most 'enterprise' palette in competitive set — closer to corporate SaaS than consumer neobank. Big 'A' logomark as watermark."
+      },
+      "linkedin_strategy": "Talent pipeline + entrepreneur thought leadership via newsletter. 3-4 posts/week. Employer brand ~35% + employee career stories ~25% dominate. Products tab and Events tab active (only brand with both).",
+      "instagram_strategy": "Mid-repositioning to brand-equity. Reels 55%. Carousel 30%. Brand campaign Reels (~1.8K likes) get 34x the engagement of product explainers (~53 likes) — channel is telling them where their equity lives.",
+      "content_pillars": [
+        { "name": "Employer Brand / Culture", "share_pct": 35 },
+        { "name": "Employee Career Stories", "share_pct": 25 },
+        { "name": "Product / Market Education (Radar Asaas)", "share_pct": 20 },
+        { "name": "Open Roles / Talent Acquisition", "share_pct": 10 },
+        { "name": "Thought Leadership / Events", "share_pct": 7 },
+        { "name": "Carreira em Órbita (career advice)", "share_pct": 3 }
+      ],
+      "events": ["Asaas Connect 2026 (Oct 14, Transamerica Expocenter, SP)"],
+      "ambassadors": ["Professional models (April brand campaign)", "Fernanda Gentil (UGC repost)", "Evaristo Costa (UGC repost)"],
+      "executive_visibility": "CEO Garcia Paes: completely invisible. No posts by or featuring the CEO or any C-suite member visible. Employee spotlights name individual contributors (Pamella, Renato, Amanda, Érica, Helena) but no leadership anchor. Most significant structural gap.",
+      "newsletter": {
+        "name": "Radar Asaas",
+        "subscribers": 42556,
+        "editions": 16,
+        "cadence": "Monthly",
+        "role": "★ Most distinctive asset in Brazilian fintech LinkedIn — category leader by significant margin"
+      },
+      "talent_signal": {
+        "ipo_signal": "Tax Manager JD contains explicit 'IPO Readiness & SOX' language. Combined with FIDC PM role + GRC/risk hiring → building public-market compliance scaffolding.",
+        "remote_first": true,
+        "gptw_brazil_awards": "4× GPTW 2025"
+      },
+      "strengths": [
+        "Radar Asaas newsletter: 42,556 subscribers, 16 editions — category-leading owned audience (Nubank has zero LinkedIn newsletter subs)",
+        "Named employee career story format consistently outperforms all other content",
+        "4× GPTW Brazil 2025 awards — strongest employer brand signals",
+        "Products tab + Events tab active on LinkedIn (only brand with both)",
+        "Remote First attracts talent nationally despite Joinville HQ"
+      ],
+      "weaknesses": [
+        "CEO and C-suite completely invisible on both channels",
+        "Zero developer/API content despite SaaS platform positioning",
+        "No Life tab on LinkedIn",
+        "Instagram: only 2 highlights for 1,122-post brand — massive curation gap",
+        "Two simultaneous taglines — brand messaging not consolidated",
+        "IPO readiness signal in job descriptions has no corresponding narrative on either channel"
+      ],
+      "key_differentiator": "Radar Asaas newsletter — 42.5K subscribers is more than 4x the next-largest competitor newsletter (Cora at 16K) and Nubank/Stone have zero. This is the single most underrated competitive asymmetry in the dataset.",
+      "implications_for_dindix": [
+        "A LinkedIn newsletter is a contested but achievable moat — start one early, even with small scale",
+        "Named employee career stories outperform everything else organically — bake this into editorial calendar from day one",
+        "Don't bury an IPO/funding narrative if it's coming — build the audience infrastructure quietly in advance"
+      ],
+      "source_files": [
+        "sources/asaas-channel-report.html",
+        "sources/dindix-competitive-matrix - Competitive Matrix.csv",
+        "sources/dindix_competitive_brand_report_v3.html"
+      ],
+      "channel_report_embed_url": "/sources/asaas-channel-report.html",
+      "last_updated_in_research": "2026-05-25"
+    },
+    {
+      "id": "cora",
+      "name": "Cora",
+      "category": "B2B Neobank for PMEs (Conta PJ digital)",
+      "founded": 2019,
+      "hq": "São Paulo, SP",
+      "scale": {
+        "linkedin_followers": 91000,
+        "instagram_status": "OFFLINE — mid-rebrand or operational gap (25 May 2026)",
+        "linkedin_newsletter_subscribers": 16169,
+        "linkedin_newsletter_editions": 3,
+        "linkedin_associated_members": 618,
+        "linkedin_open_roles": 7,
+        "instagram_followers": 0
+      },
+      "positioning": "B2B neobank with mission to make financial services simple and accessible for PMEs. Strong creative equity ('Corajosers', 'O mundo é de quem faz') but catastrophically low publishing cadence.",
+      "tagline": "Construímos serviços financeiros simples e acessíveis para as PMEs brasileiras.",
+      "brand_language": ["Corajosers", "O mundo é de quem faz", "Por trás do CNPJ", "Coragem", "Parceiro", "Bora que é só o começo!", "Retratos de um Brasil que não para"],
+      "visual_identity": {
+        "primary_color": "#EF3E5C (pink/coral)",
+        "secondary": "White backgrounds",
+        "system_note": "Pink square with stylized 'C' letterform (loop with dot). Real, unfiltered team/event photography — humanistic aesthetic. High visual consistency."
+      },
+      "linkedin_strategy": "Hybrid employer brand + credibility — ~40% talent / ~35% SMB customer brand. Bio URL points to careers page (not product homepage), confirming current priority is recruiting. ~1-2 posts/MONTH — critical gap.",
+      "instagram_strategy": "Offline. Documented as a strategic data point, not an audit gap. Brand is invisible in the channel where SMB customers spend most time.",
+      "content_pillars": [
+        { "name": "Brand / Entrepreneurship Inspiration", "share_pct": 25 },
+        { "name": "Culture & Team Life", "share_pct": 25 },
+        { "name": "Company Milestones & PR", "share_pct": 20 },
+        { "name": "Social Impact / CSR (Instituto Baccarelli)", "share_pct": 15 },
+        { "name": "Awards & Customer Validation", "share_pct": 10 },
+        { "name": "Product / Fintech Thought Leadership", "share_pct": 5 }
+      ],
+      "csr": "Instituto Baccarelli partnership — favela-based music institution. Most differentiated brand story in competitive set.",
+      "executive_visibility": "Igor Senra (CEO & Co-founder) present by proxy — quoted, named as podcast host (Fala, PJ!), in event photos — but does not post from corporate handle. Leo (CPO & Co-founder) mentioned in About only. No founder-to-brand flywheel.",
+      "newsletter": {
+        "name": "Fala, Recruta!",
+        "subscribers": 16169,
+        "editions": 3,
+        "cadence": "Monthly intended",
+        "role": "Talent-only — no brand or product newsletter for SMB customers or investors"
+      },
+      "key_financials": {
+        "breakeven_year": 2025,
+        "yoy_growth_pct": 60,
+        "volume_transacted": "R$190B",
+        "client_fees_saved": "R$2.5B"
+      },
+      "talent_signal": {
+        "headcount_6mo_growth_pct": -25,
+        "headcount_12mo_growth_pct": 16,
+        "marketing_function_growth_6mo_pct": 67,
+        "median_tenure_years": 2.7,
+        "note": "Marketing growing +67% — channel investment likely incoming in H2 2026"
+      },
+      "strengths": [
+        "Brand voice is genuinely distinctive — 'Corajosers,' 'O mundo é de quem faz', 'Por trás do CNPJ'",
+        "When content publishes, it lands — manifesto video: 31 reposts / 114 reactions (highest repost ratio in set)",
+        "Baccarelli CSR is a differentiated brand story no competitor has",
+        "91K LinkedIn followers — respectable for a 6-year-old B2B neobank",
+        "Visual system (pink/coral) coherent and consistent"
+      ],
+      "weaknesses": [
+        "LinkedIn cadence catastrophically low: ~1-2 posts/month vs competitors at 3-7/week",
+        "Instagram entirely offline — invisible where SMB customers spend most time",
+        "Bio URL links to careers page, not product homepage",
+        "Newsletter is talent-only — no brand or product newsletter for SMB customers",
+        "Product content: only ~5% of visible feed — almost no customer-facing education",
+        "Founder Igor Senra present by proxy only — no personal-profile amplification"
+      ],
+      "key_differentiator": "Creative equity vastly exceeds channel output. The gap between brand quality and publishing frequency is the most striking in the competitive set.",
+      "implications_for_dindix": [
+        "Strong brand voice without consistent cadence = decaying asset; build the publishing engine alongside the creative work",
+        "A separate product/customer newsletter (distinct from talent newsletter) is a clear gap to exploit",
+        "Baccarelli-style long-term CSR partnerships build deeper differentiation than short campaigns"
+      ],
+      "source_files": [
+        "sources/cora-channel-report.html",
+        "sources/dindix-competitive-matrix - Competitive Matrix.csv",
+        "sources/dindix_competitive_brand_report_v3.html"
+      ],
+      "channel_report_embed_url": "/sources/cora-channel-report.html",
+      "last_updated_in_research": "2026-05-25"
+    },
+    {
+      "id": "conta_simples",
+      "name": "Conta Simples",
+      "category": "B2B Corporate Spend & Cartões Inteligentes (CFOs / finance teams at startups + SMEs)",
+      "founded": 2018,
+      "hq": "Vila Cordeiro / São Paulo, SP",
+      "yc_batch": "S20",
+      "scale": {
+        "linkedin_followers": 61438,
+        "instagram_followers": 72200,
+        "linkedin_newsletter_subscribers": 9193,
+        "linkedin_newsletter_editions": 2,
+        "linkedin_associated_members": 470,
+        "linkedin_open_roles": 4,
+        "new_hires_april_2026": 106,
+        "headcount_6mo_growth_pct": 29,
+        "headcount_12mo_growth_pct": 35
+      },
+      "positioning": "Pre-spend control vs. post-spend reconciliation. The sharpest B2B product narrative in Brazilian fintech — CFO problem statement is precise and immediately recognizable.",
+      "tagline": "Faça Simples. Conta Simples.",
+      "campaign_tagline": "A nova era chegou. Simples.",
+      "brand_language": ["Faça Simples", "Cartões Inteligentes", "Controle antes do gasto acontecer", "Simplers", "O financeiro da sua empresa", "A nova era chegou. Simples."],
+      "visual_identity": {
+        "primary_color": "#0D0D0D (near-black)",
+        "accent": "Acid green / lime (#b5ff3c range)",
+        "system_note": "Dark hero product shots + cinematic drone footage. Matte black corporate card with lightning bolt logo. Cheeky copy mechanic: 'SE BEBER, NÃO PAGUE'."
+      },
+      "linkedin_strategy": "Product-awareness and demand-generation for CFOs. UTM-tagged bio link (utm_source=linkedin) → contasimples.com/cartoes-inteligentes. Only brand with explicit pipeline measurement. 3-5 posts/week — best cadence relative to follower count.",
+      "instagram_strategy": "B2B demand-gen channel built inside a consumer-native format — rare in Brazilian fintech. Newsjacking format (real corporate expense scandals as object lessons) = most efficient organic B2B mechanic in set. Named-CFO testimonials on camera. UTM-tagged bio link.",
+      "content_pillars": [
+        { "name": "Product Education & Capability", "share_pct": 30 },
+        { "name": "Thought Leadership / Problem Framing", "share_pct": 25 },
+        { "name": "Milestones & PR", "share_pct": 20 },
+        { "name": "AI & Tech Positioning (★ Distinctive)", "share_pct": 15 },
+        { "name": "Employer Brand / Culture (AI Champions)", "share_pct": 10 }
+      ],
+      "distinctive_moment": "Claude AI integration announcement (April 29, 2026): 'A partir de hoje a Conta Simples conecta o financeiro corporativo direto com o Claude.' Single most distinctive content moment across all 5 brands. First-mover in AI-in-finance positioning.",
+      "key_financials": {
+        "volume_milestone": "R$25B moved",
+        "projection": "R$500B (EXAME coverage)"
+      },
+      "executive_visibility": "★ Best executive amplification strategy in competitive set. Rodrigo Tognini (CEO) and Ricardo Gottschalk (VP, YC S20) both active on personal profiles, feeding back into brand channel. Only brand besides Nubank doing this intentionally. Conrado Tourinho (CMO), Pedro Maris (Financial Director) also surface.",
+      "newsletter": {
+        "name": "Conta Simples News",
+        "subscribers": 9193,
+        "editions": 2,
+        "cadence": "Monthly intended",
+        "role": "Critically underdeveloped — opted-in audience receiving almost nothing"
+      },
+      "talent_signal": {
+        "phase": "GTM-scaling — Sales +50%, BizDev +83%, Operations +55%, IT +38%, Engineering +5%"
+      },
+      "strengths": [
+        "Sharpest B2B product narrative — pre-spend vs post-spend reconciliation",
+        "Claude integration = most distinctive single content moment in entire dataset",
+        "Active founder amplification loop (Tognini + Gottschalk) — only brand besides Nubank",
+        "Newsjacking format = most effective organic B2B demand-gen in set",
+        "Named-CFO testimonials on Instagram (unique social proof format)",
+        "UTM-tagged bio links on both channels — pipeline measurement active",
+        "3-5 LinkedIn posts/week — best cadence relative to follower count"
+      ],
+      "weaknesses": [
+        "Newsletter critically underdeveloped: 9,193 subscribers, 2 editions",
+        "No Life tab on LinkedIn",
+        "No product walkthrough highlight on Instagram",
+        "Zero English-language content despite Global Account launch",
+        "61K LinkedIn followers — structural ceiling on organic reach"
+      ],
+      "key_differentiator": "Punches significantly above its 61K follower scale. The product narrative is sharper and more actionable than anything Nubank produces for the SMB/CFO segment. Genuinely B2B demand-gen on Instagram — rare.",
+      "implications_for_dindix": [
+        "Sharp ICP-specific product framing beats scale — Conta Simples wins narrative against Nubank at 100x smaller scale",
+        "AI-in-finance positioning has first-mover space available right now",
+        "Newsjacking real industry scandals is high-ROI; Dindix can adapt this for the IP/payments space",
+        "Founder amplification on personal profiles compounds disproportionately"
+      ],
+      "source_files": [
+        "sources/conta-simples-channel-report.html",
+        "sources/dindix-competitive-matrix - Competitive Matrix.csv",
+        "sources/dindix_competitive_brand_report_v3.html"
+      ],
+      "channel_report_embed_url": "/sources/conta-simples-channel-report.html",
+      "last_updated_in_research": "2026-05-25"
+    }
+  ],
+  "cross_competitor_insights": {
+    "newsletter_moat": {
+      "leaderboard": [
+        { "brand": "Asaas (Radar Asaas)", "subscribers": 42556, "editions": 16 },
+        { "brand": "Cora (Fala, Recruta!)", "subscribers": 16169, "editions": 3 },
+        { "brand": "Conta Simples (CS News)", "subscribers": 9193, "editions": 2 },
+        { "brand": "Nubank (NuHeadlines)", "subscribers": "Active PT+EN", "editions": "Many" },
+        { "brand": "Stone", "subscribers": 0, "editions": 0 }
+      ],
+      "takeaway": "Single most underrated competitive asymmetry: Nubank has 5.97M followers and zero LinkedIn newsletter subs; Asaas has 147K followers and 42,556. The contested moat for Dindix is the customer-facing newsletter (no one has built one well yet at scale)."
+    },
+    "founder_visibility": {
+      "high": ["Conta Simples (Tognini + Gottschalk active on personal profiles, amplified to brand)", "Nubank (Vélez referenced systematically, amplified from personal)"],
+      "absent": ["Stone (Street + Pontes invisible)", "Asaas (Garcia Paes invisible)", "Cora (Senra by-proxy only)"],
+      "takeaway": "60% of the competitive set has invisible founders. This is a clear, cheap, high-leverage opportunity for Dindix from day one."
+    },
+    "ai_positioning": {
+      "leader": "Conta Simples — Claude integration April 29 2026",
+      "takeaway": "First-mover positioning for AI-in-finance is essentially uncontested at the brand level in Brazilian fintech (only Conta Simples is publishing about it). Dindix has a 6-12 month window."
+    },
+    "instagram_repositioning_trend": {
+      "examples": ["Asaas (March/April 2026 brand refresh)", "Stone (May 2026 rebrand + 18-post feed reset)", "Cora (offline, mid-rebrand)"],
+      "takeaway": "Three of five competitors are mid-Instagram-transition in Q2 2026. Dindix launching with a coherent Instagram from day one would skip the rebrand-pain phase."
+    },
+    "brand_platform_maturity_tiers": {
+      "tier_1_fully_codified": ["Stone (Jeito Stone + 5 valores + published book + Green Angels operating model)", "Nubank (Faz valer + Day One + purple monoculture)"],
+      "tier_2_distinctive_but_underbuilt": ["Cora (Corajosers + Baccarelli; under-published)", "Conta Simples (sharp narrative; needs scale)"],
+      "tier_3_repositioning": ["Asaas (mid-refresh; two taglines active)"]
+    }
+  },
+  "matrix_dimensions_observed": [
+    "Channel scale (LinkedIn followers, Instagram followers)",
+    "Newsletter ownership (subs, editions)",
+    "Posting cadence (posts/week)",
+    "Executive visibility (founder activation)",
+    "Brand language (proprietary terms)",
+    "Visual identity (color, system maturity)",
+    "Content pillar mix",
+    "Sponsorship strategy",
+    "Audience tier architecture",
+    "Talent function growth signals"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-05-26T00:00:00Z",
+  "last_source_update": "2026-05-25",
+  "context": "Working FAQ for Dindix MVP scope: Onboarding PF and PJ, Conta PJ, Conta PF, TED. Source xlsx tracks STATUS (DONE / IN VALIDATION / EXCLUDE), DUDAS (open questions), and RACI ownership. Companion site referenced: https://dindixsite.netlify.app/#",
+  "statuses": ["DONE", "IN VALIDATION", "EXCLUDE"],
+  "categories": ["Sobre a Dindix", "Abertura de Conta de Pagamento", "Gestão da Conta de Pagamento", "Transferências (TED)", "Conta PF", "Segurança e Acessos", "Atendimento"],
+  "summary": {
+    "total_items": 33,
+    "done": 14,
+    "in_validation": 14,
+    "excluded": 3,
+    "drafting": 2
+  },
+  "items": [
+    { "id": "fq-001", "category": "Sobre a Dindix", "status": "IN VALIDATION", "owner": "MARKETING", "question": "O que é Dindix?", "answer": "TBD", "open_question": "" },
+    { "id": "fq-002", "category": "Sobre a Dindix", "status": "DONE", "owner": "PRODUCTO", "question": "A conta Dindix PJ tem alguma tarifa?", "answer": "Não, a conta Dindix PJ é uma conta de pagamento totalmente gratuita." },
+    { "id": "fq-003", "category": "Sobre a Dindix", "status": "IN VALIDATION", "owner": "LEGAL", "question": "Quais são os documentos necessários para abrir uma conta Dindix PJ? Onde obtê-los?", "answer": "Para a análise de abertura, pedimos o envio digital dos seguintes documentos:\n• Documento de constituição: Contrato Social (última alteração), Estatuto Social ou Requerimento de Empresário/MEI.\n• Comprovante de Inscrição e Situação Cadastral: O cartão CNPJ emitido pela Receita Federal com status 'Ativo'.\n• Documentos de Identificação: RG ou CNH (originais e dentro da validade) de todos os sócios e representantes legais.\n• Comprovante de faturamento: Relatório dos últimos 12 meses, assinado pelo contador da empresa ou representante legal.\n\nÉ possível emitir o documento de Situação Cadastral no site oficial da Receita Federal.", "open_question": "Validar com Legal" },
+    { "id": "fq-004", "category": "Sobre a Dindix", "status": "IN VALIDATION", "owner": "LEGAL/COMPLIANCE/OPERATIONS", "question": "Como checar o status da abertura da minha conta?", "answer": "Depois de completar seu cadastro para a abertura de conta, a nossa equipe avaliará o seu pedido e os documentos enviados. Em até ___ dias úteis, você receberá uma atualização sobre a aprovação e criação de sua conta, bem como sobre os próximos passos.", "open_question": "Como é nosso fluxo de análise de abertura de conta? Em quantos dias?" },
+    { "id": "fq-005", "category": "Sobre a Dindix", "status": "DONE", "owner": "LEGAL", "question": "Quem pode abrir a conta?", "answer": "A solicitação da abertura de sua conta Dindix PJ deverá ser feita obrigatoriamente por:\n\n1. Sócios-Administradores: Conforme poderes estipulados na cláusula de administração do contrato social.\n2. Procuradores: Representantes com procuração válida que autorize expressamente a abertura e movimentação de contas em instituições financeiras.", "open_question": "Validar com Legal" },
+    { "id": "fq-006", "category": "Sobre a Dindix", "status": "IN VALIDATION", "owner": "GUILHERME", "question": "Posso ter mais de uma pessoa com o mesmo perfil?", "answer": "Sim, dentro dos perfis disponibilizados é possível cadastrar mais de uma pessoa com o mesmo perfil. A Dindix PJ permite que a sua empresa disponibilize perfis com diferentes acessos e alçadas à conta." },
+    { "id": "fq-007", "category": "Sobre a Dindix", "status": "DONE", "owner": "", "question": "Como criar e gerenciar perfis de acesso?", "answer": "Dentro de seu perfil, você poderá fazer a gestão de usuários na sessão de Segurança e Privacidade, onde poderá administrar quais dispositivos e usuários estão conectados, bem como a alçada e limites de cada perfil. Os acessos são por funcionalidade, o que significa que você poderá criar perfis com acessos a operações distintas." },
+
+    { "id": "fq-008", "category": "Abertura de Conta de Pagamento", "status": "DONE", "owner": "LEGAL", "question": "Qual é o tipo de conta Dindix oferece?", "answer": "A conta Dindix PJ é uma conta de pagamento. Ela permite a realização de saques, pagamentos de contas e transferências entre contas mantidas na mesma instituição e em outras instituições de pagamento ou instituições financeiras (TED e DOC)." },
+    { "id": "fq-009", "category": "Abertura de Conta de Pagamento", "status": "DONE", "owner": "OPERATIONS BRASIL + MBLABS", "question": "Posso ter mais de uma conta PJ?", "answer": "Sim, você pode abrir mais de uma conta Dindix PJ. Para isso, entre em www.la-finteca.com.br e clique em Abrir Conta. Para adicionar contas para outros colaboradores: Perfil > Segurança e Privacidade > Gestão de Usuários.", "open_question": "Validar com MBLabs e Operations como abrir mais de uma, se passa pelo mesmo processo." },
+    { "id": "fq-010", "category": "Abertura de Conta de Pagamento", "status": "DONE", "owner": "PRODUCTO", "question": "Eu posso sacar o dinheiro em algum caixa eletrônico?", "answer": "Ainda não é possível acessar nossa conta a partir de um caixa eletrônico. Estamos trabalhando nisso! Por enquanto, para sacar dinheiro, você precisará fazer uma transferência para outra conta de sua própria titularidade em outro banco e providenciar o saque através de seus caixas eletrônicos mais próximos." },
+    { "id": "fq-011", "category": "Abertura de Conta de Pagamento", "status": "DONE", "owner": "PRODUCTO", "question": "O saldo parado da minha conta tem rendimento?", "answer": "Não. Por enquanto, a Conta Dindix PJ ainda não tem investimentos atrelados a ela." },
+    { "id": "fq-012", "category": "Abertura de Conta de Pagamento", "status": "DONE", "owner": "PRODUCTO", "question": "Como cancelar minha conta?", "answer": "Para cancelar sua Conta Dindix PJ:\n1. Início > Perfil\n2. Cancelar conta\n\nSiga os passos orientados nas telas seguintes. Nossa equipe entrará em contato com o representante da conta. Se a conta estiver com saldo no momento da solicitação, você deverá transferir o saldo para outra conta e remover suas chaves Pix." },
+    { "id": "fq-013", "category": "Abertura de Conta de Pagamento", "status": "IN VALIDATION", "owner": "MBLABS + LEGAL", "question": "Houve modificação no quadro de pessoas com acesso à conta, como faço para cancelar somente um acesso?", "answer": "Para gerenciar acessos de usuários:\n1. Início > Perfil\n2. Em Segurança e Privacidade, busque a opção Gestão de Perfis ou Gestão de Usuários para alterar ou cancelar perfis." },
+    { "id": "fq-014", "category": "Abertura de Conta de Pagamento", "status": "IN VALIDATION", "owner": "OPERATIONS BRASIL", "question": "Como contesto uma transação não reconhecida?", "answer": "Para contestar transações não reconhecidas:\n1. Entrar em Extrato\n2. Selecionar a transação que não reconhece\n3. Clique em contestar transação\n\nNossa equipe avaliará o caso e entrará em contato caso necessário. Em até ___ dias daremos um posicionamento.", "open_question": "Validar com Operações Brasil qual será o prazo" },
+    { "id": "fq-015", "category": "Abertura de Conta de Pagamento", "status": "DRAFTING", "owner": "", "question": "Como incluir novos acessos a pessoas?", "answer": "" },
+    { "id": "fq-016", "category": "Abertura de Conta de Pagamento", "status": "DRAFTING", "owner": "", "question": "Minha solicitação foi reprovada. O que fazer?", "answer": "Se você quiser entender mais detalhes do motivo de reprovação, entre em contato com nossa equipe através dos canais de atendimento no site." },
+    { "id": "fq-017", "category": "Abertura de Conta de Pagamento", "status": "EXCLUDE", "owner": "", "question": "Posso reabrir uma conta encerrada?", "answer": "" },
+    { "id": "fq-018", "category": "Abertura de Conta de Pagamento", "status": "DONE", "owner": "", "question": "A Dindix aceita empresas de todos os segmentos? Há restrições de CNAE?", "answer": "A Dindix não possui restrições de CNAE e está aberta a empresas de todos os segmentos. Para garantir um ambiente seguro, realizamos um processo de avaliação cadastral e de compliance (KYC) no momento da abertura da conta, conforme exigido pela regulamentação vigente." },
+    { "id": "fq-019", "category": "Abertura de Conta de Pagamento", "status": "EXCLUDE", "owner": "", "question": "Empresas em recuperação judicial podem abrir conta?", "answer": "" },
+    { "id": "fq-020", "category": "Abertura de Conta de Pagamento", "status": "DONE", "owner": "", "question": "Existe cobrança por TED recebida?", "answer": "Não existe cobrança por TED recebidas, apenas pelas pagas." },
+    { "id": "fq-021", "category": "Abertura de Conta de Pagamento", "status": "DONE", "owner": "", "question": "Existe cobrança por inatividade de conta?", "answer": "Não. A Conta PJ Dindix não tem mensalidade. A cobrança é feita de acordo com os serviços utilizados (por exemplo, envio de TEDs). Se a conta está inativa, não haverá cobrança." },
+    { "id": "fq-022", "category": "Abertura de Conta de Pagamento", "status": "EXCLUDE", "owner": "", "question": "Como serei informado sobre mudanças de tarifas?", "answer": "" },
+
+    { "id": "fq-023", "category": "Gestão da Conta de Pagamento", "status": "IN VALIDATION", "owner": "PRODUCTO", "question": "Onde encontrar o comprovante de transferência?", "answer": "No seu extrato, selecione a transação que gostaria de obter o comprovante e clique em 'Visualizar comprovante'." },
+    { "id": "fq-024", "category": "Gestão da Conta de Pagamento", "status": "IN VALIDATION", "owner": "PRODUCTO", "question": "Como cadastrar contatos para transferência?", "answer": "" },
+    { "id": "fq-025", "category": "Gestão da Conta de Pagamento", "status": "IN VALIDATION", "owner": "PRODUCTO/FINANÇAS", "question": "Existe limite de valor?", "answer": "Não existe limite de valor para as transferências tipo TED.", "open_question": "Não vamos limitar? O BACEN não impõe nenhum limite para transações de TED. Observação: em casos específicos envolvendo IPs não autorizadas ou que usam serviços tecnológicos terceirizados, o Banco Central estipulou um limite de R$15.000 por operação de TED." },
+    { "id": "fq-026", "category": "Gestão da Conta de Pagamento", "status": "DONE", "owner": "PRODUCTO", "question": "Qual é o horário limite para que a transferência caia no mesmo dia?", "answer": "Para que a transferência caia no mesmo dia, ela precisa ser realizada até às 17h do mesmo dia. Depois desse horário, você pode programar uma transferência para o próximo dia." },
+    { "id": "fq-027", "category": "Gestão da Conta de Pagamento", "status": "DONE", "owner": "OPERATIONS BRASIL", "question": "Quanto tempo demora para cair?", "answer": "Uma transferência via TED costuma cair na conta do destinatário em poucos minutos, podendo levar até 1 hora, desde que seja realizada em um dia útil, entre 7h30 e 16h30. Os valores aportados por TED serão disponibilizados no mesmo dia útil quando creditados até as 16h30; no dia útil seguinte para créditos após esse horário. O T&C prevê até 17h para processamento.", "note": "Frase copiada do BACEN" },
+    { "id": "fq-028", "category": "Gestão da Conta de Pagamento", "status": "IN VALIDATION", "owner": "PRODUCTO", "question": "Quais são as taxas?", "answer": "TBD" },
+    { "id": "fq-029", "category": "Gestão da Conta de Pagamento", "status": "DONE", "owner": "", "question": "Após o cancelamento da conta, o que acontece com o saldo remanescente?", "answer": "Antes de solicitar o cancelamento da conta, você deverá providenciar a transferência do saldo remanescente para outra conta sua via transferência." },
+    { "id": "fq-030", "category": "Gestão da Conta de Pagamento", "status": "DONE", "owner": "", "question": "Existe saldo mínimo obrigatório?", "answer": "Não existe saldo mínimo ou limite de saldo na Conta PJ Dindix." },
+    { "id": "fq-031", "category": "Gestão da Conta de Pagamento", "status": "DRAFTING", "owner": "", "question": "Como faço um aporte de saldo na conta?", "answer": "Para colocar dinheiro na conta, é necessário fazer uma transferência via Pix ou TED desde uma outra conta à sua conta Dindix PJ." },
+    { "id": "fq-032", "category": "Gestão da Conta de Pagamento", "status": "DRAFTING", "owner": "", "question": "Como recebo uma TED de outra instituição? Preciso fazer algo?", "answer": "" },
+    { "id": "fq-033", "category": "Gestão da Conta de Pagamento", "status": "DRAFTING", "owner": "", "question": "É possível receber TEDs fora do horário bancário?", "answer": "Não, as TEDs são realizadas e recebidas apenas na janela de transferência que determina o Banco Central, das 10h às 17h. As TEDs realizadas fora desse horário serão automaticamente agendadas para o próximo dia útil." },
+    { "id": "fq-034", "category": "Gestão da Conta de Pagamento", "status": "DRAFTING", "owner": "", "question": "Meu extrato pode ser usado como documento contábil?", "answer": "" },
+    { "id": "fq-035", "category": "Gestão da Conta de Pagamento", "status": "DONE", "owner": "", "question": "Em quais formatos posso exportar meu extrato?", "answer": "Você pode exportar seu extrato em PDF ou CSV." },
+
+    { "id": "fq-036", "category": "Conta PF", "status": "IN VALIDATION", "owner": "", "question": "A conta tem mensalidade?", "answer": "Não, a conta Dindix PF é totalmente gratuita." },
+    { "id": "fq-037", "category": "Conta PF", "status": "IN VALIDATION", "owner": "", "question": "A conta Dindix PF é Conta Corrente ou Conta Poupança?", "answer": "A conta Dindix PF é uma conta de pagamento. Permite saques, pagamentos de contas e transferências entre contas mantidas na mesma instituição e em outras instituições de pagamento ou financeiras (TED e DOC).", "note": "Original wording referred to PJ — corrected to PF for this category." },
+    { "id": "fq-038", "category": "Conta PF", "status": "IN VALIDATION", "owner": "", "question": "Posso receber salário nela?", "answer": "Sim, apesar de não ser uma conta-salário, você pode receber o salário na sua conta Dindix PF de duas formas: a empresa pode cadastrar o envio do seu salário para a conta Dindix PF, ou você pode configurar uma portabilidade automática.", "open_question": "BACEN autoriza pagamento de salário pela conta, apesar da categoria não ser 'conta-salário'. Precisamos gerar algum relatório especial por se tratar de portabilidade ou de salário?" },
+
+    { "id": "fq-039", "category": "Segurança e Acessos", "status": "IN VALIDATION", "owner": "MARKETING + OPERATIONS BRASIL", "question": "Como entro em contato com o Dindix?", "answer": "Nossa equipe de atendimento está disponível 24/7.\n• SAC: (11) 5000-5000 (São Paulo e região metropolitana) ou 0800 500 0000 (demais localidades).\n• Ouvidoria: (11) 5000-5000 / 0800 500 0000.", "open_question": "Atualizar números; teremos atendimento por chat ou e-mail? Qual é o operacional por trás?" },
+    { "id": "fq-040", "category": "Segurança e Acessos", "status": "DRAFTING", "owner": "", "question": "O que fazer se suspeitar que minha conta foi acessada indevidamente?", "answer": "Em caso de transações não autorizadas, nossa equipe de atendimento está disponível 24/7. Reporte qualquer transação suspeita pelos canais SAC (11) 5000-5000 ou 0800 500 0000." },
+    { "id": "fq-041", "category": "Segurança e Acessos", "status": "DRAFTING", "owner": "", "question": "Como funciona o bloqueio de emergência da conta?", "answer": "" },
+    { "id": "fq-042", "category": "Segurança e Acessos", "status": "DRAFTING", "owner": "", "question": "A Dindix tem cobertura do FGC?", "answer": "" },
+    { "id": "fq-043", "category": "Segurança e Acessos", "status": "DRAFTING", "owner": "", "question": "Como a Dindix protege meus dados?", "answer": "" },
+
+    { "id": "fq-044", "category": "Atendimento", "status": "DRAFTING", "owner": "", "question": "Qual o prazo de resposta da Ouvidoria?", "answer": "" },
+    { "id": "fq-045", "category": "Atendimento", "status": "DRAFTING", "owner": "", "question": "Como registro uma reclamação formal?", "answer": "" },
+    { "id": "fq-046", "category": "Atendimento", "status": "DRAFTING", "owner": "", "question": "A Dindix está sujeita à regulação do Banco Central?", "answer": "" }
+  ],
+  "gaps": {
+    "list_of_missing_questions": [
+      "Como é feito o encerramento da conta? Qual o prazo para receber o saldo remanescente?",
+      "Como recebo uma TED de outra instituição? Preciso fazer algo?",
+      "O que acontece com TEDs recebidas fora do horário bancário?",
+      "Meu extrato pode ser usado como documento contábil?",
+      "Como funciona o bloqueio de emergência da conta?",
+      "A Dindix tem cobertura do FGC?",
+      "Como a Dindix protege meus dados?",
+      "Qual o prazo de resposta da Ouvidoria?",
+      "Como registro uma reclamação formal?"
+    ]
+  },
+  "ownership_distribution": {
+    "MARKETING": ["fq-001", "fq-039"],
+    "LEGAL": ["fq-003", "fq-005", "fq-008", "fq-013"],
+    "LEGAL/COMPLIANCE/OPERATIONS": ["fq-004"],
+    "PRODUCTO": ["fq-002", "fq-010", "fq-011", "fq-012", "fq-023", "fq-024", "fq-026", "fq-028"],
+    "OPERATIONS BRASIL": ["fq-014", "fq-027"],
+    "OPERATIONS BRASIL + MBLABS": ["fq-009"],
+    "MBLABS + LEGAL": ["fq-013"],
+    "GUILHERME": ["fq-006"],
+    "PRODUCTO/FINANÇAS": ["fq-025"],
+    "(unassigned)": ["fq-007", "fq-015", "fq-016", "fq-017", "fq-018", "fq-019", "fq-020", "fq-021", "fq-022", "fq-029", "fq-030", "fq-031", "fq-032", "fq-033", "fq-034", "fq-035", "fq-036", "fq-037", "fq-038", "fq-040", "fq-041", "fq-042", "fq-043", "fq-044", "fq-045", "fq-046"]
+  },
+  "companion_url": "https://dindixsite.netlify.app/#",
+  "source_files": ["sources/FAQ Dindix 25052026.xlsx"]
+}

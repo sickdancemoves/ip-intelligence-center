@@ -1,0 +1,123 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-05-26T00:00:00Z",
+  "identity": {
+    "name": "Dindix",
+    "essence": "Uma Conta PJ. Considerada.",
+    "essence_note": "Not a tagline. A standard. The single idea every product decision, copy line, and design choice must earn.",
+    "mission": "Make a Conta PJ that a Brazilian finance team would choose to keep open.",
+    "vision": "A Brazilian business landscape where financial operations are treated as a craft — and the tools reflect that.",
+    "promise": "Pix, TED, boletos, and the day-to-day movement of money, in one well-considered account.",
+    "tagline_launch": "Conta PJ, made with taste.",
+    "value_proposition": "An operating layer that fits inside a multi-bank reality — not another bank account trying to replace them.",
+    "personality": "30s Brazilian finance specialist. Trained internationally, returned with taste. Reads Piauí and Valor in the same week. Doesn't pitch. Makes one precise observation and lets the room come to them.",
+    "archetype": "Specialist-challenger. Peer relationship by shared craft.",
+    "personality_traits": [
+      "Confidence without theatre",
+      "Modernity without trendiness",
+      "Sharpness without aggression",
+      "Wit without performance"
+    ],
+    "tone_of_voice": "Piauí register, not advertising Portuguese. The brand speaks as a practitioner to a practitioner — never as a brand speaking down to a customer."
+  },
+  "values": [
+    { "name": "Bem feito", "description": "Every detail is a decision." },
+    { "name": "Clareza, não simplicidade", "description": "Names things accurately." },
+    { "name": "Brasileira, sem performance", "description": "Brazilian by substance." },
+    { "name": "Discrição como força", "description": "The work carries the argument." },
+    { "name": "Crescer por profundidade", "description": "New products, same character." }
+  ],
+  "market_context": {
+    "competitive_environment": "Stone (loud coach), Cora (warm utility), Asaas (operator's SaaS), Nubank PJ (product team voice), C6 (corporate-glossy). All compete for bank principalidade. All perform energy, warmth, or aspiration. None own editorial restraint or taste.",
+    "core_insight": "Brazil digitized payments faster than it could digitize financial control. The unmet need is not another bank account — it's an operating layer that fits inside a multi-bank reality without trying to replace it.",
+    "target_audience": {
+      "primary": "Finance teams at Brazilian PMEs — traditional businesses underserved by digital banks. CFOs, controllers, and ops leads who already operate across 4–6 bank accounts.",
+      "explicitly_not": ["MEI", "Autônomos"],
+      "buyer_recognition": "The buyer who recognizes craft because they practice it."
+    }
+  },
+  "positioning": {
+    "functional_benefits": "Pix, TED, boletos, agendamentos in one regulated account. Real-time balance. Statement export for reconciliation. Operates alongside existing banks — not instead of them.",
+    "emotional_benefits": "The relief of opening a tool made by someone who shares your professional standards. Recognition, not persuasion. 'This was made by someone who knows my Tuesday.'",
+    "discriminator": "Taste as the entire brand argument. No competitor treats their Conta PJ as a craft object. Dindix is the most well-considered account in the category — and the buyer can feel it in the first three seconds.",
+    "reasons_to_believe": [
+      "Operated by a licensed Brazilian payment institution (LaFinteca IP)",
+      "Direct Pix participant — not intermediated",
+      "Obsessive design discipline across every interface",
+      "The brand's editorial confidence is itself a proof point"
+    ]
+  },
+  "visual": {
+    "logo": {
+      "concept": "A symbol built from the combination of the letter 'D' and an abstract reference to the Brazilian flag.",
+      "concept_extended": "This fusion creates a distinctive mark that reflects deep knowledge of the Brazilian market, positioning Dindix as a bridge between global operations and local expertise.",
+      "versions": ["Horizontal (default)", "Vertical", "Icon"],
+      "color_variants": ["Positive (light bg)", "Negative (dark bg)", "Black", "White"]
+    },
+    "typography": {
+      "display": "Nunito Sans",
+      "body": "Nunito Sans",
+      "style_note": "Clean and geometric sans-serif that balances accessibility with technical precision."
+    },
+    "primary_colors": [
+      { "name": "Off White", "hex": "#F8F8F3", "rgb": "248, 248, 243", "pantone": "7527 C", "role": "Clarity and background balance" },
+      { "name": "Graphite",  "hex": "#212121", "rgb": "33, 33, 33",    "pantone": "419 C",  "role": "Structure and contrast" },
+      { "name": "Blue",      "hex": "#002DD1", "rgb": "0, 45, 209",     "pantone": "2728 C", "role": "Trust and technology" },
+      { "name": "Cyan",      "hex": "#00F9FF", "rgb": "0, 249, 245",    "pantone": "311 C",  "role": "Innovation and energy" }
+    ],
+    "gradient_systems": [
+      { "name": "Linear gradient", "rule": "Defined color order (Graphite → Blue → Cyan or Off White → Blue → Cyan), consistent 45° angle, no opacity changes. For controlled/institutional applications." },
+      { "name": "Freeform gradient", "rule": "Expressive and organic. Flexible composition and blending. All brand colors. For backgrounds and visual depth. Adds motion, richness, contemporary digital feel." }
+    ],
+    "photo_direction_note": "See embedded 'Photo Direction v3' for full visual treatment (image-heavy 8MB HTML)."
+  },
+  "voice_and_register": {
+    "operational_register_use": ["operação", "conciliação", "fluxo", "Pix", "TED", "boleto", "equipe financeira", "visibilidade", "agendamento"],
+    "no_go_list": [
+      "No samba / empreendedor mythology",
+      "No celebrity / influencers",
+      "No simplifica / descomplica / voar",
+      "No emojis, ever"
+    ],
+    "cultural_reference_stack": {
+      "spine": "Carhartt WIP",
+      "brain": "A24 / Mubi",
+      "skin": "Aesop",
+      "cool": "Off-White",
+      "roots": "Osklen / Granado"
+    }
+  },
+  "brand_architecture": {
+    "model": "House of Brands",
+    "structure": "Dindix standalone. LaFinteca implicit — legal footer only.",
+    "consistency": "One unified character across all products from launch."
+  },
+  "growth_arc": [
+    { "year": 1, "narrative": "This is what a Conta PJ should feel like." },
+    { "year": 3, "narrative": "This is what financial operations should feel like." },
+    { "year": 5, "narrative": "This is what business infrastructure should feel like." }
+  ],
+  "launch_posture": "'Conta PJ, made with taste.' Embrace the simplicity of MVP. Grow into specialist-challenger as the product deepens.",
+  "embeds": [
+    { "title": "Brand Platform — Three Views (Unilever Key + Brand Platform + Golden Circle)", "url": "/sources/dindix_brand_platform_three_views.html", "kind": "interactive_three_panel" },
+    { "title": "Brand Foundation — Unified Print", "url": "/sources/dindix_brand_unified_print.html", "kind": "print_layout" },
+    { "title": "Photo Direction v3", "url": "/sources/dindix_photo_direction_v3.html", "kind": "moodboard_8mb_image_heavy" },
+    { "title": "Competitive Brand Report v3", "url": "/sources/dindix_competitive_brand_report_v3.html", "kind": "competitive_analysis" }
+  ],
+  "figma_url": "(Local file: sources/Dindix Landing Page (Internal).fig — 5.2MB Figma file; open in Figma desktop)",
+  "source_files": [
+    "sources/Brand Guidelines - Dindix.pdf",
+    "sources/dindix_brand_foundation.pdf",
+    "sources/dindix_brand_platform_three_views.html",
+    "sources/dindix_brand_unified_print.html",
+    "sources/dindix_competitive_brand_report_v3.html",
+    "sources/dindix_photo_direction_v3.html",
+    "sources/dindix-brand-platform-matrix - Brand Platform Matrix.csv",
+    "sources/Dindix Landing Page (Internal).fig"
+  ],
+  "confidentiality": "All brand artifacts marked: CONFIDENTIAL · INTERNAL USE ONLY · MAY 2026 · LaFinteca Group",
+  "version_history": [
+    { "date": "2026-04-30", "milestone": "Brand Guidelines v1 (visual identity, logo system, color palette)" },
+    { "date": "2026-05-14", "milestone": "Brand Foundation finalized (essence, values, positioning, voice)" }
+  ]
+}

@@ -1,9 +1,7 @@
 node_modules/
-sources/
+/sources/
 .env
 .dev.vars
 .wrangler/
-public/sources/
-public/data/
 .DS_Store
 *.log

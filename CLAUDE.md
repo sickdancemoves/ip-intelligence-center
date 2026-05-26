@@ -48,11 +48,13 @@ These are surfaced explicitly because they're the unresolved-tensions in the cor
 
 ## Deployment
 
-- **Cloudflare Pages** project `ip-intelligence-center`, connected to this repo's `main` branch
-- **Pages Function** `functions/api/chat.js` is the Claude chat backend
-- **Secret:** `ANTHROPIC_API_KEY` (set via `wrangler pages secret put ANTHROPIC_API_KEY --project-name ip-intelligence-center`)
-- **KV namespaces** (optional but recommended): `RATELIMIT` (15 msgs/hr/IP), `CHATLOG` (30-day rolling log)
-- **AI Gateway** (optional): set `AI_GATEWAY_URL` in `wrangler.toml` `[vars]` for budget caps
+Current: **GitHub Pages**, serving `public/` from `main` at `https://sickdancemoves.github.io/ip-intelligence-center/`. Chat is gated behind `CHAT_ENABLED` (off by default) — the floating panel, the Ask section, and the header button are all omitted from the build when the flag is false. The Pages Function in `functions/api/chat.js` is dormant code; flip the flag and re-platform to Cloudflare Pages to re-enable it.
+
+- Asset paths are emitted relative (work at root or subpath) — see `rel()` helper in `scripts/build.mjs`.
+- `public/` is tracked end-to-end: `index.html`, `styles.css`, `app.js`, `design-tokens/`, `assets/fonts/`, `sources/*.html` (iframe embeds), `data/*.json` (for future chat).
+- Root `sources/` (raw PDFs / XLSX / proprietary docs) remains gitignored.
+
+To re-enable chat: `CHAT_ENABLED=true npm run build`, create a Cloudflare Pages project `ip-intelligence-center`, set secret `ANTHROPIC_API_KEY`, optionally create `RATELIMIT` + `CHATLOG` KV namespaces, optionally set `AI_GATEWAY_URL`.
 
 ## Brand voice (if responding as Dindix)
 

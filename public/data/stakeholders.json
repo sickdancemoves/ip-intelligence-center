@@ -1,0 +1,197 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-05-26T00:00:00Z",
+  "context": "Three questionnaires (V2, V3, V4) collected ~30 April 2026 as part of brand creation alignment. Same 9 questions, three respondents from leadership.",
+  "questions": [
+    { "id": 1, "label": "Identification", "prompt": "Name, role, relationship with the company." },
+    { "id": 2, "label": "Project Expectations", "prompt": "What do you expect this branding project to help resolve?" },
+    { "id": 3, "label": "About the Customer", "prompt": "How would you want the ideal customer to describe it in three words?" },
+    { "id": 4, "label": "About Identity", "prompt": "Describe the company in one sentence, without technical terms." },
+    { "id": 5, "label": "About Future Perception", "prompt": "How should clients/partners/investors perceive the company at launch?" },
+    { "id": 6, "label": "About Differentiation", "prompt": "What do you believe no competitor does as well as the company we are building?" },
+    { "id": 7, "label": "About Tone and Personality", "prompt": "If the company were a person, what would they be like?" },
+    { "id": 8, "label": "About Risks", "prompt": "What is the greatest risk of choosing the wrong brand identity at this stage?" },
+    { "id": 9, "label": "About the Future", "prompt": "In 5 years, how do you imagine the market will refer to the company?" }
+  ],
+  "respondents": [
+    {
+      "id": "omar",
+      "name": "Omar",
+      "role": "Head of Product",
+      "involvement": "All of: day-to-day operations, strategy, client relationships. \"I am part of it, and it's part of me.\"",
+      "responses": [
+        {
+          "question_id": 2,
+          "answer": "Position as reliable, strong payment institution. Build services around the initial payment scope: Pix payments, card acceptance, business accounts, end-user accounts, issuing cards, settlement payment advancement. Future: cross-border money sending, microcredits, credit cards, investments."
+        },
+        {
+          "question_id": 3,
+          "three_words": ["Smooth", "Reliable", "Intuitive"],
+          "elaboration": "Smooth = frictionless transactions, polished interface; Reliable = the bedrock of trust, 100% uptime, support always there; Intuitive = deceptively simple, complex backend with familiar UX."
+        },
+        {
+          "question_id": 4,
+          "answer": "We provide smooth, borderless payment solutions for local and international businesses. By combining software excellence with an intuitive API, we simplify complex integrations and high-tech requirements into a seamless experience."
+        },
+        {
+          "question_id": 5,
+          "answer": "The intersection of institutional strength and technical elegance. Reliable, safe, robust partner that gives confidence to investors while empowering merchants through top-notch tech and simple integrations."
+        },
+        {
+          "question_id": 6,
+          "answer": "A boutique payment powerhouse bridging high-level customization and technical excellence. Engineer bespoke solutions by transforming specific merchant requirements into enhanced technologies."
+        },
+        {
+          "question_id": 7,
+          "answer": "A young yet mature professional — relentless work ethic, hunger to achieve greatness. Natural formal respect, but 'without edges' — smooth and approachable. Lighthearted and deeply attentive. Dead serious about performance, incredibly easy to work with."
+        },
+        { "question_id": 8, "answer": "Market fit failure." },
+        { "question_id": 9, "answer": "As THE Payments company in Brasil." }
+      ],
+      "source_file": "sources/Questionario_Stakeholders_V2 (Omar).pdf"
+    },
+    {
+      "id": "diego",
+      "name": "Diego Ampuero",
+      "role": "Transitioning to Marketing Director",
+      "involvement": "Leads marketing across all business units. Cross-functional with sales, product, leadership. Defines positioning and communications.",
+      "responses": [
+        {
+          "question_id": 2,
+          "answer": "A sharp, based understanding of the Brazilian market and our future competitive landscape, so we can build a brand that resonates with our target audience and clearly stands out. A strategic communication framework: how we position, how we speak, what we emphasize, how we avoid blending into a saturated financial services space."
+        },
+        {
+          "question_id": 3,
+          "three_word_groups": [
+            { "words": ["Different", "Modern", "Relevant"], "elaboration": "A new way of offering financial services in a traditional, predictable category. Not just another financial provider — a new benchmark." },
+            { "words": ["Uncompromisingly Reliable", "Transparent", "Solid"], "elaboration": "We don't overpromise. We deliver consistently. Operational clarity and financial control without theatrics." },
+            { "words": ["Insider", "Knowledgeable", "Built for finance teams"], "elaboration": "Understands the mechanics of finance teams deeply. Designs around real operational workflows, not marketing narratives." }
+          ]
+        },
+        {
+          "question_id": 4,
+          "answer": "We help B2B companies manage their financial operations in a simpler way — reducing unnecessary complexity and giving them clarity and control over their daily cash flow."
+        },
+        {
+          "question_id": 5,
+          "answer": "Unexpected in its branding, yet serious in its execution. A fresh, intelligent player in a traditionally conservative industry. Modern without compromising credibility."
+        },
+        {
+          "question_id": 6,
+          "answer": "Simplicity. Radical clarity. Where others compete on feature lists, buzzwords, or aesthetic branding, we compete on precision and relevance. We will not overpromise, overdesign, or oversell."
+        },
+        {
+          "question_id": 7,
+          "answer": "Mid-30s to early-40s fintech professional. International background, ready to make local impact. Experienced but not rigid. Confident without arrogance. Intelligent without being abstract. Professional, sharp, modern. Approachable but never casual."
+        },
+        {
+          "question_id": 8,
+          "answer": "Becoming indistinguishable from the rest of the market. If the identity is too generic, we will blend into industry noise and weaken preference from day one."
+        },
+        {
+          "question_id": 9,
+          "answer": "\"They redefined what a modern payment institution should look like.\" \"They earned principal relationships because they understood our business better than anyone else.\" \"They didn't grow by expanding randomly — they built a disciplined, high-credibility platform that became a reference.\""
+        }
+      ],
+      "source_file": "sources/Questionario_Stakeholders_V3 (Diego).pdf"
+    },
+    {
+      "id": "dima",
+      "name": "Dima Rukin",
+      "role": "Founder & CEO",
+      "responses": [
+        {
+          "question_id": 2,
+          "answer": "Define who we are institutionally. We are building a regulated financial institution, not a short-term fintech. The brand must reflect strength, clarity, and long-term ambition. Position us for scale, trust, and expansion beyond payments."
+        },
+        {
+          "question_id": 3,
+          "three_words": ["Disciplined", "Reliable", "Strategic"],
+          "elaboration": "A company that understands risk, scale, and long-term partnership."
+        },
+        {
+          "question_id": 4,
+          "answer": "We build financial infrastructure that allows businesses to move money efficiently and grow with confidence."
+        },
+        {
+          "question_id": 5,
+          "answer": "A serious, well-structured institution with international standards. Not experimental. Not opportunistic. Structured and credible from day one."
+        },
+        {
+          "question_id": 6,
+          "answer": "Institutional mindset with entrepreneurial speed. Most competitors are either traditional and slow, or fast but fragile. We combine regulatory strength, technical capability, and disciplined execution."
+        },
+        {
+          "question_id": 7,
+          "answer": "Confident. Measured. Clear. Professional but not bureaucratic. Ambitious but not loud. A leader that listens and executes."
+        },
+        {
+          "question_id": 8,
+          "answer": "Looking like just another fintech. If we appear superficial or trend-driven, we undermine long-term trust."
+        },
+        {
+          "question_id": 9,
+          "answer": "A reference institution in Brazil. A company that scaled responsibly, built trust with regulators and partners, and became a natural choice for serious businesses."
+        }
+      ],
+      "source_file": "sources/Questionario_Stakeholders_V4 (Dima).pdf"
+    }
+  ],
+  "aggregated_themes": [
+    {
+      "theme": "Anti-fintech-superficiality consensus",
+      "supporting_quotes": [
+        { "respondent": "dima",  "quote": "Looking like just another fintech... we undermine long-term trust." },
+        { "respondent": "diego", "quote": "Becoming indistinguishable from the rest of the market." },
+        { "respondent": "omar",  "quote": "Market fit failure." }
+      ],
+      "takeaway": "All three stakeholders identify generic/superficial brand as the #1 risk. This unanimity authorized the brand team to go anti-emoji, anti-celebrity, anti-empreendedor-mythology — the no-go list isn't a quirk, it's a leadership mandate."
+    },
+    {
+      "theme": "Reliability as table stakes (all three agree)",
+      "supporting_quotes": [
+        { "respondent": "omar",  "quote": "Reliable defines the trust... 100% uptime." },
+        { "respondent": "diego", "quote": "Uncompromisingly Reliable. Transparent. Solid." },
+        { "respondent": "dima",  "quote": "Disciplined. Reliable. Strategic." }
+      ],
+      "takeaway": "Reliability appears in every stakeholder's three-words. It's the only value all three agreed on without prompting."
+    },
+    {
+      "theme": "DIVERGENCE — Target audience",
+      "supporting_quotes": [
+        { "respondent": "omar",  "quote": "Local and international businesses... borderless payment solutions." },
+        { "respondent": "diego", "quote": "Built for finance teams. Understands mechanics of finance teams deeply." },
+        { "respondent": "dima",  "quote": "Serious businesses... regulated financial institution." }
+      ],
+      "takeaway": "Omar leans international/API/merchants; Diego leans finance teams at B2B PMEs; Dima leans institutional/regulator-credible. The brand foundation (May 2026) resolved toward Diego's framing — 'Finance teams at Brazilian PMEs, NOT MEI, NOT autônomos.'"
+    },
+    {
+      "theme": "DIVERGENCE — Personality register",
+      "supporting_quotes": [
+        { "respondent": "omar",  "quote": "Young yet mature... lighthearted and deeply attentive... 'without edges,' smooth and approachable." },
+        { "respondent": "diego", "quote": "Mid-30s to early-40s... confident without arrogance, intelligent without being abstract. Approachable but never casual." },
+        { "respondent": "dima",  "quote": "Confident. Measured. Clear. Professional but not bureaucratic. Ambitious but not loud." }
+      ],
+      "takeaway": "Three different registers: Omar = smooth/approachable, Diego = sharp/professional, Dima = measured/institutional. The brand foundation's 'Piauí register, specialist-challenger, peer-to-peer by shared craft' is closer to Diego's register, with Dima's restraint baked in."
+    },
+    {
+      "theme": "5-year vision spread",
+      "supporting_quotes": [
+        { "respondent": "omar",  "quote": "THE Payments company in Brasil." },
+        { "respondent": "diego", "quote": "Redefined what a modern payment institution should look like... became a reference." },
+        { "respondent": "dima",  "quote": "A reference institution in Brazil." }
+      ],
+      "takeaway": "All three want category leadership in Brazil, but Omar emphasizes payments depth, Diego emphasizes redefinition of the category, Dima emphasizes institutional reference status. The brand's Y5 narrative ('This is what business infrastructure should feel like') sits closest to Diego's framing."
+    }
+  ],
+  "implications_for_dashboard": [
+    "The questionnaires are alignment-revealing tools as much as alignment-confirming ones",
+    "Where stakeholders agreed (reliability, anti-fintech-superficiality), the brand foundation went deeper",
+    "Where stakeholders diverged (target, register), the brand foundation made a choice — Diego's finance-teams framing won the target debate"
+  ],
+  "source_files": [
+    "sources/Questionario_Stakeholders_V2 (Omar).pdf",
+    "sources/Questionario_Stakeholders_V3 (Diego).pdf",
+    "sources/Questionario_Stakeholders_V4 (Dima).pdf"
+  ]
+}
