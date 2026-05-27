@@ -91,5 +91,16 @@
     "(unassigned)": ["fq-007", "fq-015", "fq-016", "fq-017", "fq-018", "fq-019", "fq-020", "fq-021", "fq-022", "fq-029", "fq-030", "fq-031", "fq-032", "fq-033", "fq-034", "fq-035", "fq-036", "fq-037", "fq-038", "fq-040", "fq-041", "fq-042", "fq-043", "fq-044", "fq-045", "fq-046"]
   },
   "companion_url": "https://dindixsite.netlify.app/#",
-  "source_files": ["sources/FAQ Dindix 25052026.xlsx"]
+  "source_files": ["sources/FAQ Dindix 25052026.xlsx"],
+  "key_findings_v3": [
+    "FAQ doesn't yet reflect the v3 reconciled ICP: no questions specifically address iGaming/cross-border/creator-economy operator concerns (settlement timing, batch reconciliation, SPA compliance, MEI ceiling).",
+    "v3 vocabulary 'Pix Direto' / 'Pix-native' / 'tesouraria Pix' / 'operações de pagamento B2B' is absent from current FAQ language — opportunity to align FAQ vocabulary to the v3 strategic position.",
+    "Trigger-driven acquisition (v3) implies the FAQ is a capture surface for users arriving at high-intent trigger moments. Current FAQ optimizes for post-signup questions, not trigger-moment qualifying questions ('Can I open an account if my SPA license just got approved?', 'What's your Pix batch settlement window?').",
+    "Q fq-028 ('Quais são as taxas? TBD') still unresolved — pricing is a Phase 1 (v3) deliverable since CFO buyers evaluate cost-saving outcomes."
+  ],
+  "watch_list_v3": [
+    { "trigger": "Vertical-specific FAQ additions", "signal": "FAQ expanded with iGaming/eCom/import-export/creator-economy specific questions by M1 launch", "implication": "Without these, the FAQ doesn't serve the v3 reconciled ICP — trigger-moment users will bounce", "source": "v3 §6 personas" },
+    { "trigger": "Pricing FAQ (fq-028) resolution", "signal": "Producto resolves 'Quais são as taxas?' TBD by Phase 1 deadline (Q4 2026)", "implication": "CFO buyers evaluate cost-saving outcomes; missing pricing is a Phase 1 blocker", "source": "v3 §11" },
+    { "trigger": "FAQ vocabulary alignment with v3 strategic position", "signal": "Marketing audits FAQ for 'Pix Direto', 'operações de pagamento B2B', 'tesouraria Pix' usage", "implication": "FAQ vocabulary should reinforce the v3 strategic position; mismatch dilutes brand register", "source": "v3 §9 brand register" }
+  ]
 }

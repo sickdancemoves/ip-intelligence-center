@@ -1,113 +1,172 @@
 {
-  "version": "1.0",
-  "generated_at": "2026-05-26T00:00:00Z",
-  "source_note": "Extracted from 'LF Marketing - B2B Digital Bank Research v2.pdf' (44 pages, April 2026). PDF was image-heavy; text extraction recovered ~10,700 chars of slide-headlines + key data points but missed embedded chart imagery. Numbers below are direct quotes from the document.",
-  "market_overview": "Brazil's digital banking landscape: 80% of total banking operations were digital in 2023 (up from 54% in 2014). By end-2023, Brazilians held an average of 6 accounts per person (vs. 3.5 in 2020). Loyalty is conditional — 16% of SMEs changed their main business bank in the last year. 43% of credit-denied businesses say they would consider switching banks after that experience.",
+  "version": "1.1",
+  "generated_at": "2026-05-26T19:00:00Z",
+  "source_note": "v1.0 extracted from 'LF Marketing - B2B Digital Bank Research v2.pdf' (44 pages, April 2026). v1.1 (May 2026) integrates the B2B Digital Bank Research v3 (May 2026) — adds regulatory tailwind, Pix paradox, corrected Visa stat, fresh vertical sizing. PDF was image-heavy; v3 supersedes v2 stats where they conflict.",
+  "market_overview": "Brazil's digital banking landscape: 80% of total banking operations were digital in 2023 (up from 54% in 2014). By end-2023, Brazilians held an average of 6 accounts per person (vs. 3.5 in 2020). Multi-bank is structural — 70M+ Open Finance consents across ~1/3 of the banked population. Loyalty is conditional but trigger-driven (not awareness-driven): 43% of credit-denied SMEs consider switching banks; only 16% actually do.",
+  "v3_central_thesis": {
+    "label": "The Pix paradox · v3 May 2026",
+    "headline": "Brazil built the rails before it built the readouts.",
+    "body": "B2B Pix transactions grew 50% YoY in March 2025 — the fastest-growing Pix segment by value — and now account for 46% of total Pix value despite being only ~3% of transaction count. BCB only began publishing inter-sector Pix flow data (EPAE — Estatísticas de Pagamentos por Atividade Econômica) in October 2025, five years after Pix launched. Until late 2025, Brazilian businesses had no standardized way to read inter-sector Pix flows. Finance teams absorb volume their tooling was never designed to reconcile.",
+    "source": "BCB Monetary Policy Report Dec 2025; PCMI 2025"
+  },
   "kpis": [
-    { "label": "Digital banking ops share (BR, 2023)", "value": "80%", "vs_2014": "54%", "source": "Payment Technology & Their Consequences in the Banking Sector, May 2025", "year": 2023 },
-    { "label": "Accounts per Brazilian (end-2023)",      "value": "6",   "vs_2020": "3.5", "source": "Payment Technology Report", "year": 2023 },
-    { "label": "SMEs switching main bank (last year)",    "value": "16%",                  "source": "VISA PME 2025", "year": 2025 },
-    { "label": "Credit-denied → would switch banks",      "value": "43%",                  "source": "VISA PME 2025", "year": 2025 },
-    { "label": "iGaming gross gaming revenue (2025)",     "value": "~US$4.1B",             "source": "Market projection 2025", "year": 2025 },
-    { "label": "iGaming regulated GGR (H1 2025)",         "value": "R$17.4B+",             "year": 2025 },
-    { "label": "iGaming registered players",              "value": "~17.7M",               "year": 2025 },
-    { "label": "Pix share of iGaming payments",           "value": ">50%",                 "year": 2025 },
-    { "label": "BR e-commerce revenue (2025)",            "value": "~R$230–250B (US$36–48B+)", "year": 2025 },
-    { "label": "BR e-commerce YoY growth",                "value": ">10% annually" },
-    { "label": "Mobile share of e-commerce sessions",     "value": "~70%+" },
-    { "label": "BR trade surplus projection (2026)",      "value": "US$70–90B",            "year": 2026 },
-    { "label": "Imports as share of consumer market",     "value": "~26.7%",               "year": "current, highest in recent history" },
-    { "label": "Maritime freight share of cross-border",  "value": "~57%" }
+    { "label": "Brazil fintech 2025 (v3)",                "value": "$5.5B",     "source": "IMARC 2025", "year": 2025, "note": "CAGR 15–19% to 2033" },
+    { "label": "LATAM share of fintech activity (v3)",   "value": "38–42%",    "source": "FinTech Global 2025", "year": 2024, "note": "51% of all LATAM deals in 2024" },
+    { "label": "Pix share of all BR transactions (v3)",  "value": "54.7%",     "source": "IstoÉ Dinheiro / BCB", "year": "H2 2025" },
+    { "label": "Open Finance consents (v3)",             "value": "70M+",      "source": "BCB", "year": 2025, "note": "~1/3 of banked population. 100B+ monthly API calls" },
+    { "label": "★ B2B share of total Pix value (v3)",    "value": "46%",       "source": "BCB Monetary Policy Report", "year": "Dec 2025", "note": "Only ~3% of count. +50% YoY March 2025" },
+    { "label": "Pix transactions H2 2025 (v3)",          "value": "42.9B",     "source": "BCB", "year": "H2 2025", "note": "+24.3% YoY" },
+    { "label": "Pix volume H2 2025 (v3)",                "value": "R$68.2T",   "source": "BCB", "year": "H2 2025", "note": "+14.1% YoY" },
+    { "label": "Peak daily Pix transactions (v3)",       "value": "276.7M",    "source": "BCB", "year": "Jun 2025" },
+    { "label": "Active CNPJs Brazil (v3)",               "value": "23.9M",     "source": "Sebrae", "year": "Q4 2025", "note": "Record high. +9.7% YoY" },
+    { "label": "New SMBs in 2025 (v3)",                  "value": "4.6M",      "source": "Sebrae", "year": 2025, "note": "+19% YoY. Most in a single year" },
+    { "label": "Mid-market companies (v3)",              "value": "~70K",      "source": "PCMI 2024", "note": "R$3M–R$300M / 50–499 FTE. 'Most underserved banking segment'" },
+    { "label": "PJ fintech client growth 2024 (v3)",     "value": "+67%",      "source": "PwC/ABCD 2025", "note": "Fintech PJ client base YoY. 71.7% micro/small" },
+    { "label": "PJ default rate fintech credit (v3)",    "value": "3.4%",      "source": "PwC/ABCD 2025", "note": "Down from 5.3% — B2B credit quality improving" },
+    { "label": "B2B fintech focus (v3)",                 "value": "64%",       "source": "PwC/ABCD 2025", "note": "Up from 40% prior year" },
+    { "label": "iGaming GGR 2025 (v3)",                  "value": "BRL 37B",   "source": "Trix20 / SPA", "year": 2025, "note": "~USD 7B. 79 licensed operators, 182 brands. Supersedes v2 ~US$4.1B" },
+    { "label": "iGaming active bettors (v3)",            "value": "25.2M",     "source": "iGaming Business", "year": 2025, "note": "68.3% male / 31.7% female / peak 31–40" },
+    { "label": "BR eCommerce 2025 (v3)",                 "value": "~USD 59B",  "source": "Mordor Intelligence", "year": 2025, "note": "CAGR ~20%. Supersedes v2 US$36–48B" },
+    { "label": "Pix share eCommerce (v3)",               "value": "42%",       "source": "EBANX/PCMI", "year": 2025, "note": "Surpassed credit cards (41%) as #1. Forecast 50% by 2028" },
+    { "label": "BR trade surplus 2025 (v3)",             "value": "~USD 70B",  "source": "CEIC Data", "year": 2025, "note": "Exports ~USD 353B" },
+    { "label": "Cross-border SME pain (v3)",             "value": ">4 days",   "source": "Mastercard 2025", "note": "80% of cross-border SME payments take >4 days. 1 in 5 take >10 days" },
+    { "label": "Brazil creator economy 2025 (v3)",       "value": "USD 5.47B", "source": "IMARC", "year": 2025, "note": "→ USD 33.6B by 2034 (CAGR 22.34%). 389K direct/indirect jobs (FGV)" },
+    { "label": "Active fintechs in Brazil (v3)",         "value": "~1,700",    "note": "~half of LATAM total. BR VC raised USD 692M Q3 2025 (+47% YoY)" }
   ],
+  "regulatory_tailwind_v3": {
+    "label": "Regulatory tailwind · BCB 2025 wave",
+    "headline": "Regulation is the moat, not the constraint.",
+    "body": "The post-Banco Master regulatory mood favors institutional clarity, direct BCB relationships, and truthful nomenclature. Dindix enters at the exact moment when 'regulated, well-named, Pix-accredited IP' is a competitive advantage rather than a baseline requirement.",
+    "regulations": [
+      {
+        "id": "res-conj-17-2025",
+        "name": "Res. Conj. 17/2025 — End of 'banco' for IPs",
+        "in_force": "2025-11-28",
+        "compliance_window": "1 year (to Nov 28 2026)",
+        "summary": "Prohibits institutions without bank licenses from using 'banco/bank/banking/bancário' in business name, brand, domain, marketing, social media. Non-compliant institutions can seek a banking license (R$30M+ additional regulatory capital) or rebrand.",
+        "impact_on_competitive_field": "FitBank → Fits (CEO: 'I love the name FitBank, but not its R$30M'). Nubank publicly stated Dec 3 2025 its intention to seek a banking license in 2026. Multiple IPs forced into rename cycles.",
+        "impact_on_dindix": "Dindix enters clean. Named as an Instituição de Pagamento from inception. Zero compliance risk. While competitors spend 2026 rebranding, Dindix launches with clarity.",
+        "sources": ["Finsiders Brasil", "BTlaw"]
+      },
+      {
+        "id": "res-conj-16-2025",
+        "name": "Res. Conj. 16/2025 — BaaS regulated",
+        "summary": "Bans 'contas-bolsão' (pass-through accounts). Defines responsibilities for BaaS models. Raises compliance bar for every IP.",
+        "impact_on_dindix": "Strengthens direct participants over BaaS intermediaries.",
+        "source": "Mattos Filho"
+      },
+      {
+        "id": "res-494-498-2025",
+        "name": "Res. 494–498/2025 — Pix accreditation tightening",
+        "key_date": "Pix accreditation window: 2026-05-01 to 2026-05-31",
+        "summary": "All IPs must be Pix-accredited. R$15,000 per-transaction limit for non-accredited IPs.",
+        "impact_on_dindix": "Dindix as Pix Direto participant removes per-transaction caps — competitive advantage for servicing high-volume iGaming and e-commerce operators.",
+        "source": "Mattos Filho Q4 2025"
+      },
+      {
+        "id": "res-495-2025",
+        "name": "Res. 495/2025 — No coworking HQs",
+        "summary": "BCB prohibits IPs from using coworking spaces, virtual offices, or shared spaces as official headquarters. Raises physical presence and operational maturity requirements.",
+        "impact_on_dindix": "LaFinteca's Barcelona HQ + Brazil operations structure satisfies this cleanly."
+      }
+    ]
+  },
   "pix_adoption": {
-    "summary": "Pix has reshaped Brazilian payments: drives >50% of iGaming payments, surpasses credit cards as primary payment method in e-commerce, fragments operational flows across multiple accounts.",
-    "growth_curve_notes": "Pix creates volume, not visibility. Inflows and outflows are fragmented across accounts; reconciliation remains manual or outsourced to spreadsheets.",
-    "operational_impact": "Payments are instant, but intelligence is not."
+    "summary": "Pix has reshaped Brazilian payments: 54.7% of all BR transactions (H2 2025), drives 42% of eCommerce (surpassed credit cards), drives >50% of iGaming payments, fragments operational flows across multiple accounts.",
+    "growth_curve_notes": "Pix creates volume, not visibility. Inflows and outflows are fragmented across accounts; reconciliation remains manual or outsourced to spreadsheets. B2B Pix grew 50% YoY in March 2025 (vs. 36% P2B and 12% P2P) — fastest-growing segment by value.",
+    "operational_impact": "Payments are instant, but intelligence is not.",
+    "v3_addition": "BCB only began publishing inter-sector Pix flow data (EPAE) in October 2025 — five years after Pix launched. Until late 2025, Brazilian businesses had no standardized way to read inter-sector Pix flows."
   },
   "ip_landscape": {
     "regulator": "BCB (Banco Central do Brasil)",
     "license_types_in_market": [
       "Instituição de Pagamento (EMI) — Stone, Pagar.me, Cora (also has SCFI), LaFinteca/Dindix",
       "Sociedade de Crédito, Financiamento e Investimento (SCFI) — Cora has this in combination",
-      "Full bank license — not held by current direct competitors"
+      "Full bank license — not held by current direct competitors (Nubank seeking one in 2026 per v3)"
     ],
     "bcb_notes": "Highly regulated, highly local, highly competitive field. 'Make regulation a competitive advantage — the kid in the front row getting A+ grades' — Nubank-derived lesson cited in the research.",
-    "regulatory_shift_2025": "iGaming moved from gray to formal licensed market — unlocked institutional interest."
+    "regulatory_shift_2025": "iGaming moved from gray to formal licensed market — unlocked institutional interest. Plus v3: BCB Res. Conj. 17/2025 (Nov 2025) bans non-bank IPs from using 'banco' — see regulatory_tailwind_v3."
   },
   "segments": [
     {
       "name": "iGaming",
-      "size": "US$4.1B GGR by 2025; R$17.4B+ regulated H1 2025",
+      "size": "BRL 37B GGR 2025 (~USD 7B). 25.2M active bettors. 79 licensed operators / 182 brands. SPA license cost: BRL 30M / 5 years.",
       "trends": [
         "Sports betting dominates; casino & live verticals growing fastest among younger players",
         "Pix drives >50% of payments — checkout friction down, LTV up",
-        "Regulatory shift unlocked institutional interest in 2025"
+        "Regulatory shift unlocked institutional interest in 2025",
+        "v3: SPA enforcement H1 2025 closed 255 illegal bank accounts, targeted 13 payment institutions, closed 45 company accounts — compliance is existential",
+        "v3: Volume spikes structural (total bet value dropped 76% Jan 2025 post-regulation, then recovered) — operators need banking partners absorbing sudden shifts"
       ]
     },
     {
       "name": "E-commerce",
-      "size": "~R$230–250B (~US$36–48B+) in 2025",
+      "size": "~USD 59B in 2025 (v3, supersedes v2 US$36-48B). CAGR ~20%. Cross-border ~7-8%.",
       "trends": [
-        "Online shopping grows 10%+ annually, outpacing general retail",
+        "Online shopping grows 20%+ annually (v3 update)",
         "Mobile = ~70%+ of sessions & baskets",
-        "Digital wallets & Pix > credit cards as primary payment method",
-        "Cross-border e-commerce ~7% of online sales, rising demand for imports"
+        "Pix surpassed credit cards as #1 payment method (42% vs 41% in 2025; forecast 50% by 2028)",
+        "v3: Brazilian eCom cos typically run 3–5 PSPs (PagSeguro, Mercado Pago, Stone, Cielo, Rede + Pix direct). No single bank solves end-to-end."
       ]
     },
     {
       "name": "Import / Export",
-      "size": "Trade surplus projected US$70–90B in 2026",
+      "size": "Trade surplus ~USD 70B 2025 (USD 9.6B Dec 2025 alone). Exports ~USD 353B.",
       "trends": [
         "Top export volume: soybeans, beef, coffee, corn",
         "Imports = ~26.7% of consumer market (highest share in recent history)",
         "Maritime freight ~57% of cross-border cargo — logistics cost a key margin driver",
-        "Digital trade docs (Portal Único) improving clearance times but complexity remains"
+        "v3: 80% of cross-border SME payments take >4 days. 1 in 5 take >10 days. Transfer fees avg 23–30% on USD 250 transfer.",
+        "v3: Banks still handle 75% of cross-border SME flow — fragile incumbency"
       ]
     },
     {
-      "name": "PJ Finance Teams (later-stage brand-foundation target)",
-      "size": "Traditional Brazilian PMEs — CFOs, controllers, ops leads operating across 4-6 bank accounts",
+      "name": "Content creators (v3 — new vertical)",
+      "size": "USD 5.47B creator economy 2025 → USD 33.6B by 2034 (CAGR 22.34%). 389K direct/indirect creator-economy jobs (FGV).",
       "trends": [
-        "Multi-bank reality is the norm, not the exception",
-        "Real-time cash visibility is broken — decisions made on estimates and buffers",
-        "Reconciliation and exposure tracking under-automated",
-        "More banks/tools/products = more complexity, not more control"
+        "Payment friction stack: MEI revenue ceiling R$81K/year — creators exceeding it owe retroactive ME taxation",
+        "Platform payouts (YouTube, Twitch) arrive via USD bank transfer → Wise/Remessa Online → then to PJ account",
+        "~28.9M self-employed Brazilians (IBGE 2024); 15.7M registered as MEI",
+        "None have a native fintech PJ service built for their reality"
       ],
-      "note": "This segment was NOT in the April 2026 market research target list — it emerged in the May 2026 brand foundation as the primary buyer. See timeline + overview for the strategic pivot."
+      "note": "Use FGV's 389K credible figure, NOT the inflated 'electroiq/market.us 106M creators' stat which counts all social-media posters."
+    },
+    {
+      "name": "Fintechs (v3 — new vertical)",
+      "size": "~1,700 active fintechs in Brazil (~half of LATAM total). BR VC raised USD 692M Q3 2025 alone (+47% YoY). PicPay IPO'd Nasdaq Jan 2026 ($434M) — first BR fintech listing since Nubank 2021.",
+      "trends": [
+        "Fintechs manage their own BaaS flows, reconciliation between partner banks, Pix settlement windows — same pain as clients, amplified",
+        "Stark Bank is the only player actively serving fintechs, and only at enterprise scale (52 crypto/blockchain firms per Bloomberg/Pymnts Mar 2025)"
+      ]
+    },
+    {
+      "name": "PJ Finance Teams (v3 reconciled buyer)",
+      "size": "Finance teams INSIDE the digital-native verticals above (iGaming/e-com/import-export/creators/fintechs). NOT traditional PMEs.",
+      "trends": [
+        "Multi-bank reality is the norm — 1 compliance bank + 2–4 operational accounts",
+        "Real-time cash visibility is broken — decisions made on estimates and buffers",
+        "Reconciliation manual, delayed, or outsourced",
+        "Mid-sized BR companies spend R$1,188–R$6,588/year on traditional bank maintenance fees alone (Kamino)",
+        "150 TEDs + 200 boletos/month at traditional banks = R$1,940–R$5,180/month in fees"
+      ],
+      "note": "v3 reconciles the April vs May target tension: verticals = digital-native businesses; buyer = the finance team inside them. Personas: Renata (Founder-CFO, iGaming) + Thiago (Ops/Finance Manager, e-com)."
     }
   ],
   "regulatory_state": {
     "current_phase": "Operational under LaFinteca IP (Instituição de Pagamento) license",
     "upcoming_changes": [
       "iGaming licensing fully operational in 2025 — competitive entry possible for licensed IPs",
-      "Open Finance phase 4+ rolling out — multi-bank intelligence becoming more accessible"
+      "Open Finance phase 4+ rolling out — multi-bank intelligence becoming more accessible",
+      "v3: BCB Res. Conj. 17/2025 — 1-year compliance window to Nov 28 2026 for non-bank IPs to drop 'banco' from naming",
+      "v3: BCB Res. 494–498/2025 — Pix accreditation mandatory; window May 1–31 2026"
     ]
   },
   "competitor_summary_from_research": [
-    {
-      "name": "Stone",
-      "owner": "StoneCo Ltd. (NASDAQ: STNE)",
-      "license": "Instituição de Pagamento (EMI) + acquirer (payments and merchant services). Not a full bank.",
-      "launch_year": 2012,
-      "clients": "~2M+ merchant clients (SMEs and mid-market)",
-      "geography": "Brazil only"
-    },
-    {
-      "name": "Pagar.me",
-      "owner": "StoneCo Ltd. (NASDAQ-listed)",
-      "license": "Instituição de Pagamento (EMI). Not a full bank.",
-      "launch_year": 2013,
-      "clients": "~30,000+ businesses (primarily e-commerce and digital platforms)",
-      "geography": "Brazil only"
-    },
-    {
-      "name": "Cora",
-      "owner": "Cora S.A. (independent, privately held)",
-      "license": "SCFI + Instituição de Pagamento (EMI). Not a full bank.",
-      "launch_year": 2020,
-      "clients": "~1M+ SME accounts",
-      "geography": "Brazil only"
-    }
+    { "name": "Stone", "owner": "StoneCo Ltd. (NASDAQ: STNE)", "license": "IP (EMI) + acquirer. Not a full bank.", "launch_year": 2012, "clients": "~5M+ merchant clients (v3 update)", "geography": "Brazil only" },
+    { "name": "Pagar.me", "owner": "StoneCo Ltd.", "license": "IP (EMI). Not a full bank.", "launch_year": 2013, "clients": "~30,000+ businesses (primarily e-commerce and digital platforms)", "geography": "Brazil only" },
+    { "name": "Cora", "owner": "Cora S.A. (independent, privately held)", "license": "SCFI + IP (EMI). Not a full bank.", "launch_year": 2019, "clients": "1.7M+ PJ accounts (v3 update); R$190B+ transacted (Jun 2025); 1% of BR GDP transacted via Cora 2023", "geography": "Brazil only" },
+    { "name": "Asaas", "owner": "Asaas (BOND Capital/Mary Meeker + SoftBank Series C)", "license": "IP", "launch_year": 2012, "clients": "200K active clients · R$500M ARR (May 2025, v3) · R$820M Series C — largest LatAm fintech round 2024", "geography": "Brazil" },
+    { "name": "Conta Simples", "owner": "Independent (YC S20, Base10 Series B)", "license": "SCD (Dec 2023)", "launch_year": 2019, "clients": "30K+ active corporate users · USD 41.5M Series B Jan 2024 · R$18B 2023 TPV (v3)", "geography": "Brazil", "note": "v3: explicitly complementary to Dindix (expense mgmt + cards + B2B BNPL via Pix), not competitive in core Pix-Direto-native lane" }
   ],
   "competitive_positioning_quadrants": {
     "axes": ["Emotional ↔ Functional", "Corp ↔ Innovator"],
@@ -115,7 +174,8 @@
       "mvp_entry_point": "I'll help you operate easier (Functional × Corp-adjacent)",
       "future_space": "I'll make your life easier (Emotional × Innovator)"
     },
-    "what_we_are": "LaFinteca exists for businesses whose operations no longer fit inside a single bank. Support high-volume, cross-border, and operational flows where money moves fast, but visibility/timing/control are missing."
+    "what_we_are": "LaFinteca exists for businesses whose operations no longer fit inside a single bank. Support high-volume, cross-border, and operational flows where money moves fast, but visibility/timing/control are missing.",
+    "v3_playable_zone": "Dindix occupies a 3-position triangle (A/B/C) in the Functional × Innovator quadrant — the empty corner where no Brazilian incumbent sits. Conta Simples is the closest analogue (CFO-grade voice) but anchored in expense management; Asaas is closest on payment infra but stays at brand level, not C-suite. The corridor between them is unowned."
   },
   "unmet_need_thesis": "Definitely, not another bank account. It's a center for fragmented payments and daily operations.",
   "key_lessons_cited": [
@@ -135,8 +195,9 @@
       "Full account statements including Pix, TED, and internal transfers",
       "Export statements for reconciliation, accounting, audits, internal reporting"
     ],
-    "target_merchants_in_research": ["iGaming", "E-commerce", "Import / Export"],
-    "target_strategy_in_research": "Top 100 companies in each target group"
+    "target_merchants_in_research": ["iGaming", "E-commerce", "Import / Export", "(v3 additions) Content creators", "(v3 additions) Fintechs"],
+    "target_strategy_in_research": "Top 100 companies in each target group",
+    "v3_north_star": "The operating layer connecting accounts, flows, and decisions across banks. Pix-native infrastructure: visibility, timing, automated reconciliation. Cross-border FX visibility for import/export. Multi-bank dashboard — not replacing banks but aggregating intelligence above them."
   },
   "brand_architecture_options_evaluated": [
     {
@@ -146,29 +207,30 @@
       "selected": true,
       "note": "Brand foundation explicitly committed to House of Brands — Dindix standalone, LaFinteca implicit (legal footer only)."
     },
-    {
-      "model": "Endorsed Branded House",
-      "pros": ["Powerful unique brand", "Sub-brands benefit from LF positioning", "Cost-effective visibility", "Easier internal management", "Easier recognition for consumers", "Better brand awareness"],
-      "cons": ["Low differentiation between products", "Crisis can compromise whole brand", "Harder to hit new target audiences"]
-    },
-    {
-      "model": "Monolithic Branded House",
-      "pros": [], "cons": [],
-      "note": "Detailed pros/cons not present in extracted text — only header found."
-    }
+    { "model": "Endorsed Branded House", "pros": ["Powerful unique brand", "Sub-brands benefit from LF positioning"], "cons": ["Low differentiation between products", "Crisis can compromise whole brand"] },
+    { "model": "Monolithic Branded House", "pros": [], "cons": [], "note": "Detailed pros/cons not present in extracted text — only header found." }
   ],
   "naming_options_explored": [
-    "ContaFlow", "(O) Flow", "(O) Fluxo*", "ContÁgil",
-    "Pronta*", "Velo", "O Atlas", "O Farol*",
-    "A Conta", "Conto", "Contaí",
-    "Parceiro", "Destrava*", "Primio", "Mercato"
+    "ContaFlow", "(O) Flow", "(O) Fluxo*", "ContÁgil", "Pronta*", "Velo", "O Atlas", "O Farol*",
+    "A Conta", "Conto", "Contaí", "Parceiro", "Destrava*", "Primio", "Mercato",
+    "(v3 historical) Mínimo", "(v3 historical) Dinga (high INPI risk)", "(v3 historical) Lança.Lá", "(v3 historical) Fluidin"
   ],
   "key_quotes": [
     { "quote": "Brazil digitized payments faster than it could digitize financial control.", "context": "Repeated as the core insight in market research AND brand foundation — the central organizing thesis." },
     { "quote": "Payments are instant, but intelligence is not.", "context": "Diagnoses the operational pain in multi-bank Brazilian reality." },
     { "quote": "More products ≠ fewer problems. More banks and APIs add complexity, not control.", "context": "Anti-feature-bloat positioning rationale." },
-    { "quote": "Our ambition is not to replace banks. It is to become an operational partner businesses rely on every day.", "context": "Role definition for LaFinteca Group." }
+    { "quote": "Our ambition is not to replace banks. It is to become an operational partner businesses rely on every day.", "context": "Role definition for LaFinteca Group." },
+    { "quote": "Brazil built the rails before it built the readouts.", "context": "v3 central claim — the structural opportunity is the gap between Pix volume and tools to understand/reconcile it in real time." },
+    { "quote": "Regulation is our moat, not our constraint.", "context": "v3 strategic reading of BCB 2025 regulatory wave." }
   ],
+  "v3_stat_correction": {
+    "label": "Corrected stat — Visa Panorama PME Brasil (Nov 26 2025)",
+    "old_reading": "v2 deck cited '16% of Brazilian SMEs changed their main bank in the last year' as a general claim.",
+    "actual_finding_pt": "43% das PMEs que tiveram o crédito negado consideram mudar de banco principal. Esse número é bastante superior ao de empresas que de fato fizeram a troca (16%).",
+    "corrected_reading": "The 16% churn figure applies to credit-denied SMEs — not all SMEs.",
+    "implication": "Banking loyalty breaks at trigger events (credit denial, volume spike, reconciliation failure), not brand campaigns. Dindix GTM should be trigger-driven acquisition, NOT awareness marketing.",
+    "source": "Visa Brasil — Panorama PME official release"
+  },
   "gtm_roadmap_preview_from_research": {
     "timeline_visible_in_pdf": "Jan → Feb → Mar → Apr 2026 phasing visible",
     "tracks": [
@@ -179,7 +241,23 @@
       "Teaser?", "Leads", "Influencers?", "PR Prep", "PR Launch", "Sales Strategy"
     ]
   },
+  "key_findings_v3": [
+    "Regulation is the moat: 4 BCB regulations in 2025 (Res. Conj. 17/2025, 16/2025, 494–498/2025, 495/2025) actively favor a properly-named IP launching clean. Dindix's regulatory posture is itself a competitive advantage.",
+    "Pix paradox: B2B Pix = 46% of value but only ~3% of count, growing 50% YoY (Mar 2025) — fastest-growing Pix segment. BCB only began publishing inter-sector flow data (EPAE) in Oct 2025. Five-year gap between rails and readouts.",
+    "Vertical sizing upgraded: iGaming BRL 37B GGR (v2 said ~US$4.1B); eCom ~USD 59B (v2 said US$36-48B); trade surplus ~USD 70B; creator economy USD 5.47B. Two new verticals added (creators, fintechs).",
+    "STAT CORRECTION: '16% of SMEs switched banks' actually refers to CREDIT-DENIED SMEs only. Switching is trigger-driven (credit denial, volume spike, reconciliation failure), not awareness-driven.",
+    "Open corridor confirmed: No Brazilian B2B fintech explicitly targets digital-native businesses as primary ICP. Mid-market digital-native segment is genuinely orphaned.",
+    "Asaas, Stone, Cora and Conta Simples scale numbers refreshed with v3 — Asaas R$500M ARR (May 2025), Cora 1.7M+ accounts / R$190B transacted (Jun 2025), Conta Simples 30K+ corp users / R$18B 2023 TPV, Stone ~5M clients."
+  ],
+  "watch_list_v3": [
+    { "trigger": "BCB extends Res. Conj. 17/2025 scope", "signal": "New BCB resolution restricting 'operating layer/operations' or similar non-bank IP terminology", "implication": "Re-screen Dindix copy and positioning vocabulary across site, sales decks, social", "source": "v3 §1 Regulatory" },
+    { "trigger": "Pix Direto accreditation window May 1–31 2026", "signal": "Confirmation Dindix achieves Pix Direto status during window (no per-transaction R$15K cap)", "implication": "Unlocks high-volume iGaming and e-commerce serviceability — core M2 enabler", "source": "v3 §1 Res. 494–498" },
+    { "trigger": "Inter-sector Pix flow data (EPAE) deepens", "signal": "BCB publishes additional EPAE breakdowns by region, vertical, or transaction size in 2026", "implication": "Dindix can build proprietary insight layer on top — candidate for the 'Dindix Benchmark' Phase 2 asset", "source": "v3 §2 Pix paradox" },
+    { "trigger": "iGaming regulation tightens further", "signal": "SPA closes more bank/IP accounts in H2 2026; new compliance requirements", "implication": "Compliance becomes existential for operators — accelerates urgency for properly-licensed banking partner", "source": "v3 §4 iGaming" },
+    { "trigger": "Creator economy MEI ceiling raised or reformed", "signal": "Federal legislation changing R$81K/year MEI cap or creating new creator-specific PJ category", "implication": "Reshapes the creator vertical opportunity — could compress or expand the addressable PJ pain", "source": "v3 §4 Creators" }
+  ],
   "source_files": [
-    "sources/LF Marketing - B2B Digital Bank Research v2.pdf"
+    "sources/LF Marketing - B2B Digital Bank Research v2.pdf",
+    "sources/dindix_b2b_research_v3.html"
   ]
 }

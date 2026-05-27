@@ -69,12 +69,52 @@ const esc = (s) => String(s == null ? '' : s)
   .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 const list = (arr) => '<ul>' + (arr || []).map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>';
 
+// Render the v3 callout block (key_findings_v3 + watch_list_v3) — injected at top of every section.
+// Returns '' when both arrays are absent so sections without v3 content stay clean.
+function renderV3Callout(data) {
+  const findings = data?.key_findings_v3 || [];
+  const watch = data?.watch_list_v3 || [];
+  if (!findings.length && !watch.length) return '';
+
+  const findingsHtml = findings.length
+    ? `<div class="v3-callout__col"><div class="v3-callout__sub">Key findings</div><ul class="v3-callout__list">${findings.map(f => '<li>' + esc(f) + '</li>').join('')}</ul></div>`
+    : '';
+
+  const watchHtml = watch.length
+    ? `<div class="v3-callout__col"><div class="v3-callout__sub">Watch list — monitoring triggers</div><div class="v3-callout__watch">${watch.map(w => `
+        <div class="v3-watch-item">
+          <div class="v3-watch-item__trigger">${esc(w.trigger || '')}</div>
+          ${w.signal ? `<div class="v3-watch-item__row"><span class="v3-watch-item__label">Signal:</span> ${esc(w.signal)}</div>` : ''}
+          ${w.implication ? `<div class="v3-watch-item__row"><span class="v3-watch-item__label">Implication:</span> ${esc(w.implication)}</div>` : ''}
+          ${w.date_window ? `<div class="v3-watch-item__row"><span class="v3-watch-item__label">When:</span> ${esc(w.date_window)}</div>` : ''}
+          ${w.source ? `<div class="v3-watch-item__row v3-watch-item__row--muted">Source: ${esc(w.source)}</div>` : ''}
+        </div>`).join('')}</div></div>`
+    : '';
+
+  return `<div class="v3-callout">
+    <div class="v3-callout__header">
+      <span class="v3-callout__tag">V3 · MAY 2026</span>
+      <span class="v3-callout__title">Key findings &amp; watch list</span>
+    </div>
+    <div class="v3-callout__body">${findingsHtml}${watchHtml}</div>
+  </div>`;
+}
+
 // ── Section renderers ────────────────────────────────────────────────────────
 function renderOverview() {
   return `
 <section class="section is-active" data-section="overview" id="section-overview">
   <h1 class="section__h">Overview</h1>
   <p class="section__sub">${esc(overview.elevator_pitch)}</p>
+  ${renderV3Callout(overview)}
+  ${overview.v3_thesis_update ? `<div class="card" style="border-color:rgba(0,249,255,0.25);background:rgba(0,249,255,0.04)">
+    <div class="card__meta" style="color:#00F9FF">${esc(overview.v3_thesis_update.label)}</div>
+    <div class="card__h">${esc(overview.v3_thesis_update.headline)}</div>
+    <p style="color:rgba(255,255,255,0.85);margin-top:8px">${esc(overview.v3_thesis_update.central_claim)}</p>
+    <p style="margin-top:12px"><strong style="color:var(--lf-lime)">Strategic position to claim:</strong> ${esc(overview.v3_thesis_update.strategic_position_to_claim)}</p>
+    <p style="margin-top:8px"><strong>Category analogue:</strong> ${esc(overview.v3_thesis_update.category_analogue)}</p>
+    <p style="margin-top:8px;color:var(--lf-purple-300);font-size:13px"><strong>Reconciles target pivot:</strong> ${esc(overview.v3_thesis_update.reconciles_target_pivot)}</p>
+  </div>` : ''}
   <div class="grid grid--3">
     ${(overview.kpis || []).map(k => `
       <div class="kpi">
@@ -96,10 +136,41 @@ function renderOverview() {
 }
 
 function renderMarket() {
+  const reg = statistics.regulatory_tailwind_v3;
+  const pix = statistics.v3_central_thesis;
+  const stat = statistics.v3_stat_correction;
   return `
 <section class="section" data-section="market" id="section-market">
   <h1 class="section__h">Market &amp; Stats</h1>
   <p class="section__sub">${esc(statistics.market_overview || '')}</p>
+  ${renderV3Callout(statistics)}
+  ${pix ? `<div class="card" style="border-color:rgba(0,249,255,0.25);background:rgba(0,249,255,0.04)">
+    <div class="card__meta" style="color:#00F9FF">${esc(pix.label)}</div>
+    <div class="card__h">${esc(pix.headline)}</div>
+    <p style="color:rgba(255,255,255,0.85);margin-top:8px">${esc(pix.body)}</p>
+    ${pix.source ? `<div class="card__meta" style="margin-top:8px">${esc(pix.source)}</div>` : ''}
+  </div>` : ''}
+  ${reg ? `<div class="card" style="border-color:rgba(191,254,67,0.25)">
+    <div class="card__meta" style="color:var(--lf-lime)">${esc(reg.label)}</div>
+    <div class="card__h">${esc(reg.headline)}</div>
+    <p style="margin-top:8px;color:rgba(255,255,255,0.85)">${esc(reg.body)}</p>
+    <div class="grid grid--2" style="margin-top:16px">
+      ${(reg.regulations || []).map(r => `<div style="padding:12px;background:rgba(0,0,0,0.2);border-radius:6px">
+        <div style="font-weight:600;color:var(--lf-lime);font-size:14px">${esc(r.name)}</div>
+        ${r.in_force ? `<div class="card__meta" style="margin:4px 0">In force: ${esc(r.in_force)}${r.compliance_window ? ' · ' + esc(r.compliance_window) : ''}</div>` : ''}
+        ${r.key_date ? `<div class="card__meta" style="margin:4px 0">${esc(r.key_date)}</div>` : ''}
+        <p style="font-size:13px;color:rgba(255,255,255,0.80);margin-top:6px">${esc(r.summary)}</p>
+        ${r.impact_on_dindix ? `<p style="font-size:13px;color:var(--lf-lime);margin-top:6px"><strong>Dindix impact:</strong> ${esc(r.impact_on_dindix)}</p>` : ''}
+      </div>`).join('')}
+    </div>
+  </div>` : ''}
+  ${stat ? `<div class="card" style="border-color:rgba(255,180,84,0.30)">
+    <div class="card__meta" style="color:#FFB454">${esc(stat.label)}</div>
+    <p><strong>Old reading:</strong> ${esc(stat.old_reading)}</p>
+    <p style="margin-top:8px"><strong>Actual finding (PT):</strong> <em>${esc(stat.actual_finding_pt)}</em></p>
+    <p style="margin-top:8px"><strong>Corrected reading:</strong> ${esc(stat.corrected_reading)}</p>
+    <p style="margin-top:8px;color:var(--lf-lime)"><strong>Implication:</strong> ${esc(stat.implication)}</p>
+  </div>` : ''}
   <div class="grid grid--3">
     ${(statistics.kpis || []).map(k => `
       <div class="kpi">
@@ -161,11 +232,87 @@ function renderCompetitors() {
       ${val.tier_3_repositioning ? `<p><strong>Tier 3:</strong> ${val.tier_3_repositioning.map(esc).join(', ')}</p>` : ''}
     </div>`).join('');
 
+  const empty = competitors.empty_space_v3;
+  const rebrand = competitors.rebrand_wave_v3;
+  const steal = competitors.what_to_steal_v3;
+  const secondary = competitors.secondary_competitors_v3;
+  const global = competitors.global_reference_framework_v3;
+
   return `
 <section class="section" data-section="competitors" id="section-competitors">
   <h1 class="section__h">Competitors</h1>
-  <p class="section__sub">${competitors.competitors.length} analyzed. Click a card for the full channel report.</p>
+  <p class="section__sub">${competitors.competitors.length} primary + ${secondary?.competitors?.length || 0} secondary analyzed. Click a card for the full channel report.</p>
+  ${renderV3Callout(competitors)}
+  ${empty ? `<div class="card" style="border-color:rgba(0,249,255,0.25);background:rgba(0,249,255,0.04)">
+    <div class="card__meta" style="color:#00F9FF">${esc(empty.label)}</div>
+    <div class="card__h">${esc(empty.headline)}</div>
+    <p style="margin-top:8px;color:rgba(255,255,255,0.85)">${esc(empty.argument)}</p>
+    <p style="margin-top:12px;color:var(--lf-lime)"><strong>Dindix position:</strong> ${esc(empty.dindix_position)}</p>
+  </div>` : ''}
+  ${rebrand ? `<div class="card">
+    <div class="card__meta" style="color:var(--lf-lime)">${esc(rebrand.label)}</div>
+    <p>${esc(rebrand.narrative)}</p>
+    <div class="grid grid--2" style="margin-top:16px">
+      ${(rebrand.events || []).map(e => `<div style="padding:12px;background:rgba(0,0,0,0.2);border-radius:6px">
+        <div style="font-weight:600;font-size:14px">${esc(e.brand)} · ${esc(e.date)}</div>
+        <div class="card__meta" style="margin:4px 0">${esc(e.trigger)}</div>
+        ${e.framework ? `<p style="font-size:13px"><strong>Framework:</strong> ${esc(e.framework)}</p>` : ''}
+        ${e.new_positioning ? `<p style="font-size:13px;color:var(--lf-purple-300)"><em>${esc(e.new_positioning)}</em></p>` : ''}
+        ${e.campaign ? `<p style="font-size:13px"><strong>Campaign:</strong> ${esc(e.campaign)} ${e.manifesto_film ? '· ' + esc(e.manifesto_film) : ''}</p>` : ''}
+        ${e.ceo_quote ? `<p style="font-size:12px;color:var(--lf-purple-300);font-style:italic;margin-top:6px">"${esc(e.ceo_quote)}"</p>` : ''}
+        ${e.leadership_quote ? `<p style="font-size:12px;color:var(--lf-purple-300);font-style:italic;margin-top:6px">${esc(e.leadership_quote)}</p>` : ''}
+        ${e.cost_of_keeping_old_name ? `<p style="font-size:12px;color:#FFB454;margin-top:4px">Cost of keeping old name: ${esc(e.cost_of_keeping_old_name)}</p>` : ''}
+        ${e.action ? `<p style="font-size:13px;margin-top:6px">${esc(e.action)}</p>` : ''}
+        ${e.significance ? `<p style="font-size:13px;color:var(--lf-lime);margin-top:6px">${esc(e.significance)}</p>` : ''}
+      </div>`).join('')}
+    </div>
+  </div>` : ''}
+  ${steal ? `<div class="card">
+    <div class="card__meta" style="color:var(--lf-lime)">${esc(steal.label)}</div>
+    <p>${esc(steal.narrative)}</p>
+    <table style="width:100%;border-collapse:collapse;margin-top:12px;font-size:13px">
+      <thead><tr>
+        <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Source</th>
+        <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Tactic</th>
+        <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Why it fits</th>
+      </tr></thead>
+      <tbody>${(steal.items || []).map(i => `<tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-weight:600">${esc(i.source)}</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-lime)">${esc(i.tactic)}</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:rgba(255,255,255,0.80)">${esc(i.rationale)}</td>
+      </tr>`).join('')}</tbody>
+    </table>
+  </div>` : ''}
+  <h2 class="section__h" style="font-size:24px;margin-top:48px">Primary competitors</h2>
   <div class="grid grid--3">${cards}</div>
+  ${secondary ? `<h2 class="section__h" style="font-size:24px;margin-top:48px">${esc(secondary.label)}</h2>
+    <p style="color:var(--lf-purple-300);margin-bottom:16px">${esc(secondary.narrative)}</p>
+    <div class="grid grid--2">${(secondary.competitors || []).map(c => `<div class="card">
+      <div class="card__h" style="font-size:16px">${esc(c.name)}</div>
+      <div class="card__meta">${esc(c.category)}</div>
+      <p style="font-size:13px"><strong>Scale:</strong> ${esc(c.scale)}</p>
+      <p style="font-size:13px;color:var(--lf-purple-300)"><strong>Quadrant:</strong> ${esc(c.position_on_quadrant)}</p>
+      ${c.ceo_quote ? `<p style="font-size:12px;font-style:italic;color:var(--lf-purple-300);margin-top:6px">"${esc(c.ceo_quote)}"</p>` : ''}
+      <p style="font-size:13px;color:var(--lf-lime);margin-top:8px"><strong>Implication for Dindix:</strong> ${esc(c.implications_for_dindix)}</p>
+    </div>`).join('')}</div>` : ''}
+  ${global ? `<h2 class="section__h" style="font-size:24px;margin-top:48px">${esc(global.label)}</h2>
+    <p style="color:var(--lf-purple-300);margin-bottom:16px">${esc(global.narrative)}</p>
+    <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:12px">
+      <thead><tr>
+        <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Brand</th>
+        <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">ICP</th>
+        <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Authority asset</th>
+        <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Tone</th>
+        <th style="text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.10);color:var(--lf-purple-300)">Dindix signal</th>
+      </tr></thead>
+      <tbody>${(global.references || []).map(r => `<tr>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);font-weight:600">${esc(r.brand)}</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:rgba(255,255,255,0.70)">${esc(r.icp_language)}</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:rgba(255,255,255,0.70)">${esc(r.authority_asset)}</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:rgba(255,255,255,0.70)">${esc(r.tone)}</td>
+        <td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);color:var(--lf-lime)">${esc(r.dindix_signal)}</td>
+      </tr>`).join('')}</tbody>
+    </table></div>` : ''}
   ${insightCards ? `<h2 class="section__h" style="font-size:24px;margin-top:48px">Cross-competitor insights</h2>${insightCards}` : ''}
   <aside class="drawer" id="competitor-drawer">
     <button class="drawer__close" id="drawer-close" aria-label="Close drawer">×</button>
@@ -175,10 +322,53 @@ function renderCompetitors() {
 }
 
 function renderBrand() {
+  const v3p = brand.v3_personality_dimensions;
+  const v3t = brand.v3_target_audience_reconciliation;
+  const v3a = brand.voice_and_register?.v3_external_approximants;
   return `
 <section class="section" data-section="brand" id="section-brand">
   <h1 class="section__h">Brand</h1>
   <p class="section__sub">${esc(brand.identity?.essence || '')} — <em>${esc(brand.identity?.essence_note || '')}</em></p>
+  ${renderV3Callout(brand)}
+  ${v3p ? `<div class="card" style="border-color:rgba(0,249,255,0.25);background:rgba(0,249,255,0.04)">
+    <div class="card__meta" style="color:#00F9FF">${esc(v3p.label)}</div>
+    <p style="font-size:13px;color:var(--lf-purple-300)">${esc(v3p.note)}</p>
+    <div class="grid grid--3" style="margin-top:12px">
+      ${(v3p.dimensions || []).map(d => `<div style="padding:14px;background:rgba(0,0,0,0.20);border-radius:6px;border-left:3px solid #00F9FF">
+        <div style="font-weight:600;font-size:16px">${esc(d.name)}</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.85);margin-top:6px">${esc(d.description)}</p>
+        ${d.do ? `<p style="font-size:12px;margin-top:8px"><span style="color:var(--lf-lime)">✓</span> ${esc(d.do)}</p>` : ''}
+        ${d.dont ? `<p style="font-size:12px"><span style="color:#FF6B6B">✗</span> ${esc(d.dont)}</p>` : ''}
+      </div>`).join('')}
+    </div>
+  </div>` : ''}
+  ${v3t ? `<div class="card">
+    <div class="card__meta" style="color:var(--lf-lime)">${esc(v3t.label)}</div>
+    <p style="font-size:13px;color:var(--lf-purple-300)">${esc(v3t.note)}</p>
+    <p style="margin-top:12px"><strong>Verticals:</strong> ${(v3t.verticals_from_april_research || []).map(esc).join(' · ')}</p>
+    <p style="margin-top:6px"><strong>Buyer:</strong> ${esc(v3t.buyer_from_may_brand_foundation)}</p>
+    <p style="margin-top:12px;color:var(--lf-lime)"><strong>Reconciled ICP:</strong> ${esc(v3t.reconciled_icp)}</p>
+    <div class="grid grid--2" style="margin-top:16px">
+      ${(v3t.personas || []).map(p => `<div style="padding:14px;background:rgba(0,0,0,0.20);border-radius:6px">
+        <div style="font-weight:600;font-size:15px;color:var(--lf-lime)">${esc(p.name)}</div>
+        <div class="card__meta" style="margin:4px 0">${esc(p.demographics)} · ${esc(p.company || '')}</div>
+        ${p.tuesday_10am ? `<p style="font-size:12px;margin-top:8px"><strong>Tuesday 10am:</strong> <span style="color:rgba(255,255,255,0.80)">${esc(p.tuesday_10am)}</span></p>` : ''}
+        ${p.entry_trigger ? `<p style="font-size:12px;margin-top:6px"><strong>Entry trigger:</strong> <span style="color:rgba(255,255,255,0.80)">${esc(p.entry_trigger)}</span></p>` : ''}
+        ${p.loyalty_driver ? `<p style="font-size:12px;margin-top:6px"><strong>Loyalty:</strong> <span style="color:rgba(255,255,255,0.80)">${esc(p.loyalty_driver)}</span></p>` : ''}
+        ${p.what_makes_her_switch_to_dindix ? `<p style="font-size:12px;margin-top:6px;color:var(--lf-lime)"><strong>Switch driver:</strong> ${esc(p.what_makes_her_switch_to_dindix)}</p>` : ''}
+        ${p.what_makes_him_recommend_dindix ? `<p style="font-size:12px;margin-top:6px;color:var(--lf-lime)"><strong>Recommend driver:</strong> ${esc(p.what_makes_him_recommend_dindix)}</p>` : ''}
+      </div>`).join('')}
+    </div>
+    ${v3t.shared_truth ? `<p style="margin-top:12px;font-style:italic;color:rgba(255,255,255,0.85)">${esc(v3t.shared_truth)}</p>` : ''}
+  </div>` : ''}
+  ${v3a ? `<div class="card">
+    <div class="card__meta" style="color:var(--lf-lime)">${esc(v3a.label)}</div>
+    <p style="font-size:13px;color:var(--lf-purple-300)">${esc(v3a.note)}</p>
+    ${(v3a.references || []).map(r => `<div style="margin-top:12px;padding-left:12px;border-left:2px solid rgba(191,254,67,0.30)">
+      <p><strong>${esc(r.name)}</strong> — <span style="color:var(--lf-purple-300)">${esc(r.use)}</span></p>
+      <p style="font-size:13px;color:rgba(255,255,255,0.80);font-style:italic;margin-top:4px">${esc(r.reading)}</p>
+    </div>`).join('')}
+  </div>` : ''}
 
   <div class="grid grid--2">
     <div class="card">
@@ -250,10 +440,54 @@ function renderBrand() {
 }
 
 function renderGTM() {
+  const plan = gtm.v3_build_plan;
+  const acq = gtm.v3_acquisition_logic;
+  const anti = gtm.v3_what_not_to_copy;
+  const guards = gtm.v3_guardrails;
   return `
 <section class="section" data-section="gtm" id="section-gtm">
   <h1 class="section__h">GTM Plans</h1>
   <p class="section__sub">${esc(gtm.document_note || '')}</p>
+  ${renderV3Callout(gtm)}
+  ${plan ? `<div class="card" style="border-color:rgba(0,249,255,0.25);background:rgba(0,249,255,0.04)">
+    <div class="card__meta" style="color:#00F9FF">${esc(plan.label)}</div>
+    <div class="card__h">${esc(plan.strategic_position_to_claim)}</div>
+    <p style="font-size:13px;color:var(--lf-purple-300);margin-top:8px">${esc(plan.narrative)}</p>
+    ${(plan.phases || []).map(ph => `<div style="margin-top:16px;padding:14px;background:rgba(0,0,0,0.20);border-radius:6px;border-left:3px solid var(--lf-lime)">
+      <div class="card__meta" style="color:var(--lf-lime)">${esc(ph.id)} · ${esc(ph.window)}</div>
+      <div style="font-weight:600;font-size:15px;margin:4px 0">${esc(ph.title)}</div>
+      ${list(ph.tactics)}
+      ${ph.threshold_to_expand ? `<p style="font-size:12px;margin-top:8px;color:var(--lf-purple-300)"><strong>Threshold to expand:</strong> ${esc(ph.threshold_to_expand)}</p>` : ''}
+      ${ph.threshold_to_slow_down ? `<p style="font-size:12px;margin-top:8px;color:#FFB454"><strong>Threshold to slow down:</strong> ${esc(ph.threshold_to_slow_down)}</p>` : ''}
+    </div>`).join('')}
+  </div>` : ''}
+  ${acq ? `<div class="card" style="border-color:rgba(255,180,84,0.25)">
+    <div class="card__meta" style="color:#FFB454">${esc(acq.label)}</div>
+    <p><strong>Old:</strong> ${esc(acq.old_assumption)}</p>
+    <p style="margin-top:6px"><strong>v3 correction:</strong> ${esc(acq.v3_correction)}</p>
+    <p style="margin-top:6px;color:var(--lf-lime)"><strong>Implication:</strong> ${esc(acq.implication)}</p>
+    <p style="margin-top:12px"><strong>Primary triggers:</strong></p>
+    ${list(acq.primary_triggers)}
+    <p style="margin-top:8px;font-size:13px;color:var(--lf-purple-300)"><strong>Channel implication:</strong> ${esc(acq.implication_for_channels)}</p>
+  </div>` : ''}
+  ${anti ? `<div class="card">
+    <div class="card__meta" style="color:#FF6B6B">v3 · What not to copy</div>
+    <div class="grid grid--2" style="margin-top:8px">
+      ${anti.map(a => `<div style="padding:12px;background:rgba(255,107,107,0.06);border-left:3px solid #FF6B6B;border-radius:0 6px 6px 0">
+        <div style="font-weight:600;color:#FF6B6B;font-size:13px">${esc(a.anti_pattern)}</div>
+        <p style="font-size:12px;color:rgba(255,255,255,0.80);margin-top:4px">${esc(a.reason)}</p>
+      </div>`).join('')}
+    </div>
+  </div>` : ''}
+  ${guards ? `<div class="card">
+    <div class="card__meta" style="color:var(--lf-lime)">v3 · Guardrails</div>
+    <div class="grid grid--2" style="margin-top:8px">
+      ${guards.map(g => `<div style="padding:12px;background:rgba(191,254,67,0.04);border-left:3px solid var(--lf-lime);border-radius:0 6px 6px 0">
+        <div style="font-weight:600;color:var(--lf-lime);font-size:13px">${esc(g.rule)}</div>
+        <p style="font-size:12px;color:rgba(255,255,255,0.80);margin-top:4px">${esc(g.reason)}</p>
+      </div>`).join('')}
+    </div>
+  </div>` : ''}
 
   <div class="grid grid--2">
     ${(gtm.production_milestones || []).map(m => `
@@ -299,6 +533,7 @@ function renderProduct() {
 <section class="section" data-section="product" id="section-product">
   <h1 class="section__h">Product Specs</h1>
   <p class="section__sub">Synced ${esc((product.synced_at || '').slice(0, 10))} from <a href="${esc(product.page_url)}" target="_blank" style="color:var(--lf-lime)">${esc(product.title)}</a> · ${esc(product.sync_note || '')}</p>
+  ${renderV3Callout(product)}
   ${(product.sections || []).map(s => `
     <div class="card">
       <div class="card__meta">H${esc(s.level)} · ${esc(s.completeness || 'populated')}</div>
@@ -313,6 +548,7 @@ function renderFAQ() {
 <section class="section" data-section="faq" id="section-faq">
   <h1 class="section__h">FAQ</h1>
   <p class="section__sub">${faq.items.length} items · source last updated ${esc(faq.last_source_update || '')} · ${(faq.summary?.done || 0)} DONE · ${(faq.summary?.in_validation || 0)} IN VALIDATION · ${(faq.summary?.drafting || 0)} DRAFTING</p>
+  ${renderV3Callout(faq)}
   <input id="faq-search" placeholder="Search FAQ…" style="width:100%;padding:12px;background:rgba(0,0,0,0.30);border:1px solid rgba(255,255,255,0.10);border-radius:8px;color:white;margin-bottom:16px;font-family:var(--font-body);font-size:14px" />
   <div id="faq-list">
     ${faq.items.map(i => {
@@ -337,6 +573,7 @@ function renderStakeholders() {
 <section class="section" data-section="stakeholders" id="section-stakeholders">
   <h1 class="section__h">Stakeholder Insights</h1>
   <p class="section__sub">${stakeholders.respondents.length} respondents · ${(stakeholders.aggregated_themes || []).length} themes · ${esc(stakeholders.context || '')}</p>
+  ${renderV3Callout(stakeholders)}
   <div class="grid grid--${cols}">
     ${stakeholders.respondents.map(r => `
       <div class="card">
@@ -370,8 +607,9 @@ function renderHistorical() {
 <section class="section" data-section="historical" id="section-historical">
   <h1 class="section__h">Historical</h1>
   <p class="section__sub">${sorted.length} milestones across the Dindix research arc</p>
+  ${renderV3Callout(timeline)}
   ${sorted.map(m => {
-    const accent = m.kind === 'decision' ? 'var(--lf-lime)' : (m.kind === 'future_milestone' ? '#63A0FF' : (m.kind === 'system' ? 'var(--lf-purple-300)' : 'rgba(195,171,255,0.40)'));
+    const accent = m.kind === 'decision' ? 'var(--lf-lime)' : (m.kind === 'future_milestone' ? '#63A0FF' : (m.kind === 'system' ? 'var(--lf-purple-300)' : (m.kind === 'external_regulatory' ? '#FFB454' : (m.kind === 'external_market' ? '#00F9FF' : 'rgba(195,171,255,0.40)'))));
     return `
     <div class="card" style="border-left:3px solid ${accent};padding-left:24px">
       <div class="card__meta">${esc(m.date)} · ${esc(m.kind || '')}</div>

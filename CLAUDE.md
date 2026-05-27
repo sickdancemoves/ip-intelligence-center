@@ -15,7 +15,8 @@ This repo is the **consolidated knowledge base for Dindix**, LaFinteca's new Bra
    - Stakeholder Insights → [`data/stakeholders.json`](data/stakeholders.json) — Omar, Diego, Dima responses + 5 aggregated themes (incl. divergences)
    - Timeline → [`data/timeline.json`](data/timeline.json) — 15 milestones with 3 themes (target pivot, two-stage launch, brand-first GTM)
    - Top-level highlights → [`data/overview.json`](data/overview.json) — elevator pitch, KPIs, what-we-know/testing/open-questions, strategic takeaway
-3. **Raw source files** live in `sources/` LOCALLY ONLY (gitignored — they're licensed/internal). Extracted plain-text versions live in `data/extracted/<id>.json` and ARE committed.
+3. **Raw source files** live in `sources/` LOCALLY ONLY (gitignored — they're licensed/internal). Extracted plain-text versions live in `data/extracted/<id>.json` and ARE committed. The v3 research HTML (`sources/dindix_b2b_research_v3.html`) is also copied to `public/sources/` for iframe embed.
+   - **Per-section v3 callouts**: every section's JSON has `key_findings_v3` (array) and `watch_list_v3` (array of `{trigger, signal, implication, source?, date_window?}`). Renderer in `scripts/build.mjs` (`renderV3Callout`) emits a uniform cyan-accented block at the top of each section.
 4. **Original design spec:** [`docs/superpowers/specs/2026-05-26-ip-intelligence-center-design.md`](docs/superpowers/specs/2026-05-26-ip-intelligence-center-design.md)
 5. **Implementation plan:** [`docs/superpowers/plans/2026-05-26-ip-intelligence-center.md`](docs/superpowers/plans/2026-05-26-ip-intelligence-center.md)
 
@@ -30,12 +31,17 @@ Every `data/*.json` has a `version` field and a stable schema. The most importan
 
 ## Critical strategic flags (read these before answering Dindix questions)
 
-These are surfaced explicitly because they're the unresolved-tensions in the corpus:
+These are surfaced explicitly because they're the unresolved-tensions (or recently resolved ones) in the corpus:
 
-1. **TARGET PIVOT** (April → May 2026): Marketing research targeted **iGaming + E-commerce + Import/Export merchants**. Brand foundation pivoted to **finance teams at traditional Brazilian PMEs** (NOT MEI, NOT autônomos). Different audience, different acquisition cost, different brand register. Not reconciled in any document.
-2. **TWO-STAGE LAUNCH**: M1 (29 June 2026) is a soft launch under LaFinteca brand at `la-finteca.com` with TED + Extrato + Onboarding. M2 (December 2026, TBC) is the Dindix brand premiere at `dindix.com.br` with Pix as the unlock feature.
-3. **FOUNDER ACTIVATION GAP**: Dima (CEO) wants Dindix perceived as "a reference institution in Brazil" but no founder activation strategy is documented yet. The competitive set shows 60% of competitors have invisible founders — clear cheap win.
-4. **CONTESTED MOAT**: Asaas's 42K-subscriber LinkedIn newsletter is the most underrated competitive asymmetry — Nubank has 5.97M followers and ZERO LinkedIn newsletter subs. A customer-facing newsletter is sitting open for Dindix.
+1. **TARGET PIVOT — RECONCILED IN V3** (May 26 2026): The April vs May tension is resolved. Verticals (iGaming/e-com/import-export/creators/fintechs) and buyer (finance teams) are the intersection, not competitors. Two personas pin it down: **Renata** (Founder-CFO iGaming) + **Thiago** (Ops/Finance Manager e-com). NOT "traditional PMEs."
+2. **V3 STRATEGIC POSITION** (May 26 2026): "The Pix-native payments OS for the modern Brazilian CFO." Category analogue: "The Modern Treasury for Brazil." Corridor between Conta Simples (CFO voice, expense mgmt) and Asaas (payment infra, brand-only) is unowned.
+3. **THE PIX PARADOX** (v3 central thesis): B2B Pix = 46% of value but only ~3% of count, +50% YoY (Mar 2025). BCB only began publishing inter-sector flow data (EPAE) in Oct 2025. "Brazil built the rails before it built the readouts."
+4. **REGULATORY MOAT** (v3): 4 BCB regulations in late 2025 (Res. Conj. 17/2025, 16/2025, 494–498/2025, 495/2025) actively favor a properly-named IP launching clean. Dindix's regulatory posture is itself a competitive advantage. Compliance deadline for 'banco' rename: Nov 28 2026.
+5. **STAT CORRECTION** (v3): The "16% of SMEs switched banks" figure was misinterpreted — it's actually 16% of CREDIT-DENIED SMEs. Switching is **trigger-driven** (credit denial, volume spike, reconciliation failure), NOT awareness-driven. Rewrites GTM from campaign to capture-at-trigger.
+6. **TWO-STAGE LAUNCH**: M1 (29 June 2026) is a soft launch under LaFinteca brand at `la-finteca.com` with TED + Extrato + Onboarding. M2 (December 2026, TBC) is the Dindix brand premiere at `dindix.com.br` with Pix as the unlock feature.
+7. **3-PHASE V3 BUILD PLAN**: Phase 1 (0–6mo) — CFO credibility via 3–5 named case studies + dev layer + LinkedIn pipeline + Dima founder activation. Phase 2 (6–18mo) — flagship authority asset (magazine/podcast/benchmark). Phase 3 (18–36mo) — Ramp-style creative stunt only after CFO trust earned.
+8. **FOUNDER ACTIVATION GAP**: Dima (CEO) wants Dindix perceived as "a reference institution in Brazil" but no founder activation strategy is documented yet. V3 makes this a Phase 1 deliverable (Tognini/Gottschalk model).
+9. **CONTESTED MOAT**: Asaas's 42K-subscriber LinkedIn newsletter is the most underrated competitive asymmetry — Nubank has 5.97M followers and ZERO LinkedIn newsletter subs. A customer-facing newsletter is sitting open for Dindix.
 
 ## How to update
 

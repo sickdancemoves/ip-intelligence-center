@@ -1,7 +1,13 @@
 {
-  "version": "1.0",
-  "generated_at": "2026-05-26T00:00:00Z",
+  "version": "1.1",
+  "generated_at": "2026-05-26T19:00:00Z",
   "milestones": [
+    { "date": "2025-10-01", "kind": "external_market", "label": "BCB begins publishing inter-sector Pix flow data (EPAE — Estatísticas de Pagamentos por Atividade Econômica) — first time, 5 years after Pix launched", "source_file": "sources/dindix_b2b_research_v3.html" },
+    { "date": "2025-11-28", "kind": "external_regulatory", "label": "BCB Res. Conj. 17/2025 enters force — non-bank IPs banned from using 'banco/bank/banking/bancário' in branding (1-yr compliance window to Nov 28 2026)", "source_file": "sources/dindix_b2b_research_v3.html" },
+    { "date": "2025-12-03", "kind": "external_market", "label": "Nubank publicly states intention to seek a full banking license in Brazil in 2026 — direct response to Res. Conj. 17/2025", "source_file": "sources/dindix_b2b_research_v3.html" },
+    { "date": "2025-12-31", "kind": "external_regulatory", "label": "BCB Res. Conj. 16/2025 (BaaS regulated; 'contas-bolsão' banned) + Res. 494–498/2025 (Pix accreditation tightening) + Res. 495/2025 (no coworking HQs) in force", "source_file": "sources/dindix_b2b_research_v3.html" },
+    { "date": "2026-03-15", "kind": "external_market", "label": "Asaas rebrand launches — led by Ana Couto, framework 'Da gestão à evolução', new positioning 'tecnologia financeira e operacional para negócios evoluírem'", "source_file": "sources/dindix_b2b_research_v3.html" },
+    { "date": "2026-04-15", "kind": "external_market", "label": "FitBank → Fits rebrand — forced by Res. Conj. 17/2025. fitbank.com.br → fits.cash. CEO: 'I love the name FitBank, but not its R$30M'", "source_file": "sources/dindix_b2b_research_v3.html" },
     { "date": "2026-04-30", "kind": "research_artifact", "label": "Brand Guidelines v1 published (visual identity, logo system, palette, typography)", "source_file": "sources/Brand Guidelines - Dindix.pdf" },
     { "date": "2026-04-30", "kind": "research_artifact", "label": "Stakeholder questionarios collected (Omar, Diego, Dima) — brand alignment intake", "source_files": ["sources/Questionario_Stakeholders_V2 (Omar).pdf", "sources/Questionario_Stakeholders_V3 (Diego).pdf", "sources/Questionario_Stakeholders_V4 (Dima).pdf"] },
     { "date": "2026-04-30", "kind": "research_artifact", "label": "B2B Digital Bank Research v2 published — TAM, competitive landscape, MVP/Bankeiro target = iGaming + E-commerce + Import/Export", "source_file": "sources/LF Marketing - B2B Digital Bank Research v2.pdf" },
@@ -13,15 +19,28 @@
     { "date": "2026-05-22", "kind": "research_artifact", "label": "GTM Plan v1 delivered — two production milestones: M1 (29 Jun 2026, LaFinteca brand) → M2 (Dec 2026, Dindix brand with Pix)", "source_files": ["sources/Dindix_GTM_Plan_LaFinteca.pdf", "sources/Dindix_GTM_Plan_LaFinteca.pptx"] },
     { "date": "2026-05-25", "kind": "research_artifact", "label": "Competitor channel intelligence reports completed — Asaas, Cora, Conta Simples, Nubank, Stone (5 deep-dives + matrix + brand report v3)", "source_files": ["sources/asaas-channel-report.html", "sources/cora-channel-report.html", "sources/conta-simples-channel-report.html", "sources/nubank-mega-report.html", "sources/stone-channel-report.html", "sources/dindix-competitive-matrix - Competitive Matrix.csv", "sources/dindix_competitive_brand_report_v3.html"] },
     { "date": "2026-05-25", "kind": "research_artifact", "label": "Brand Platform Matrix CSV compiled", "source_file": "sources/dindix-brand-platform-matrix - Brand Platform Matrix.csv" },
+    { "date": "2026-05-21", "kind": "external_market",   "label": "Stone launches 'Nasceu pra isso' campaign via Blast Creative — manifesto film 'Nunca Subestime um Empreendedor' + Instagram feed wiped for clean-slate visual relaunch", "source_file": "sources/dindix_b2b_research_v3.html" },
     { "date": "2026-05-25", "kind": "operational",       "label": "FAQ Dindix working sheet updated — 33 questions across 7 categories, RACI ownership tracked", "source_file": "sources/FAQ Dindix 25052026.xlsx" },
-    { "date": "2026-05-26", "kind": "system",            "label": "IP Intelligence Center built — all 21 source files synthesized into 10 data files + dashboard" },
+    { "date": "2026-05-26", "kind": "research_artifact", "label": "B2B Digital Bank Research v3 delivered — integrates Competitive Brand Teardown (11pp) + B2B Positioning Playbook (13 cos) + market research; reconciles April/May target tension; anchors 'Pix-native payments OS for the modern Brazilian CFO' position", "source_file": "sources/dindix_b2b_research_v3.html" },
+    { "date": "2026-05-26", "kind": "system",            "label": "IP Intelligence Center built — all 22 source files synthesized into 10 data files + dashboard. v3 research absorbed into each existing section with key_findings + watch_list callouts." },
+    { "date": "2026-05-31", "kind": "external_regulatory","label": "End of Pix accreditation window (Res. 494–498/2025) — IPs without Pix Direto status now capped at R$15K per transaction", "source_file": "sources/dindix_b2b_research_v3.html" },
     { "date": "2026-06-29", "kind": "future_milestone",  "label": "M1 Production target: Login/Onboarding, Extrato, TED, Receipts under LaFinteca brand (la-finteca.com)" },
+    { "date": "2026-10-14", "kind": "external_market",   "label": "Asaas Connect 2026 (3rd edition, Transamerica Expocenter SP) — only owned event franchise in BR B2B fintech. Reference point for Dindix Year 2 invitation-only operator summit play.", "source_file": "sources/asaas-channel-report.html" },
+    { "date": "2026-11-28", "kind": "external_regulatory","label": "Res. Conj. 17/2025 compliance deadline — non-bank IPs must drop 'banco' from branding or hold a banking license (R$30M+ additional capital)", "source_file": "sources/dindix_b2b_research_v3.html" },
     { "date": "2026-12-01", "kind": "future_milestone",  "label": "M2 Production target (TBC): + Pix under Dindix brand (dindix.com.br)" }
   ],
   "themes": [
     {
-      "theme": "Target pivot (Apr→May 2026)",
-      "narrative": "Marketing research (April) recommended iGaming/E-commerce/Import-Export merchants. Brand foundation (May) pivoted to 'finance teams at Brazilian PMEs.' This is the single most consequential strategic decision in the corpus and is not explicitly reconciled in any document — the dashboard surfaces this gap."
+      "theme": "Target pivot (Apr→May 2026) — RECONCILED IN V3",
+      "narrative": "Marketing research (April) recommended iGaming/E-commerce/Import-Export merchants. Brand foundation (May) pivoted to 'finance teams at Brazilian PMEs.' V3 (May 26 2026) reconciles: verticals (April) and buyer (May) are the intersection — digital-native businesses + finance teams inside them. Two personas (Renata, Founder-CFO iGaming + Thiago, Ops/Finance Manager e-com) pin it down."
+    },
+    {
+      "theme": "Regulatory tailwind (Oct–Dec 2025)",
+      "narrative": "Four BCB regulations in late 2025 actively favor a properly-named IP launching clean. Res. Conj. 17/2025 (bans 'banco' for non-bank IPs) forces FitBank→Fits and triggers Nubank's banking-license intent. Res. 494–498/2025 mandates Pix accreditation. Res. 16/2025 regulates BaaS. Res. 495/2025 bans coworking HQs. Dindix enters at the moment when 'regulated, well-named, Pix-accredited IP' is itself a competitive advantage."
+    },
+    {
+      "theme": "The 2025–2026 rebrand wave",
+      "narrative": "Four major B2B fintech rebrands inside 18 months. Asaas (Mar 2026, Ana Couto, strategic maturity). Stone (May 2026, Blast, brand maturity). FitBank→Fits (Apr 2026, regulatory). Nubank (Dec 2025, banking license intent). Pattern: market maturing from access to efficiency. Dindix launches with a coherent system from Day 1, skipping the rebrand-pain phase the market is collectively in."
     },
     {
       "theme": "Two-stage launch (LaFinteca → Dindix)",
@@ -29,7 +48,19 @@
     },
     {
       "theme": "Brand-platform investment ahead of GTM investment",
-      "narrative": "By May 2026 the brand platform (essence, values, voice, visual identity, no-go list, cultural reference stack) is extraordinarily well-developed. The GTM doc, by contrast, is operational only — no funnel, no paid strategy, no positioning vs. competitors. This is the inverse of most fintech launches."
+      "narrative": "By May 2026 the brand platform (essence, values, voice, visual identity, no-go list, cultural reference stack) is extraordinarily well-developed. The GTM doc, by contrast, is operational only — no funnel, no paid strategy, no positioning vs. competitors. V3 (May 26) adds the missing strategic phasing: a 3-phase build plan (CFO credibility → flagship authority asset → bold creative moment)."
     }
+  ],
+  "key_findings_v3": [
+    "Timeline now spans 14 months of external regulatory and market events (Oct 2025 BCB EPAE → Nov 2026 Res. 17/2025 compliance deadline) alongside Dindix's internal artifact stream.",
+    "Three external-regulatory milestones (Res. 17/2025, Res. 494–498/2025, Res. Conj. 16/2025) hit within 60 days in late 2025 — concentration creates the regulatory tailwind structurally favoring Dindix.",
+    "Four competitor rebrand events (Nubank Dec 2025, Asaas Mar 2026, Fits Apr 2026, Stone May 2026) all happen BEFORE Dindix's M2 (Dec 2026) — the market is finishing its rebrand cycle right as Dindix launches.",
+    "Asaas Connect (Oct 14 2026) and Res. 17/2025 compliance deadline (Nov 28 2026) sit between M1 (Jun 29) and M2 (Dec 1 TBC) — both are watch-list items that could shape Dindix's launch posture."
+  ],
+  "watch_list_v3": [
+    { "trigger": "Pix accreditation window confirmation", "signal": "Dindix's Pix Direto status confirmed by May 31 2026", "implication": "Removes R$15K per-tx cap; unlocks high-volume iGaming/eCom serviceability — M2 enabler", "date_window": "2026-05-01 to 2026-05-31" },
+    { "trigger": "Asaas Connect 2026 turnout", "signal": "October 14 2026 — operator/CFO attendance vs prior editions", "implication": "Validates whether invitation-only operator summit is a Year-2 Dindix play", "date_window": "2026-10-14" },
+    { "trigger": "Res. 17/2025 compliance deadline ripple", "signal": "Late 2026 — late-stage scrambles by non-compliant IPs", "implication": "Possible competitive openings as rebrands eat marketing budgets that quarter", "date_window": "2026-09 to 2026-11" },
+    { "trigger": "M2 date confirmation", "signal": "Internal — is the 'December?' date finalized by Q3 2026?", "implication": "Phase 1 (CFO credibility) timing depends on this; slipping M2 stretches Phase 1", "date_window": "2026-09" }
   ]
 }

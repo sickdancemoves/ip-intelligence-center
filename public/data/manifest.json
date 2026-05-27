@@ -1,17 +1,17 @@
 {
   "version": "1.0",
-  "generated_at": "2026-05-25T23:11:36.973Z",
+  "generated_at": "2026-05-27T08:22:48.631Z",
   "project": "IP Intelligence Center — Dindix research consolidation",
   "sections": {
     "overview": {
       "title": "Overview",
       "data_file": "data/overview.json",
-      "summary": "Elevator pitch, 6 KPIs, what-we-know/testing/open-questions."
+      "summary": "Elevator pitch, 8 KPIs, what-we-know/testing/open-questions."
     },
     "market": {
       "title": "Market & Stats",
       "data_file": "data/statistics.json",
-      "summary": "14 KPIs, 4 segments, 15 naming options explored."
+      "summary": "22 KPIs, 6 segments, 19 naming options explored."
     },
     "competitors": {
       "title": "Competitors",
@@ -46,7 +46,7 @@
     "historical": {
       "title": "Historical",
       "data_file": "data/timeline.json",
-      "summary": "15 milestones, 3 themes."
+      "summary": "26 milestones, 5 themes."
     }
   },
   "documents": [
@@ -161,6 +161,14 @@
       "chars": 9723,
       "source_file": "sources/dindix-competitive-matrix - Competitive Matrix.csv",
       "extracted_file": "data/extracted/d5858be88f.json"
+    },
+    {
+      "id": "ff1b9a76d1",
+      "filename": "dindix_b2b_research_v3.html",
+      "kind": "html",
+      "chars": 42746,
+      "source_file": "sources/dindix_b2b_research_v3.html",
+      "extracted_file": "data/extracted/ff1b9a76d1.json"
     },
     {
       "id": "722afaa71c",

@@ -1,49 +1,84 @@
 {
-  "version": "1.0",
-  "generated_at": "2026-05-26T00:00:00Z",
+  "version": "1.1",
+  "generated_at": "2026-05-26T19:00:00Z",
   "elevator_pitch": "Dindix is LaFinteca's new Brazilian Instituição de Pagamento — a regulated Conta PJ that fits inside the multi-bank reality of Brazilian finance teams rather than trying to replace their primary bank. The brand argument is taste: 'Uma Conta PJ. Considerada.'",
   "elevator_pitch_pt": "Uma Conta PJ. Considerada. Uma Instituição de Pagamento operada pela LaFinteca para equipes financeiras de PMEs brasileiras que já vivem em uma realidade multi-banco e precisam de visibilidade, controle e operação bem-feita — não de mais um banco.",
+  "v3_thesis_update": {
+    "label": "V3 Update · May 2026",
+    "headline": "The Pix paradox defines the opportunity.",
+    "central_claim": "Brazil built the rails before it built the readouts. B2B Pix grew 50% YoY in March 2025 and now accounts for 46% of total Pix value — despite being only ~3% of transaction count. BCB only began publishing inter-sector Pix flow data (EPAE) in October 2025, five years after Pix launched. Finance teams absorb volume their tooling was never designed to reconcile.",
+    "strategic_position_to_claim": "The Pix-native payments OS for the modern Brazilian CFO.",
+    "category_analogue": "'The Modern Treasury for Brazil' — the corridor sits between Conta Simples's CFO market and Asaas's payment infra architecture. Voice sharper than Asaas, more technical than Conta Simples, more editorial than either.",
+    "reconciles_target_pivot": "The April vs May target tension is reconciled: verticals = iGaming/E-commerce/Import-Export/creators/fintechs (April research) AND buyer = the finance team inside those digital-native businesses (May brand foundation). Personas: Renata (Founder-CFO, iGaming) + Thiago (Ops/Finance Manager, e-commerce). Not 'traditional PMEs' — digital-native businesses with finance teams.",
+    "source_file": "sources/dindix_b2b_research_v3.html"
+  },
   "kpis": [
-    { "label": "Competitors analyzed", "value": "5", "note": "Asaas · Cora · Conta Simples · Nubank · Stone" },
-    { "label": "Source documents",     "value": "21" },
+    { "label": "Competitors analyzed", "value": "5 + 5", "note": "Primary: Asaas · Cora · Conta Simples · Nubank · Stone. V3 secondary: InfinitePay · Inter PJ · C6 PJ · Efí Bank · Stark Bank" },
+    { "label": "Source documents",     "value": "22", "note": "+1 in v3: B2B Digital Bank Research v3" },
     { "label": "Stakeholders interviewed", "value": "3", "note": "Omar (Product) · Diego (Marketing) · Dima (CEO)" },
     { "label": "FAQ items drafted",    "value": "46", "note": "14 DONE · 14 IN VALIDATION · 14 DRAFTING · 4 EXCLUDE" },
     { "label": "Production milestones", "value": "2", "note": "M1 LaFinteca (29 Jun) · M2 Dindix (Dec TBC)" },
-    { "label": "Confluence sections",  "value": "14", "note": "Product specs synced from PL space" }
+    { "label": "GTM build phases (v3)", "value": "3", "note": "Phase 1: 0–6mo · Phase 2: 6–18mo · Phase 3: 18–36mo" },
+    { "label": "BCB regulations favoring Dindix (v3)", "value": "4", "note": "Res. Conj. 17/2025 · 16/2025 · 494–498/2025 · 495/2025" },
+    { "label": "B2B Pix share of value (v3)", "value": "46%", "note": "Only 3% of count. +50% YoY (Mar 2025). BCB Monetary Policy Report Dec 2025" }
   ],
   "what_we_know": [
-    "Brazil has digitized payments faster than it digitized financial control — Brazilians hold 6 accounts on average; 16% of SMEs switched their main business bank in the last year.",
+    "Brazil has digitized payments faster than it digitized financial control — Brazilians hold 6 accounts on average; multi-bank is structural (70M+ Open Finance consents, ~1/3 of banked population).",
     "The competitive set's brand-platform maturity is split: Stone + Nubank are fully codified (Tier 1), Cora + Conta Simples have distinctive voices but underbuilt channels (Tier 2), Asaas is mid-repositioning (Tier 3).",
     "60% of competitors have invisible founders on social — only Nubank and Conta Simples run intentional founder amplification loops.",
     "Asaas's Radar newsletter (42.5K subs) is the most underrated competitive asymmetry: Nubank has 5.97M followers and zero LinkedIn newsletter subs.",
     "Conta Simples's Claude integration (April 29 2026) is the only AI-in-finance brand moment in Brazilian fintech right now — first-mover window is open.",
     "The brand foundation is exceptionally well-developed for a pre-launch IP: essence, values, voice, no-go list, cultural reference stack all locked.",
-    "All 3 stakeholders unanimously named 'looking like just another fintech' as the #1 brand risk — the no-go list (no emojis, no celebrity, no empreendedor mythology) is a leadership mandate, not a quirk."
+    "All 3 stakeholders unanimously named 'looking like just another fintech' as the #1 brand risk — the no-go list (no emojis, no celebrity, no empreendedor mythology) is a leadership mandate, not a quirk.",
+    "V3 (May 2026): Regulatory tailwind is structural — BCB Res. Conj. 17/2025 bans non-bank IPs from using 'banco' in branding (Nov 28 2025, 1-yr compliance window). Forces FitBank→Fits rebrand. Nubank publicly stated intent to seek banking license. Dindix enters clean.",
+    "V3 (May 2026): No Brazilian B2B fintech explicitly targets digital-native businesses as primary ICP. Cora=MEI/SMB. Asaas=Business OS broadly. Conta Simples=corp cards+expense mgmt. Stone=mass merchant. Stark=enterprise. Mid-market digital-native segment is genuinely orphaned.",
+    "V3 (May 2026): B2B Pix grew 50% YoY (Mar 2025) — fastest-growing Pix segment by value. BCB only published inter-sector flow data (EPAE) in Oct 2025. Five-year gap between rails and readouts."
   ],
   "what_were_testing": [
     "TWO-STAGE LAUNCH: Soft launch under LaFinteca brand at M1 (June) → rebrand to Dindix at M2 (December) when Pix arrives. Hypothesis: this protects the Dindix brand premiere from MVP rough edges.",
-    "TARGET PIVOT: Marketing research (April) said iGaming + E-commerce + Import/Export. Brand foundation (May) says finance teams at traditional Brazilian PMEs. These are different audiences with different acquisition costs.",
-    "BRAND-FIRST GTM: The brand platform is far more developed than the GTM funnel. Hypothesis is that brand discipline compounds while funnel mechanics can be added later.",
-    "FOUNDER VOICE: Dima envisions an 'institutional reference,' but no founder activation strategy is documented yet."
+    "TARGET PIVOT (RECONCILED IN V3): April research said iGaming + E-commerce + Import/Export verticals; May brand foundation said finance teams at PMEs. V3 reconciles: verticals = digital-native businesses (April's list + creators + fintechs); buyer = the finance team inside those businesses (May's read). Two personas validate: Renata (Founder-CFO, iGaming) + Thiago (Ops/Finance Manager, e-commerce).",
+    "BRAND-FIRST GTM: The brand platform is far more developed than the GTM funnel. Hypothesis is that brand discipline compounds while funnel mechanics can be added later. V3 adds: Phase 1 (0–6mo) leads with CFO operational outcomes + dev credibility, not brand expression.",
+    "FOUNDER VOICE: Dima envisions an 'institutional reference,' but no founder activation strategy is documented yet. V3 anchors this: build a Tognini-style amplification loop (CEO personal profile feeding brand channel) from Day 1.",
+    "TRIGGER-DRIVEN ACQUISITION (NEW IN V3): Old framing assumed brand awareness drives switching. V3 corrects: switching is event-driven (credit denial, volume spike, reconciliation failure) — GTM should be capture-at-trigger, not awareness-marketing."
   ],
   "open_questions": [
-    "Which target wins — iGaming/ecommerce merchants (market research) or PME finance teams (brand foundation)?",
+    "Phase 1 of v3 plan requires 3–5 named CFO case studies in 6 months — do we have customer access through LaFinteca PSP relationships to source these?",
+    "V3 strategic position is 'Pix-native payments OS for the modern Brazilian CFO.' Is this the launch tagline or a North Star framing? Reconcile with existing 'Uma Conta PJ. Considerada.' / 'Conta PJ, made with taste.'",
     "When does the Dindix brand go live publicly? M2 is 'December?' in the GTM doc.",
-    "Will Dima Rukin (CEO) be activated on LinkedIn? The brand thesis points there but the GTM plan doesn't.",
+    "Will Dima Rukin (CEO) be activated on LinkedIn? V3 calls this out as a Phase 1 deliverable.",
     "Anthropic API key + Cloudflare deploy not yet wired — chat is local-only until then.",
     "Where do tariffs sit? FAQ has 'Quais são as taxas? TBD' as an unresolved item owned by Producto.",
     "FGC coverage? Data-protection answer? Multiple Segurança items are still DRAFTING.",
-    "The dindixsite.netlify.app preview suggests a separate site staging; relationship to this Intelligence Center is not yet defined."
+    "Phase 2 flagship asset choice (v3): magazine vs podcast vs benchmark data series ('Dindix Benchmark'). Stone's Índice do Varejo is the closest existing analogue."
   ],
-  "strategic_takeaway": "Dindix has a sharp brand thesis ('Uma Conta PJ. Considerada.') and an underbuilt GTM. The competitive set's biggest gap is editorial restraint and founder activation — both are explicit Dindix strengths waiting to be expressed. The single most consequential unresolved question is the target pivot: marketing research and brand foundation are pointing at different audiences.",
+  "strategic_takeaway": "Dindix has a sharp brand thesis ('Uma Conta PJ. Considerada.') and an underbuilt GTM. The competitive set's biggest gap is editorial restraint and founder activation — both are explicit Dindix strengths waiting to be expressed. V3 (May 2026) reconciles the prior target tension and anchors the strategic position: 'The Pix-native payments OS for the modern Brazilian CFO' — the Modern Treasury for Brazil position, sitting in a corridor no incumbent owns.",
   "next_actions_implied": [
-    "Reconcile target audience definition (iGaming/ecom merchants vs PME finance teams) before launch comms are written",
+    "V3 Phase 1 (0–6mo): Land 3–5 named CFO references at mid-market companies with quantified outcomes (R$ saved, hours saved, % conciliação automatizada)",
+    "V3 Phase 1: Stand up dev-facing layer (API docs, sandbox, Postman workspace) as infrastructure credibility signal",
+    "V3 Phase 1: Launch LinkedIn as a pipeline channel from Day 1 (Conta Simples model), not a talent channel (Cora/Asaas trap)",
+    "V3 Phase 1: Activate Dima Rukin's personal LinkedIn feeding the Dindix brand channel (Tognini + Gottschalk model)",
     "Finalize M2 date and the LaFinteca → Dindix brand handover ceremony",
-    "Activate Dima Rukin's LinkedIn voice well before M2",
     "Complete the 14 IN VALIDATION + 14 DRAFTING FAQ items before site launch",
     "Build product/customer newsletter (LinkedIn or email) — the contested competitive moat is sitting open"
   ],
+  "key_findings_v3": [
+    "RECONCILIATION: The April vs May target pivot is no longer a tension. Verticals = digital-native businesses (iGaming + E-com + Import/Export + creators + fintechs); buyer = the finance team inside those verticals. Two personas pin it down: Renata (Founder-CFO, iGaming) + Thiago (Ops/Finance Manager, e-com).",
+    "NEW CENTRAL THESIS: The Pix paradox. B2B Pix = 46% of value but only 3% of count, growing 50% YoY. BCB only published inter-sector flow data in Oct 2025. Volume arrived; intelligence didn't.",
+    "REGULATORY MOAT: 4 BCB regulations in 2025 actively favor a properly-named IP launching clean. Dindix enters at the exact moment when 'regulated, well-named, Pix-accredited IP' is a competitive advantage rather than a baseline.",
+    "STAT CORRECTION: The widely-cited '16% of SMEs switched banks' figure was misinterpreted. Actual Visa Panorama PME data: 16% of CREDIT-DENIED SMEs switched. Switching is trigger-driven, not awareness-driven — rewrites the GTM logic.",
+    "EMPTY CORRIDOR: No Brazilian B2B fintech owns CFO-grade, Pix-Direto-native, POV-led communication. Modern Treasury analogue for Brazil is unclaimed.",
+    "3-PHASE BUILD PLAN replaces the prior 'brand-first / GTM-later' looseness: Phase 1 (CFO credibility, 0–6mo) → Phase 2 (signature authority asset, 6–18mo) → Phase 3 (bold creative moment, 18–36mo)."
+  ],
+  "watch_list_v3": [
+    { "trigger": "Asaas 'Business OS' rebrand traction with iGaming/cross-border verticals", "signal": "Case studies appear on asaas.com for iGaming or cross-border by Q3 2026", "implication": "Dindix must accelerate vertical proof of expertise (named iGaming wins)", "source": "v3 §11 Strategy" },
+    { "trigger": "BCB extends Res. Conj. 17/2025 to 'operating layer / operations' terminology", "signal": "New BCB resolution or interpretive note restricting non-bank IP word choices", "implication": "Re-screen all Dindix copy and positioning vocabulary", "source": "v3 §1 Regulatory" },
+    { "trigger": "New entrant raises Series A/B targeting iGaming or creator B2B banking", "signal": "Fundraise announcement before Dindix M2 launch (Dec 2026)", "implication": "Accelerate to MVP; prioritize iGaming wins", "source": "v3 §11 Thresholds" },
+    { "trigger": "QI Tech / Kanastra / Celcoin ship better infra than Dindix MVP", "signal": "Reconciliation time / cash visibility benchmarks beat Dindix in customer benchmarks", "implication": "Brand investment compounds only if underlying CFO experience leads — product takes priority", "source": "v3 §11 Thresholds" },
+    { "trigger": "Conta Simples expands into payment operations (their adjacent lane)", "signal": "Conta Simples product launch or messaging shift toward Pix-native operations vs. expense management", "implication": "The 'Modern Treasury for Brazil' corridor narrows fast — accelerate Phase 1 case studies", "source": "v3 §7 Empty space" },
+    { "trigger": "Stone 'Nasceu pra isso' campaign extends into B2B finance-team messaging", "signal": "Stone messaging shifts from merchants/empreendedores to CFOs/finance teams in H2 2026", "implication": "Reassess Dindix's 'CFO-grade voice' differentiation", "source": "v3 §7 Rebrand wave" }
+  ],
   "source_files_referenced_for_synthesis": [
-    "All 21 files in sources/ + Confluence page 631635969 (Dindix PJ: Product Specs)"
+    "All 21 prior files in sources/ + Confluence page 631635969 (Dindix PJ: Product Specs)",
+    "sources/dindix_b2b_research_v3.html (added May 26 2026 — supersedes prior thesis where conflicting)"
   ]
 }

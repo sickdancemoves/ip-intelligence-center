@@ -1,7 +1,7 @@
 {
-  "version": "1.0",
-  "generated_at": "2026-05-26T00:00:00Z",
-  "schema_note": "Source channel reports are LinkedIn + Instagram audits (May 25 2026). Schema reflects channel/marketing intelligence rather than product pricing. Pricing data not present in current corpus.",
+  "version": "1.1",
+  "generated_at": "2026-05-26T19:00:00Z",
+  "schema_note": "v1.0 channel reports from LinkedIn + Instagram audits (May 25 2026). v1.1 (May 26 2026) integrates B2B Digital Bank Research v3 — adds rebrand wave context, what-to-steal tactics, secondary competitors (InfinitePay/Inter PJ/C6 PJ/Efí/Stark), and a 13-company global reference framework. Schema reflects channel/marketing intelligence; pricing data not present.",
   "competitors": [
     {
       "id": "nubank",
@@ -438,5 +438,181 @@
     "Sponsorship strategy",
     "Audience tier architecture",
     "Talent function growth signals"
+  ],
+  "rebrand_wave_v3": {
+    "label": "The 2025–2026 rebrand wave — and what it signals",
+    "narrative": "Four major rebrands in Brazilian B2B fintech in 2025–2026. The triggers differ. The pattern is the same: the market is maturing from access to efficiency.",
+    "events": [
+      {
+        "brand": "Asaas",
+        "date": "2026-03",
+        "trigger": "Strategic maturity",
+        "led_by": "Ana Couto agency",
+        "framework": "Da gestão à evolução",
+        "new_positioning": "tecnologia financeira e operacional para negócios evoluírem",
+        "leadership_quote": "CRO Júnior Beltrão: 'The market moved from access to efficiency — we had to reflect that.'",
+        "visual_change": "Wings replaced with abstract geometric mark; refined institutional blue",
+        "ana_couto_framing": "Central de controle definitiva dos gestores",
+        "sources": ["Ana Couto case", "ABRAMARK"]
+      },
+      {
+        "brand": "Stone",
+        "date": "2026-05-21",
+        "trigger": "Brand maturity / category leadership",
+        "campaign": "Nasceu pra isso",
+        "agency": "Blast Creative",
+        "manifesto_film": "Nunca Subestime um Empreendedor",
+        "ambassadors": ["Luciano Huck", "Natalia Beauty", "Rony Meisler (Reserva)", "Alfredo Soares (G4/VTEX)"],
+        "scale": "~5M clients",
+        "notable_move": "Instagram feed wiped to launch new visual system on clean slate — deliberate sacrifice of algorithmic history for directional clarity",
+        "sources": ["CreativosBR", "PR Newswire"]
+      },
+      {
+        "brand": "Fits (ex-FitBank)",
+        "date": "2026-04",
+        "trigger": "Regulatory — BCB Res. Conj. 17/2025 forced the rename",
+        "cost_of_keeping_old_name": "R$30M in additional regulatory capital",
+        "ceo_quote": "Otávio Farah: 'I love the name FitBank, but not its R$30M.'",
+        "actions": "Renamed, redomained (fitbank.com.br → fits.cash), reregistered",
+        "source": "Finsiders Brasil"
+      },
+      {
+        "brand": "Nubank",
+        "date": "2025-12-03",
+        "trigger": "Regulatory response to Res. Conj. 17/2025",
+        "action": "Publicly stated intention to seek a full banking license in Brazil in 2026",
+        "significance": "The largest neobank in the world adapting to Brazil's evolving regulatory clarity — validates the regulatory direction."
+      }
+    ]
+  },
+  "what_to_steal_v3": {
+    "label": "What to steal from each competitor",
+    "narrative": "From the v3 Competitive Brand Teardown. Specific, low-cost tactics Dindix can adopt without copying brand identity.",
+    "items": [
+      { "source": "Cora", "tactic": "Hashtag content architecture", "rationale": "#TemNaCora model → #DentroDoDindix, #PixDireto. Low-cost way to organize explainer content into discoverable series from day one." },
+      { "source": "Asaas", "tactic": "LinkedIn newsletter as owned-audience moat", "rationale": "Radar Asaas (42.5K subs on 147K followers) proves the model. A monthly 'Dindix Radar' on Pix infrastructure and settlement economics would compound faster than any other single investment." },
+      { "source": "Asaas", "tactic": "Developer content layer + annual event", "rationale": "'Dindix Dev' track (API quickstarts, webhook flows) for the technical buyer. Year 2: invitation-only operator summit (50–100 CFOs)." },
+      { "source": "Stone", "tactic": "Proprietary data asset (Índice do Varejo model)", "rationale": "A monthly Pix Direto market data brief — transaction volumes, intermediation costs, settlement benchmarks — would position Dindix as the category's reference point." },
+      { "source": "Stone", "tactic": "Two-tier brand architecture logic", "rationale": "The Stone ↔ Ton split is the structural reference for LaFinteca Group → Dindix. Endorsed by parent, distinct creative universe, clearly segmented ICP." },
+      { "source": "Conta Simples", "tactic": "CFO-grade voice + newsjacking format", "rationale": "'Pre-spend control' problem framing and real-news-as-object-lesson mechanics apply directly to Pix Direto: 'how much did PSP intermediation cost you last month?'" },
+      { "source": "Conta Simples", "tactic": "Founder amplification loop", "rationale": "Tognini + Gottschalk personal profiles feeding the brand channel. Build the equivalent loop for Dima from launch." },
+      { "source": "Nubank", "tactic": "Cross-channel brand coherence", "rationale": "Two channels, zero drift. When Dindix has LinkedIn + Instagram + newsletter running, the brand system must transfer without confusion." }
+    ]
+  },
+  "secondary_competitors_v3": {
+    "label": "Secondary competitive set (v3 expansion)",
+    "narrative": "From the v3 competitive quadrant — 9 Brazilian PJ fintechs plotted on Emotional↔Functional × Corp↔Innovator axes. These 5 sit outside the core 5 but shape the competitive field. Lighter-detail entries reflect public-facing channel observation only.",
+    "competitors": [
+      {
+        "id": "infinitepay",
+        "name": "InfinitePay",
+        "scale": "~6M users (total PF+PJ)",
+        "position_on_quadrant": "Emotional × Innovator (Digital-Native Warmth)",
+        "category": "Mobile-first payments, merchant + PJ blended",
+        "implications_for_dindix": "Consumer-style InfinitePay sits adjacent to Dindix on the Innovator axis — Dindix differentiates by Functional rigor (CFO/finance-team voice, not emotional consumer voice)."
+      },
+      {
+        "id": "inter-pj",
+        "name": "Inter PJ",
+        "scale": "~35M users (total PF+PJ combined; PJ-specific not disclosed)",
+        "position_on_quadrant": "Functional × Corp-Traditional",
+        "category": "Bank holding (full license) — PJ within a consumer-bank ecosystem",
+        "implications_for_dindix": "Big total user base but PJ is not the primary product. Dindix's specialist focus on Pix-Direto-native finance-team workflows is a clear differentiator."
+      },
+      {
+        "id": "c6-pj",
+        "name": "C6 PJ",
+        "scale": "~30M users (total PF+PJ combined)",
+        "position_on_quadrant": "Functional × Corp-Traditional (slightly innovator-lean)",
+        "category": "Bank with PJ vertical — corporate-glossy aesthetic",
+        "implications_for_dindix": "C6's PJ is bank-coordinated, not specialist. Dindix's editorial register (precise + technically fluent) reads differently from C6's corporate-glossy."
+      },
+      {
+        "id": "efi-bank",
+        "name": "Efí Bank (Gerencianet)",
+        "scale": "Smaller than top 5 but established",
+        "position_on_quadrant": "Functional × Innovator (Tech-Native Infra) — low-emotional corner",
+        "category": "Payment infra / API-first — closest functional analogue to Dindix's infra positioning",
+        "implications_for_dindix": "Closest functional positioning analogue. Dindix differentiates by editorial/CFO-grade voice on top of infra credibility (Efí is infra-only, no editorial layer)."
+      },
+      {
+        "id": "stark-bank",
+        "name": "Stark Bank",
+        "scale": "Enterprise-only — serves ~52 crypto/blockchain firms (Bloomberg/Pymnts Mar 2025)",
+        "position_on_quadrant": "Functional × Corp-Innovator (Institutional Tech-Native)",
+        "category": "Enterprise B2B banking — fintech-for-fintechs",
+        "ceo_quote": "'In a large enterprise, the customer doesn't want a few clicks. You want control and scalability.'",
+        "implications_for_dindix": "Stark is the only player actively serving fintechs but only at enterprise scale. Dindix can address mid-market fintechs (1,700 active BR fintechs, most below Stark's threshold) with the same operational rigor at a different segment."
+      }
+    ]
+  },
+  "global_reference_framework_v3": {
+    "label": "13-company global B2B fintech reference framework",
+    "narrative": "From the B2B Positioning Playbook. These are NOT competitors — they are global B2B fintech brands whose messaging strategies, authority assets, and tone calibration inform how Dindix should communicate. The Brazilian competitive quadrant defines who Dindix actually competes against.",
+    "references": [
+      { "brand": "Stripe", "icp_language": "Developers → enterprise", "authority_asset": "Docs (4242…)", "tone": "Restrained, design-led", "category_move": "GDP of the internet", "dindix_signal": "Dev-credibility layer, NOT the lead message" },
+      { "brand": "Ramp", "icp_language": "CFOs, controllers", "authority_asset": "Brian's First Day", "tone": "Bold, no-hedging", "category_move": "Spending made smarter", "dindix_signal": "Phase 3 creative stunt register" },
+      { "brand": "Brex", "icp_language": "Founders → enterprise", "authority_asset": "Brex Benchmark", "tone": "Modern, direct", "category_move": "Incorp to IPO", "dindix_signal": "Don't copy founder-first identity" },
+      { "brand": "Mercury", "icp_language": "Founders, finance teams", "authority_asset": "Meridian magazine", "tone": "Warm, editorial", "category_move": "Banking as magic", "dindix_signal": "Phase 2 editorial asset reference" },
+      { "brand": "Modern Treasury", "icp_language": "Engineers + finance ops", "authority_asset": "'Payment ops' SEO moat", "tone": "Restrained, technical", "category_move": "Created 'payment operations'", "dindix_signal": "★ CLOSEST CATEGORY ANALOGUE FOR BRAZIL" },
+      { "brand": "Adyen", "icp_language": "Enterprise merchants", "authority_asset": "Logos + volume claims", "tone": "Restrained, premium", "category_move": "Single platform", "dindix_signal": "Premium-restrained tone reference" },
+      { "brand": "Primer", "icp_language": "Payments teams", "authority_asset": "CEO voice + logos", "tone": "Bold, confrontational", "category_move": "Unified intelligence", "dindix_signal": "Confrontational only with verifiable data" },
+      { "brand": "EBANX", "icp_language": "Global → LATAM", "authority_asset": "Beyond Borders + LABS", "tone": "Editorial, regional", "category_move": "LATAM expertise", "dindix_signal": "Phase 2 editorial warmth model" }
+    ]
+  },
+  "empty_space_v3": {
+    "label": "The empty space Dindix can own",
+    "headline": "The corridor is empty.",
+    "argument": "None of the five Brazilian competitors owns CFO-grade, Pix-Direto-native, POV-led communication for Brazilian B2B payments. Cora went deep on emotional intimacy but capped at MEI and is now dark on social. Asaas built the most defensible newsletter moat but stays muted at the brand level and invisible at the C-suite. Stone has the largest audience and the only proprietary data series but publishes at a fraction of its capacity. Conta Simples speaks the CFO's language more fluently than anyone — but through expense management, not payment infrastructure. Nubank owns 6M CNPJs on the back of a consumer brand with no Pix Direto category depth.",
+    "dindix_position": "Dindix's ICP — digital-native businesses with real volume and reconciliation pain — sits between Conta Simples's addressable CFO market and Asaas's payment infra architecture. The voice should be sharper than Asaas, more technical than Conta Simples, and more editorial than either. No Brazilian B2B fintech has credibly claimed 'the Modern Treasury for Brazil' position."
+  },
+  "asaas_v3_update": {
+    "rebrand_date": "2026-03",
+    "led_by": "Ana Couto",
+    "framework": "Da gestão à evolução",
+    "new_positioning": "tecnologia financeira e operacional para negócios evoluírem",
+    "scale_update": "200K active clients · R$500M ARR (May 2025) · R$820M Series C led by BOND Capital (Mary Meeker) with SoftBank — largest LatAm fintech round of 2024",
+    "actuals_2024": "R$339.5M gross revenue (+54%) · TPV R$43.5B (+103%)",
+    "marketing_investment": "+60% YoY",
+    "revenue_target_2026_2027": "R$1B 2026 → R$2B 2027",
+    "key_distinction_vs_dindix": "Asaas leads with 'central de controle dos gestores' = expense/operations management. Dindix differentiates by leading with payment operations / Pix-Direto-native infra."
+  },
+  "stone_v3_update": {
+    "campaign_date": "2026-05-21",
+    "campaign_name": "Nasceu pra isso",
+    "agency": "Blast Creative",
+    "manifesto_film": "Nunca Subestime um Empreendedor",
+    "ambassadors_2026": ["Luciano Huck", "Natalia Beauty", "Rony Meisler (Reserva)", "Alfredo Soares (G4/VTEX)"],
+    "scale_update": "~5M clients",
+    "feed_reset": "Instagram feed wiped to launch new visual system on clean slate (May 2026) — deliberate sacrifice of algorithmic history",
+    "implication_for_dindix": "Stone messaging stays anchored to merchants/empreendedores, not CFOs. Watch if 'Nasceu pra isso' extends into finance-team messaging in H2 2026 — would compress Dindix's CFO-grade differentiation."
+  },
+  "cora_v3_update": {
+    "scale_update": "1.7M+ PJ accounts · R$190B+ transacted (Jun 2025) · revenue +74% (2022→2023) · 1% of Brazil's GDP transacted via Cora in 2023 · breakeven Q4 2024 maintained",
+    "aspiration": "Serve 25% of Brazilian PMEs by 2035",
+    "positioning_distinction": "Cora = gestão financeira (cash flow + collections + invoice issuance + working capital). NOT payment operations infrastructure.",
+    "limitation": "Capped at MEI / micro-SMB segment. Premium brand voice but near-zero publishing machine. Instagram offline."
+  },
+  "conta_simples_v3_update": {
+    "scale_update": "30K+ active corporate users · SCD license Dec 2023 · Series B USD 41.5M (R$202M) Jan 2024 led by Base10 Partners · breakeven 2023 · 2023 TPV R$18B",
+    "product_distinction": "Expense management + corporate cards + B2B BNPL via Pix — explicitly complementary to Dindix, not competitive.",
+    "implication_for_dindix": "Conta Simples is the closest register to what Dindix should be. CFO-grade voice, product-led content, quantified case studies. The difference: they lead with expense management, not payment operations. Dindix occupies the adjacent lane."
+  },
+  "key_findings_v3": [
+    "Three of five primary competitors are mid-rebrand in Q1-Q2 2026 (Asaas Mar, Cora ongoing, Stone May). Dindix launching with a coherent system from Day 1 skips the rebrand-pain phase the market is collectively in.",
+    "The 'Modern Treasury for Brazil' positioning is genuinely unclaimed. Conta Simples is closest (CFO voice) but anchored in expense management; Asaas is closest on infra but stays brand-level, C-suite-invisible.",
+    "Asaas Series C (R$820M, BOND/SoftBank — largest LatAm fintech round 2024) and Cora aspiration (25% of PMEs by 2035) confirm both have aggressive expansion runways. Dindix's specialist focus is the differentiator, not scale.",
+    "5 additional secondary competitors mapped (InfinitePay, Inter PJ, C6 PJ, Efí Bank, Stark Bank). Efí is the closest functional analogue (infra-only, no editorial); Stark is enterprise-only — leaves mid-market fintechs uncovered.",
+    "13-company global reference framework (Stripe/Ramp/Brex/Mercury/Modern Treasury/Adyen/Primer/EBANX) anchors voice calibration. Modern Treasury is the closest category analogue. Mercury + EBANX = Phase 2 editorial warmth model. Ramp = Phase 3 creative stunt register only."
+  ],
+  "watch_list_v3": [
+    { "trigger": "Asaas 'Business OS' rebrand traction with iGaming/cross-border verticals", "signal": "Case studies appear on asaas.com for iGaming or cross-border by Q3 2026", "implication": "Accelerate Dindix vertical proof of expertise (named iGaming wins)", "source": "v3 §11" },
+    { "trigger": "Conta Simples expands into payment operations", "signal": "Product launch or messaging shift toward Pix-native operations vs. expense management", "implication": "The 'Modern Treasury for Brazil' corridor narrows fast — accelerate Phase 1 case studies", "source": "v3 §7" },
+    { "trigger": "Stone 'Nasceu pra isso' extends into B2B finance-team messaging", "signal": "Stone shifts messaging from merchants/empreendedores to CFOs in H2 2026", "implication": "Reassess Dindix's CFO-grade voice differentiation; Stone has 2.47M LinkedIn followers", "source": "v3 §7" },
+    { "trigger": "Cora restarts Instagram + accelerates LinkedIn cadence", "signal": "Cora posts return to 3+/week or Instagram comes back online (currently offline)", "implication": "Cora marketing function grew +67% in 6mo — content engine likely incoming H2 2026", "source": "Cora v3 channel report" },
+    { "trigger": "Asaas Connect 2026 (Oct 14 2026)", "signal": "Asaas's third Connect event — sizing of operator/CFO turnout", "implication": "Validates the invitation-only operator summit play Dindix should build for Year 2", "source": "Asaas channel report + v3" },
+    { "trigger": "Conta Simples Claude integration evolves / others follow", "signal": "Conta Simples deepens AI-in-finance positioning, or Asaas/Cora launch competing AI features", "implication": "First-mover AI-in-finance window (currently uncontested) closes; Dindix should claim before Q3 2026", "source": "v3 cross-competitor + CS channel report" },
+    { "trigger": "New entrant raises Series A/B targeting iGaming or creator B2B banking", "signal": "Fundraise announcement before Dindix M2 (Dec 2026)", "implication": "Accelerate to MVP; prioritize iGaming wins", "source": "v3 §11" },
+    { "trigger": "QI Tech / Kanastra / Celcoin ship better infra", "signal": "Reconciliation time / cash visibility benchmarks beat Dindix in customer reports", "implication": "Brand investment compounds only if underlying product leads — product takes priority", "source": "v3 §11" }
   ]
 }

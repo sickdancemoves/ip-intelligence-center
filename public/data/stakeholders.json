@@ -193,5 +193,17 @@
     "sources/Questionario_Stakeholders_V2 (Omar).pdf",
     "sources/Questionario_Stakeholders_V3 (Diego).pdf",
     "sources/Questionario_Stakeholders_V4 (Dima).pdf"
+  ],
+  "key_findings_v3": [
+    "STAKEHOLDER ALIGNMENT VALIDATED BY V3: Where stakeholders diverged (target audience), v3 reconciles in their direction — verticals (Omar/marketing) + finance teams (Diego/brand) are the intersection, not competitors.",
+    "DIMA'S 'INSTITUTIONAL REFERENCE' VISION GETS A SPECIFIC PATH: v3 strategic position ('Pix-native payments OS for the modern Brazilian CFO') + Phase 1 founder activation (Dima's LinkedIn feeding brand channel) turn the 5-year vision into a 6-month operational deliverable.",
+    "OMAR'S 'PAYMENTS DEPTH' FRAMING MAPS TO V3 NORTH STAR: 'The operating layer connecting accounts, flows, and decisions across banks. Pix-native infrastructure.' Validates Omar's payments-first framing as the M2 product direction.",
+    "DIEGO'S 'REDEFINE THE CATEGORY' FRAMING MAPS TO V3 PHASE 2: Define the category term in Portuguese, own its definition on a /learn page, become the SERP-canonical answer (Modern Treasury playbook in BR). Diego's framing becomes the 6–18mo work.",
+    "STAKEHOLDER #1 BRAND RISK ('looking like just another fintech') REINFORCED BY V3 GUARDRAILS: 6 anti-patterns + 6 guardrails (no celebrities, no warmth, no tutorials-first, no LinkedIn-as-talent, no mass-market, no dual taglines) operationalize the unanimous 'don't be generic' mandate."
+  ],
+  "watch_list_v3": [
+    { "trigger": "Dima personal LinkedIn activation", "signal": "Dima begins posting from personal LinkedIn feeding the Dindix brand channel by Phase 1 (Q3 2026)", "implication": "Without founder activation, the 'institutional reference' vision lacks a delivery vector", "source": "v3 §11 Phase 1 + Conta Simples model" },
+    { "trigger": "Stakeholder re-alignment after v3", "signal": "Omar/Diego/Dima reviewed v3 reconciliation and agreed on target ICP framing by Phase 1 launch", "implication": "Public stakeholder agreement on 'digital-native businesses + finance teams' closes a 6-week open question", "source": "v3 reconciliation + stakeholder context" },
+    { "trigger": "Stakeholder 1-sentence brand description convergence", "signal": "All three stakeholders re-tested on Q4 ('Describe the company in one sentence, without technical terms') — do answers converge after v3?", "implication": "Pre-v3 the answers were structurally different; convergence is a brand-alignment health metric", "source": "Stakeholder Q4 + v3 reconciliation" }
   ]
 }

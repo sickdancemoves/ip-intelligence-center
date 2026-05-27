@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Dindix — B2B Digital Bank Research v3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --bg:#f7f6f3;--ink:#161616;--ink-soft:#4a4a4a;--ink-mute:#8a8a8a;
+  --rule:#d8d4ca;--paper:#ffffff;
+  --accent:#002DD1;--accent-light:#edf2ff;--accent-dark:#001A99;
+  --cyan:#00C4CA;--cyan-light:#e6fafb;
+  --green:#2a7d4f;--green-light:#eaf5ef;
+  --red:#a4422d;--red-light:#fceeed;
+  --amber:#8a5a00;--amber-light:#fef7e0;
+  --cora:#7b3fe4;--asaas:#1f5fd6;--stone:#00aa4f;--cs:#3b82f6;--nu:#8b22c7;--stark:#0d3f50;
+  --serif:"Newsreader","Iowan Old Style","Apple Garamond","Baskerville","Georgia",serif;
+  --sans:"DM Sans",-apple-system,BlinkMacSystemFont,"Helvetica Neue","Arial",sans-serif;
+  --mono:"JetBrains Mono","SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.6}
+.wrap{max-width:980px;margin:0 auto;padding:48px 40px 80px}
+
+/* ─── TYPOGRAPHY ─── */
+h1{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.18;letter-spacing:-0.02em;margin-bottom:10px}
+h2{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.25;letter-spacing:-0.01em;margin-bottom:6px}
+h3{font-family:var(--serif);font-weight:500;font-size:18px;line-height:1.3;margin-bottom:4px}
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:12px}
+.subtitle{font-size:15px;color:var(--ink-soft);max-width:720px;line-height:1.55}
+p{margin-bottom:12px}
+
+/* ─── STRUCTURE ─── */
+.section-num{font-family:var(--mono);font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:6px;margin-top:56px}
+.section-divider{border-top:1px solid var(--rule);margin:48px 0}
+.section-desc{font-size:14px;color:var(--ink-soft);max-width:720px;line-height:1.6;margin-bottom:24px}
+
+/* ─── HEADER ─── */
+.report-header{margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--rule)}
+
+/* ─── TLDR / CALLOUT BOXES ─── */
+.tldr{background:var(--accent-light);border-left:3px solid var(--accent);padding:20px 24px;margin-bottom:40px;border-radius:0 6px 6px 0}
+.tldr-label{font-family:var(--mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:8px;font-weight:500}
+.tldr p{font-size:13px;color:var(--ink-soft);line-height:1.65;margin-bottom:8px}
+.tldr p:last-child{margin-bottom:0}
+
+.callout{padding:16px 20px;margin-bottom:20px;border-radius:0 6px 6px 0}
+.callout.blue{background:var(--accent-light);border-left:3px solid var(--accent)}
+.callout.green{background:var(--green-light);border-left:3px solid var(--green)}
+.callout.amber{background:var(--amber-light);border-left:3px solid var(--amber)}
+.callout.red{background:var(--red-light);border-left:3px solid var(--red)}
+.callout-label{font-family:var(--mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;font-weight:500}
+.callout.blue .callout-label{color:var(--accent-dark)}
+.callout.green .callout-label{color:var(--green)}
+.callout.amber .callout-label{color:var(--amber)}
+.callout.red .callout-label{color:var(--red)}
+.callout p{font-size:13px;color:var(--ink-soft);line-height:1.6;margin-bottom:6px}
+.callout p:last-child{margin-bottom:0}
+
+/* ─── STAT GRID ─── */
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}
+.stat-card{background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:16px 18px;border-top:3px solid var(--accent)}
+.stat-card.cyan{border-top-color:var(--cyan)}
+.stat-label{font-family:var(--mono);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:6px}
+.stat-value{font-family:var(--serif);font-size:26px;font-weight:500;line-height:1.1;margin-bottom:4px}
+.stat-sub{font-size:11px;color:var(--ink-mute);line-height:1.4}
+
+/* ─── TWO/THREE COL ─── */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:24px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-bottom:24px}
+.g4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px;margin-bottom:20px}
+
+/* ─── BRAND CARDS ─── */
+.brand-card{background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:20px;margin-bottom:20px}
+.brand-card-header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.brand-name{font-family:var(--serif);font-size:20px;font-weight:500}
+.brand-meta{font-family:var(--mono);font-size:10px;color:var(--ink-mute);letter-spacing:0.06em}
+.brand-archetype{font-size:13px;color:var(--ink-soft);margin-bottom:12px;font-style:italic}
+
+/* ─── PILLAR BARS ─── */
+.pillar{border-left:2px solid var(--rule);padding:6px 12px;margin-bottom:8px}
+.pillar-title{font-size:13px;font-weight:600;margin-bottom:2px}
+.pillar-weight{font-family:var(--mono);font-size:10px;color:var(--ink-mute);float:right}
+.pillar-body{font-size:12px;color:var(--ink-soft);line-height:1.5}
+
+/* ─── STRENGTH/WEAKNESS ─── */
+.sw-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.sw{padding:12px 16px;border-radius:4px}
+.sw.str{background:var(--green-light);border-left:3px solid var(--green)}
+.sw.wk{background:var(--red-light);border-left:3px solid var(--red)}
+.sw h5{font-family:var(--mono);font-size:9px;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:6px}
+.sw.str h5{color:var(--green)}.sw.wk h5{color:var(--red)}
+.sw ul{padding-left:14px;margin:0}
+.sw li{font-size:12px;color:var(--ink-soft);line-height:1.45;margin-bottom:3px}
+
+/* ─── STAT ROW (inline) ─── */
+.stat-row{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:12px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:14px}
+.sr-item .sr-label{font-family:var(--mono);font-size:8px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:2px}
+.sr-item .sr-value{font-family:var(--serif);font-size:15px;line-height:1.1}
+.sr-item .sr-value.good{color:var(--green)}
+.sr-item .sr-value.alert{color:var(--red)}
+
+/* ─── TABLES ─── */
+table{width:100%;border-collapse:collapse;margin-bottom:24px;font-size:12px}
+table th{font-family:var(--mono);font-size:10px;letter-spacing:0.07em;text-transform:uppercase;color:var(--ink-mute);padding:10px 12px;border-bottom:1px solid var(--rule);background:var(--paper);text-align:left;white-space:nowrap}
+table td{padding:10px 12px;border-bottom:1px solid var(--rule);color:var(--ink-soft);vertical-align:top;line-height:1.45}
+table td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
+table tr:last-child td{border-bottom:none}
+table tr.highlight{background:var(--accent-light)}
+table tr.highlight td{color:var(--accent-dark);font-weight:600}
+
+/* ─── POSITION CARDS ─── */
+.pos-card{border-top:3px solid var(--accent);padding:18px 20px;background:var(--paper);border-radius:0 0 4px 4px;border:1px solid var(--rule);border-top:3px solid var(--accent);margin-bottom:16px}
+.pos-card.recommended{border-top-color:#b8522a;background:#fdf9f6}
+.pos-tag{font-family:var(--mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.pos-card.recommended .pos-tag{color:#b8522a}
+.pos-name{font-family:var(--serif);font-size:16px;margin-bottom:6px;line-height:1.25}
+.pos-desc{font-size:12px;color:var(--ink-soft);line-height:1.55;margin-bottom:8px}
+.pos-tf{font-size:11px;color:var(--ink-mute);line-height:1.5;padding-top:10px;border-top:1px solid var(--rule)}
+.pos-tf strong{color:var(--ink-soft)}
+
+/* ─── REC BLOCKS ─── */
+.rec-block{background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:18px 22px;margin-bottom:16px}
+.rec-phase{font-family:var(--mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:4px;font-weight:500}
+.rec-title{font-family:var(--serif);font-size:16px;line-height:1.3;margin-bottom:8px}
+.rec-body{font-size:12px;color:var(--ink-soft);line-height:1.6;margin-bottom:8px}
+.rec-threshold{font-size:11px;color:var(--ink-mute);line-height:1.5;padding-top:8px;border-top:1px solid var(--rule)}
+
+/* ─── ANTI CARDS ─── */
+.anti-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
+.anti-card{background:var(--red-light);border-left:3px solid var(--red);padding:14px 16px;border-radius:0 6px 6px 0}
+.anti-brand{font-weight:600;font-size:13px;color:var(--red);margin-bottom:4px}
+.anti-text{font-size:12px;color:var(--ink-soft);line-height:1.5}
+
+/* ─── PERSONA CARDS ─── */
+.persona-card{background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:22px 24px;margin-bottom:20px}
+.persona-header{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.persona-tag{font-family:var(--mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;font-weight:500}
+.persona-name{font-family:var(--serif);font-size:20px;font-weight:500}
+.persona-profile{font-size:13px;color:var(--ink-mute);line-height:1.5;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+.persona-trait{margin-bottom:10px}
+.persona-trait strong{font-size:13px;display:block;margin-bottom:2px}
+.persona-trait span{font-size:12px;color:var(--ink-soft);line-height:1.5}
+
+/* ─── SOURCE LINKS ─── */
+.sources{margin-top:16px;padding-top:12px;border-top:1px solid var(--rule)}
+.sources a{font-family:var(--mono);font-size:10px;color:var(--accent);text-decoration:none;margin-right:16px;letter-spacing:0.03em}
+.sources a:hover{text-decoration:underline}
+.sources a::before{content:"↗ "}
+
+/* ─── CAVEATS ─── */
+.caveats{margin-top:32px;padding:20px;background:var(--paper);border:1px solid var(--rule);border-radius:6px}
+.caveats-title{font-family:var(--mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:10px}
+.caveats ul{list-style:none;padding:0}
+.caveats li{font-size:12px;color:var(--ink-soft);line-height:1.55;padding-left:16px;position:relative;margin-bottom:6px}
+.caveats li::before{content:"·";position:absolute;left:0;color:var(--rule);font-weight:600}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:720px){
+  .wrap{padding:24px 16px 48px}
+  h1{font-size:26px}
+  .stat-grid,.g2,.g3,.g4,.anti-grid,.sw-grid{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:repeat(3,1fr)}
+}
+@media print{
+  body{background:#fff}
+  .wrap{max-width:100%;padding:24px}
+  .brand-card,.rec-block,.pos-card,.persona-card{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- HEADER                                     -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="report-header">
+  <div class="eyebrow">Dindix · B2B Digital Bank Research v3 · LaFinteca Marketing Office · May 2026</div>
+  <h1>B2B Digital Bank Research v3</h1>
+  <p class="subtitle">Market intelligence, competitive positioning, brand strategy, naming journey, and GTM framework for Dindix — LaFinteca's Brazil B2B payment institution. This document integrates findings from the Competitive Brand Teardown (11-page print edition), the B2B Fintech Positioning Playbook (13-company analysis), and deep market research conducted May 2026.</p>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- EXECUTIVE SUMMARY                          -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="tldr">
+  <div class="tldr-label">Executive summary</div>
+  <p><strong>The Pix paradox defines the opportunity.</strong> B2B Pix transactions grew 50% YoY in March 2025 and now account for 46% of total Pix value — despite being only ~3% of transaction count. BCB only began publishing inter-sector Pix flow data in October 2025, five years after Pix launched. Brazil built the payment rails before it built the readouts. Finance teams absorb volume their tooling was never designed to reconcile.</p>
+  <p><strong>No Brazilian B2B fintech explicitly targets digital-native businesses as primary ICP.</strong> Cora targets micro/SMB entrepreneurs. Asaas repositioned as "Business OS" for SMBs broadly. Conta Simples leads with corporate cards and expense management. Stone is mass-market merchant services. Stark Bank serves enterprises. The mid-market digital-native segment (iGaming, e-commerce, import/export, creators, fintechs) is genuinely orphaned.</p>
+  <p><strong>Regulatory tightening favors Dindix from Day 1.</strong> BCB Resolução Conjunta 17/2025 (November 28, 2025) bans non-bank IPs from using "banco" in their branding. Resolução 16/2025 regulates BaaS and bans "contas-bolsão." Resoluções 494–498 tighten Pix accreditation requirements. Dindix enters as a properly named Instituição de Pagamento with Pix Direto status — truthful nomenclature, zero compliance risk, while competitors rebrand.</p>
+  <p><strong>The brand register:</strong> precise, calmly confident, technically fluent. Reference: Linear App. Not its category — its register. Dindix doesn't explain itself. It operates.</p>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 01 — REGULATORY TAILWIND           -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section-num">Section 01</div>
+<h2>Regulatory tailwind</h2>
+<p class="section-desc">BCB's 2025 regulatory wave makes Dindix's positioning legally defensible from Day 1. This context shapes everything that follows — market entry timing, naming, competitive framing, and trust signals.</p>
+
+<div class="g2">
+  <div class="brand-card" style="border-top:3px solid var(--accent)">
+    <h3 style="color:var(--accent)">Res. Conj. 17/2025 — End of "banco" for IPs</h3>
+    <p style="font-size:12px;color:var(--ink-mute);margin-bottom:8px">In force November 28, 2025 · 1-year compliance window to Nov 28, 2026</p>
+    <p style="font-size:13px">Prohibits institutions without bank licenses from using "banco / bank / banking / bancário" in their nomenclature — business name, brand, domain, marketing, social media. Non-compliant institutions can seek a banking license (cost: R$30M+ in additional regulatory capital) or rebrand.</p>
+    <div class="callout blue" style="margin-top:12px">
+      <div class="callout-label">Impact on competitive field</div>
+      <p><strong>FitBank → Fits</strong> (CEO: "I love the name FitBank, but not its R$30M"). <strong>Nubank</strong> publicly stated Dec 3, 2025 its intention to seek a banking license in 2026. Multiple IPs forced into rename cycles. <a href="https://finsidersbrasil.com.br/regulamentacao/nao-e-so-o-nubank-fintechs-comecam-a-mudar-de-nome-apos-nova-regra-do-bc/" target="_blank">Source: Finsiders Brasil</a></p>
+      <p><strong>Dindix enters clean.</strong> Named as an Instituição de Pagamento from inception. Zero compliance risk. While competitors spend 2026 rebranding, Dindix launches with clarity. <a href="https://www.btlaw.com.br/en/2025/12/11/bcb-publica-resolucao-conjunta-no-17-2025-e-disciplina-a-nomenclatura-e-a-forma-de-apresentacao-das-instituicoes-autorizadas/" target="_blank">Source: BTlaw</a></p>
+    </div>
+  </div>
+  <div>
+    <div class="brand-card" style="border-top:3px solid var(--cyan);margin-bottom:12px">
+      <h3 style="color:var(--cyan)">Res. Conj. 16/2025 — BaaS regulated</h3>
+      <p style="font-size:13px">Bans "contas-bolsão" (pass-through accounts). Defines responsibilities for BaaS models. Raises compliance bar for every IP. <strong>Strengthens direct participants over BaaS intermediaries.</strong> <a href="https://www.mattosfilho.com.br/en/unico/banking-3quarter-2025-updates/" target="_blank">Source: Mattos Filho</a></p>
+    </div>
+    <div class="brand-card" style="border-top:3px solid var(--green);margin-bottom:12px">
+      <h3 style="color:var(--green)">Res. 494–498/2025 — Pix accreditation tightening</h3>
+      <p style="font-size:13px">All IPs must be Pix-accredited (window: May 1–31, 2026). R$15,000 per-transaction limit for non-accredited IPs. <strong>Dindix as Pix Direto participant removes per-transaction caps</strong> — competitive advantage for servicing high-volume iGaming and e-commerce operators. <a href="https://www.mattosfilho.com.br/unico/boletim-bancos-atualizacoes-quarto-trimestre/" target="_blank">Source: Mattos Filho Q4 2025</a></p>
+    </div>
+    <div class="brand-card" style="border-top:3px solid #6A3090">
+      <h3 style="color:#6A3090">Res. 495/2025 — No coworking HQs</h3>
+      <p style="font-size:13px">BCB prohibits IPs from using coworking spaces, virtual offices, or shared spaces as official headquarters. Raises physical presence and operational maturity requirements. LaFinteca's Barcelona HQ + Brazil operations structure satisfies this cleanly.</p>
+    </div>
+  </div>
+</div>
+
+<div class="callout green">
+  <div class="callout-label">Strategic reading</div>
+  <p>The post-Banco Master regulatory mood favors institutional clarity, direct BCB relationships, and truthful nomenclature. Dindix is entering the market at the exact moment when "regulated, well-named, Pix-accredited IP" is a competitive advantage rather than a baseline requirement. Regulation is our moat, not our constraint.</p>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 02 — THE POND                      -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section-num">Section 02</div>
+<h2>The pond we're entering</h2>
+<p class="section-desc">Brazil fintech macro context, Pix reality, and the structural gap between payment volume and financial control.</p>
+
+<div class="stat-grid">
+  <div class="stat-card"><div class="stat-label">Brazil fintech 2025</div><div class="stat-value">$5.5B</div><div class="stat-sub">Market revenue. CAGR 15–19% to 2033. <a href="https://www.imarcgroup.com/brazil-fintech-market" target="_blank">IMARC 2025</a></div></div>
+  <div class="stat-card cyan"><div class="stat-label">LATAM share</div><div class="stat-value">38–42%</div><div class="stat-sub">Brazil's share of LATAM fintech activity. 51% of all LATAM deals in 2024. <a href="https://fintech.global/2025/01/13/brazil-dominated-the-latam-fintech-market-as-brazilian-companies-raised-half-of-all-deals-in-2024/" target="_blank">FinTech Global</a></div></div>
+  <div class="stat-card"><div class="stat-label">Pix share of all transactions</div><div class="stat-value">54.7%</div><div class="stat-sub">Of all Brazilian payment transactions in H2 2025. <a href="https://istoedinheiro.com.br/pix-ja-representa-547-das-transacoes-financeiras-do-pais-mostra-bc" target="_blank">IstoÉ Dinheiro / BCB</a></div></div>
+  <div class="stat-card cyan"><div class="stat-label">Open Finance consents</div><div class="stat-value">70M+</div><div class="stat-sub">~One-third of banked population. 100B+ monthly API calls. Multi-bank is structural.</div></div>
+</div>
+
+<h3>The Pix paradox: volume arrived before visibility</h3>
+<div class="g2">
+  <div>
+    <div class="stat-card" style="border-top-color:var(--accent);margin-bottom:16px">
+      <div class="stat-label">B2B share of total Pix value</div>
+      <div class="stat-value" style="font-size:42px;color:var(--accent)">46%</div>
+      <div class="stat-sub">Despite being only ~3% of transaction count. B2B Pix grew <strong>50% YoY</strong> in March 2025 vs. 36% for P2B and 12% for P2P. <a href="https://liftchallenge.bcb.gov.br/content/ri/inflationreport/202512/rpm202512b3i.pdf" target="_blank">BCB Monetary Policy Report Dec 2025</a></div>
+    </div>
+    <p style="font-size:13px;color:var(--ink-soft)">BCB only began publishing inter-sector Pix flow data (EPAE — Estatísticas de Pagamentos por Atividade Econômica) in <strong>October 2025</strong> — five years after Pix launched. Until late 2025, Brazilian businesses had no standardized way to read inter-sector Pix flows. Finance teams absorb volume their tooling was never designed to reconcile.</p>
+  </div>
+  <div>
+    <div class="stat-grid" style="grid-template-columns:1fr 1fr;margin-bottom:12px">
+      <div class="stat-card"><div class="stat-label">Pix transactions H2 2025</div><div class="stat-value" style="font-size:20px">42.9B</div><div class="stat-sub">+24.3% YoY. <a href="https://liftchallenge.bcb.gov.br/content/ri/inflationreport/202512/rpm202512b3i.pdf" target="_blank">BCB Dec 2025</a></div></div>
+      <div class="stat-card cyan"><div class="stat-label">Pix volume H2 2025</div><div class="stat-value" style="font-size:20px">R$68.2T</div><div class="stat-sub">+14.1% YoY</div></div>
+      <div class="stat-card"><div class="stat-label">Peak daily transactions</div><div class="stat-value" style="font-size:20px">276.7M</div><div class="stat-sub">June 2025. Infrastructure built; intelligence layer missing.</div></div>
+      <div class="stat-card cyan"><div class="stat-label">B2B Pix YoY growth</div><div class="stat-value" style="font-size:20px;color:var(--green)">+50%</div><div class="stat-sub">March 2025. Fastest-growing Pix segment by value. <a href="https://paymentscmi.com/insights/pix-in-brazil-latest-statistics-central-bank/" target="_blank">PCMI 2025</a></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="callout blue">
+  <div class="callout-label">Central claim of this report</div>
+  <p><strong>Brazil built the rails before it built the readouts.</strong> Payments are instant, but intelligence is not. The structural opportunity for Dindix is the gap between Pix transaction volume and the tools available to understand, reconcile, and act on that volume in real time.</p>
+</div>
+
+<div class="sources">
+  <a href="https://www.imarcgroup.com/brazil-fintech-market" target="_blank">IMARC Brazil Fintech 2025</a>
+  <a href="https://liftchallenge.bcb.gov.br/content/ri/inflationreport/202512/rpm202512b3i.pdf" target="_blank">BCB Monetary Policy Dec 2025</a>
+  <a href="https://paymentscmi.com/insights/pix-in-brazil-latest-statistics-central-bank/" target="_blank">PCMI Pix Statistics 2025</a>
+  <a href="https://dwaynegefferie.substack.com/p/brazil-the-346-billion-opportunity" target="_blank">Brazil Pix Opportunity (Substack)</a>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 03 — THE CONTA PJ NICHE            -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section-num">Section 03</div>
+<h2>The conta PJ niche</h2>
+<p class="section-desc">How big is it, who validated it, and where the mid-market gap sits.</p>
+
+<div class="stat-grid">
+  <div class="stat-card"><div class="stat-label">Active CNPJs Brazil</div><div class="stat-value">23.9M</div><div class="stat-sub">Record high Q4 2025. +9.7% YoY. <a href="https://agenciasebrae.com.br/dados/brasil-tem-recorde-de-cnpj-ativos-de-pequenos-negocios/" target="_blank">Sebrae</a></div></div>
+  <div class="stat-card cyan"><div class="stat-label">New SMBs in 2025</div><div class="stat-value">4.6M</div><div class="stat-sub">+19% YoY. Most in a single year. <a href="https://agenciasebrae.com.br/dados/brasil-bate-recorde-historico-na-abertura-de-pequenos-negocios/" target="_blank">Sebrae</a></div></div>
+  <div class="stat-card"><div class="stat-label">Mid-market companies</div><div class="stat-value">~70K</div><div class="stat-sub">R$3M–R$300M / 50–499 FTE. "Most underserved banking segment." <a href="https://paymentscmi.com/insights/bancos-medias-empresas-brasil-analise-comparativa/" target="_blank">PCMI 2024</a></div></div>
+  <div class="stat-card cyan"><div class="stat-label">PJ fintech client growth 2024</div><div class="stat-value">+67%</div><div class="stat-sub">Fintech PJ client base YoY. 71.7% are micro/small. <a href="https://www.pwc.com.br/pt/sala-de-imprensa/release/fintechs-concederam-R-35-5-bi-em-credito-em-2024.html" target="_blank">PwC/ABCD 2025</a></div></div>
+</div>
+
+<h3>The wave that validated the niche</h3>
+<div class="g2">
+  <!-- Cora -->
+  <div class="brand-card" style="border-top:3px solid var(--cora)">
+    <div class="brand-card-header">
+      <span class="brand-name" style="color:var(--cora)">Cora</span>
+      <span class="brand-meta">2019 · PJ digital bank for micro/small businesses</span>
+    </div>
+    <p style="font-size:13px"><strong>1.7M+ PJ accounts · R$190B+ transacted</strong> (Jun 2025). Revenue grew 74% (2022→2023). 1% of Brazil's GDP transacted via Cora in 2023. Breakeven achieved Q4 2024, maintained since. Aspiration: serve 25% of Brazilian PMEs by 2035.</p>
+    <p style="font-size:13px">Positioning: <strong>gestão financeira</strong> (cash flow + collections + invoice issuance + working capital). Not payment operations infrastructure. <a href="https://www.cora.com.br/sobre-a-cora/" target="_blank">Cora corporate</a></p>
+  </div>
+  <!-- Asaas -->
+  <div class="brand-card" style="border-top:3px solid var(--asaas)">
+    <div class="brand-card-header">
+      <span class="brand-name" style="color:var(--asaas)">Asaas</span>
+      <span class="brand-meta">2012 · Business OS for SMBs (post-rebrand March 2026)</span>
+    </div>
+    <p style="font-size:13px"><strong>200K active clients · R$500M ARR</strong> (May 2025). R$820M Series C led by BOND Capital (Mary Meeker) with SoftBank — largest LatAm fintech round of 2024. 2024 actuals: R$339.5M gross revenue (+54%), TPV R$43.5B (+103%).</p>
+    <p style="font-size:13px">Rebrand led by <strong>Ana Couto</strong>. New positioning: <em>"tecnologia financeira e operacional para negócios evoluírem."</em> Marketing investment +60% YoY. Target: R$1B revenue 2026, R$2B by 2027. <a href="https://abramark.com.br/destaques/asaas-anuncia-rebranding-e-inicia-nova-fase-com-projecao-de-r-1-bi-de-faturamento-em-2026/" target="_blank">ABRAMARK</a> · <a href="https://anacouto.com.br/en/cases/asaas/" target="_blank">Ana Couto case</a></p>
+  </div>
+</div>
+
+<div class="g2">
+  <!-- Conta Simples -->
+  <div class="brand-card" style="border-top:3px solid var(--cs)">
+    <div class="brand-card-header">
+      <span class="brand-name" style="color:var(--cs)">Conta Simples</span>
+      <span class="brand-meta">2019 · Expense management + corporate cards · YC S20</span>
+    </div>
+    <p style="font-size:13px"><strong>30K+ active corporate users · SCD license Dec 2023.</strong> Series B: USD 41.5M (R$202M) Jan 2024 led by Base10 Partners. Reached breakeven in 2023. 2023 TPV: R$18B. Product: <strong>expense management + corporate cards + B2B BNPL via Pix</strong> — explicitly complementary to Dindix, not competitive. <a href="https://www.infomoney.com.br/business/fintech-conta-simples-levanta-r-202-milhoes-em-rodada-de-investimento/" target="_blank">InfoMoney</a></p>
+  </div>
+  <!-- PwC/ABCD -->
+  <div class="brand-card" style="border-top:3px solid var(--green)">
+    <div class="brand-card-header">
+      <span class="brand-name" style="color:var(--green)">PwC/ABCD 2025 — key findings</span>
+      <span class="brand-meta">5th Pesquisa Fintechs de Crédito Digital · Aug 2025</span>
+    </div>
+    <p style="font-size:13px"><strong>R$35.5B</strong> in fintech credit granted in 2024 (+68% vs R$21.1B in 2023). PJ client base grew <strong>67% YoY</strong>. PJ default rate fell to <strong>3.4%</strong> (from 5.3%) — B2B credit quality improving. <strong>67%</strong> of fintechs developing AI solutions (vs 31% prior year). B2B fintech focus grew from 40% to 64% in one year. <a href="https://www.pwc.com.br/pt/estudos/setores-atividade/financeiro/2025/pesquisa-fintechs-de-credito-digital-2025.html" target="_blank">PwC 2025</a></p>
+  </div>
+</div>
+
+<div class="callout amber">
+  <div class="callout-label">Corrected stat — Visa Panorama PME Brasil (Nov 26, 2025)</div>
+  <p>Survey of 2,001 Brazilian SMEs billing above R$82K/year. The v2 deck cited "16% of Brazilian SMEs changed their main bank in the last year" as a general claim. <strong>The actual Visa finding is more specific:</strong> <em>"43% das PMEs que tiveram o crédito negado consideram mudar de banco principal. Esse número é bastante superior ao de empresas que de fato fizeram a troca (16%)."</em></p>
+  <p><strong>Corrected reading:</strong> The 16% churn figure applies to credit-denied SMEs — not all SMEs. Banking loyalty breaks at trigger events (credit denial, volume spike, reconciliation failure), not brand campaigns. This directly informs Dindix's GTM: <strong>trigger-driven acquisition, not awareness marketing.</strong> <a href="https://www.visa.com.br/sobre-a-visa/noticias-visa/nova-sala-de-imprensa/estudo-visa-panorama-pme-brasil-credito.html" target="_blank">Visa official release</a></p>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 04 — WHY THESE VERTICALS           -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section-num">Section 04</div>
+<h2>Why these verticals — the business strategy match</h2>
+<p class="section-desc">LaFinteca's existing PSP business already processes high-volume flows for iGaming operators, e-commerce platforms, and cross-border businesses. Dindix is the conta PJ that grows from the same operational soil. Here's why the market data validates the strategy.</p>
+
+<div class="callout blue">
+  <div class="callout-label">The strategic bridge</div>
+  <p>LaFinteca Group operates across LATAM as a licensed payment institution. Its primary PSP business already services the exact client types Dindix will target — iGaming, e-commerce, cross-border. The B2B digital bank is the natural next layer: <strong>the account these clients need to hold, move, and see their money in Brazil.</strong> This is not a pivot into an adjacent market. It's vertical deepening of an existing relationship.</p>
+</div>
+
+<h3>iGaming: Brazil's first regulated year</h3>
+<div class="stat-grid">
+  <div class="stat-card" style="border-top-color:#5C2BE8"><div class="stat-label">2025 full-year GGR</div><div class="stat-value">BRL 37B</div><div class="stat-sub">~USD 7B. 79 licensed operators, 182 brands. <a href="https://www.trix20.com/blog-articles/brazil-igaming-online-gambling-7-billion-ggr-2025" target="_blank">Trix20 / SPA data</a></div></div>
+  <div class="stat-card" style="border-top-color:#5C2BE8"><div class="stat-label">Active bettors</div><div class="stat-value">25.2M</div><div class="stat-sub">68.3% male · 31.7% female · peak 31–40. <a href="https://igamingbusiness.com/finance/new-spa-data-brazil-licensed-operators-ggr-h1/" target="_blank">iGaming Business</a></div></div>
+  <div class="stat-card" style="border-top-color:#5C2BE8"><div class="stat-label">License cost</div><div class="stat-value">BRL 30M</div><div class="stat-sub">5 years, max 3 brands. BRL 5M reserves. Headquartered in Brazil. ≥20% Brazilian capital.</div></div>
+  <div class="stat-card" style="border-top-color:#5C2BE8"><div class="stat-label">SPA enforcement H1 2025</div><div class="stat-value">255</div><div class="stat-sub">Illegal bank accounts closed. 13 payment institutions targeted. 45 company accounts closed. <a href="https://gr8.tech/blog/brazil-betting/" target="_blank">Gr8.tech</a></div></div>
+</div>
+<p style="font-size:13px;color:var(--ink-soft)"><strong>Why operators need Dindix specifically:</strong> Every Real moves through Pix by law (BCB-licensed institutions only). Operators need clean compliance posture + Pix Direto status. Volume spikes are structural — Pay4Fun data shows total bet value dropped 76% in January 2025 immediately post-regulation, then recovered. Operators need banking partners who absorb sudden volume shifts without friction. The SPA's active enforcement (255 accounts closed in H1) means compliance is existential, not optional. <a href="https://igamingbusiness.com/legal-compliance/regulation/first-year-regulated-online-gambling-brazil/" target="_blank">iGaming Business retrospective</a></p>
+
+<h3>E-commerce</h3>
+<div class="stat-grid">
+  <div class="stat-card" style="border-top-color:var(--stone)"><div class="stat-label">Brazil eCommerce 2025</div><div class="stat-value">~USD 59B</div><div class="stat-sub">CAGR ~20%. <a href="https://www.mordorintelligence.com/industry-reports/brazil-ecommerce-market" target="_blank">Mordor Intelligence</a></div></div>
+  <div class="stat-card" style="border-top-color:var(--stone)"><div class="stat-label">Pix share eCommerce</div><div class="stat-value">42%</div><div class="stat-sub">Surpassed credit cards (41%) as #1 payment method in 2025. Forecast 50% by 2028. <a href="https://business.ebanx.com/en/press-room/press-releases/digital-wallets-become-the-fastest-growing-payment-method-in-brazilian-e-commerce-in-2025-pcmi/ebanx-reports" target="_blank">EBANX/PCMI</a></div></div>
+  <div class="stat-card" style="border-top-color:var(--stone)"><div class="stat-label">Cross-border share</div><div class="stat-value">7–8%</div><div class="stat-sub">Of total Brazilian eCommerce. Rising. <a href="https://www.trade.gov/country-commercial-guides/brazil-ecommerce" target="_blank">Trade.gov 2025</a></div></div>
+  <div class="stat-card" style="border-top-color:var(--stone)"><div class="stat-label">Reconciliation complexity</div><div class="stat-value">3–5 PSPs</div><div class="stat-sub">Brazilian eCommerce cos typically run PagSeguro, Mercado Pago, Stone, Cielo, Rede + Pix direct. No single bank solves end-to-end.</div></div>
+</div>
+
+<h3>Import / Export</h3>
+<div class="stat-grid">
+  <div class="stat-card" style="border-top-color:#B05A00"><div class="stat-label">Brazil trade surplus 2025</div><div class="stat-value">~USD 70B</div><div class="stat-sub">Exports ~USD 353B. Dec 2025 monthly surplus alone: USD 9.6B. <a href="https://www.ceicdata.com/en/indicator/brazil/trade-balance" target="_blank">CEIC Data</a></div></div>
+  <div class="stat-card" style="border-top-color:#B05A00"><div class="stat-label">Cross-border SME pain</div><div class="stat-value">>4 days</div><div class="stat-sub">80% of cross-border SME payments take >4 days. 1 in 5 take >10 days. <a href="https://www.businesswire.com/news/home/20250716203046/en/Modernizing-cross-border-payments-New-Mastercard-study-reveals-the-path-to-strengthening-SMEs-success-in-Latin-America-and-the-Caribbean" target="_blank">Mastercard 2025</a></div></div>
+  <div class="stat-card" style="border-top-color:#B05A00"><div class="stat-label">Transfer fees avg</div><div class="stat-value">23–30%</div><div class="stat-sub">On a USD 250 cross-border transfer from Brazil. <a href="https://www.mastercard.com/global/en/news-and-trends/Insights/2025/Breaking-barriers-banks-and-the-SME-cross-border-payments-revolution.html" target="_blank">Mastercard / PCMI</a></div></div>
+  <div class="stat-card" style="border-top-color:#B05A00"><div class="stat-label">Banks' share of xb flow</div><div class="stat-value">75%</div><div class="stat-sub">Traditional banks still handle 75% of cross-border SME flow. A fragile incumbency.</div></div>
+</div>
+
+<h3>Content creators & fintechs</h3>
+<div class="g2">
+  <div>
+    <p style="font-size:13px"><strong>Brazil creator economy:</strong> USD 5.47B (2025) → USD 33.6B by 2034, CAGR 22.34% (<a href="https://www.imarcgroup.com/brazil-creator-economy-market" target="_blank">IMARC</a>). <strong>389,000+ direct/indirect creator-economy jobs by end-2024</strong> (<a href="https://portal.fgv.br/en/noticia/digital-content-creation-grows-30-and-boosts-brazilian-job-market-survey-shows" target="_blank">FGV</a>) — use this figure, not the inflated "106M creators" stat from market.us which counts all social media posters.</p>
+    <p style="font-size:13px"><strong>Payment friction stack:</strong> MEI revenue ceiling R$81K/year — creators exceeding it owe retroactive ME taxation from January 1. Platform payouts (YouTube, Twitch) arrive via USD bank transfer → Wise/Remessa Online → then to PJ account. ~28.9M self-employed Brazilians (IBGE 2024), 15.7M registered as MEI. None have a native fintech PJ service built for their reality. <a href="https://www.jobbers.io/how-to-become-a-freelancer-in-brazil-mei-vs-autonomo-complete-guide-2025/" target="_blank">Jobbers.io MEI guide</a></p>
+  </div>
+  <div>
+    <p style="font-size:13px"><strong>~1,700 active fintechs in Brazil</strong> (~half of LATAM total). Brazilian VC raised USD 692M in Q3 2025 alone (+47% YoY). PicPay IPO'd on Nasdaq January 29, 2026 ($434M) — first Brazil fintech listing since Nubank 2021.</p>
+    <p style="font-size:13px"><strong>Fintechs manage their own BaaS flows, reconciliation between partner banks, and Pix settlement windows</strong> — the same pain as their clients, amplified. Stark Bank is the only player actively serving fintechs, and only at enterprise scale (52 crypto/blockchain firms per Bloomberg/Pymnts, March 2025). <a href="https://www.pymnts.com/cryptocurrency/2025/stark-bank-sees-opportunity-serve-brazil-crypto-startups/" target="_blank">Pymnts</a></p>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 05 — PAIN POINTS                   -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section-num">Section 05</div>
+<h2>Pain points</h2>
+<p class="section-desc">The operational reality that no conta PJ is solving. Evidence-based.</p>
+
+<div class="callout blue">
+  <div class="callout-label">Anchor insight</div>
+  <p>Brazilian companies routinely operate across 4–6 banking relationships. Multi-bank is deliberate strategy — validated by 70M+ Open Finance consents across one-third of the banked population. <strong>The problem is not fragmentation. It's invisible fragmentation.</strong> Companies have multiple accounts on purpose. What they don't have is a unified view across them.</p>
+</div>
+
+<div class="g2">
+  <div>
+    <div class="brand-card" style="border-left:3px solid var(--accent);border-top:none">
+      <h3>1 compliance bank, 2–4 operational accounts</h3>
+      <p style="font-size:13px;color:var(--ink-soft)">Main bank for taxes, credit, audits. Secondary accounts for Pix volume, fees, speed, redundancy. Finance teams log into 4–6 interfaces daily. No unified view.</p>
+    </div>
+    <div class="brand-card" style="border-left:3px solid var(--accent);border-top:none">
+      <h3>Pix creates volume, not visibility</h3>
+      <p style="font-size:13px;color:var(--ink-soft)">B2B Pix transactions grew 50% YoY in March 2025. BCB only published inter-sector flow data in October 2025. Finance teams reconcile from statements and spreadsheets — 5 years after launch.</p>
+    </div>
+    <div class="brand-card" style="border-left:3px solid var(--accent);border-top:none">
+      <h3>Reconciliation is manual, delayed, or outsourced</h3>
+      <p style="font-size:13px;color:var(--ink-soft)">Kamino reports mid-sized Brazilian companies spend R$1,188–R$6,588/year on traditional bank maintenance fees alone — before staff time. 150 TEDs + 200 boletos/month at traditional banks = R$1,940–R$5,180/month in fees. <a href="https://kamino.com.br/blog/banco-tradicional-vs-conta-pj-digital/" target="_blank">Kamino</a></p>
+    </div>
+  </div>
+  <div>
+    <div class="brand-card" style="border-left:3px solid var(--cyan);border-top:none">
+      <h3>Cross-border FX: uncertainty, not speed</h3>
+      <p style="font-size:13px;color:var(--ink-soft)">80% of cross-border SME payments take >4 days. Fees average 23–30%. FX exposure managed manually. Traditional banks handle 75% of flows with no real-time visibility layer. <a href="https://www.businesswire.com/news/home/20250716203046/en/Modernizing-cross-border-payments-New-Mastercard-study-reveals-the-path-to-strengthening-SMEs-success-in-Latin-America-and-the-Caribbean" target="_blank">Mastercard 2025</a></p>
+    </div>
+    <div class="brand-card" style="border-left:3px solid var(--cyan);border-top:none">
+      <h3>More accounts ≠ more control</h3>
+      <p style="font-size:13px;color:var(--ink-soft)">Every new banking relationship adds reconciliation complexity. Finance teams operate on estimates, buffers, and lagging data — not today's cash. Decisions made without knowing what's actually available.</p>
+    </div>
+    <div class="brand-card" style="border-left:3px solid var(--cyan);border-top:none">
+      <h3>Finance teams respond to ops, not brand</h3>
+      <p style="font-size:13px;color:var(--ink-soft)">Stark Bank: "In a large enterprise, the customer doesn't want 'a few clicks.' You want control and scalability." PCMI: mid-market banks evaluated on API openness, onboarding speed, and reconciliation tooling — not storytelling. <a href="https://paymentscmi.com/insights/bancos-medias-empresas-brasil-analise-comparativa/" target="_blank">PCMI</a></p>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 06 — BUYER PERSONA                 -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section-num">Section 06</div>
+<h2>Buyer persona</h2>
+<p class="section-desc">Two doors, one voice. Profiled from LaFinteca finance team interviews, PwC/ABCD data, PCMI mid-market analysis, and Visa Panorama PME 2025.</p>
+
+<div class="g2">
+  <div class="persona-card" style="border-top:3px solid var(--accent)">
+    <div class="persona-header">
+      <span class="persona-tag" style="color:var(--accent)">Persona A</span>
+      <span class="persona-name">Renata — The Founder-CFO</span>
+    </div>
+    <div class="persona-profile">
+      <strong>34, São Paulo.</strong> Co-founded an iGaming platform 18 months ago. 22 employees. BRL 8M monthly GMV. Uses 4 bank accounts: Itaú (compliance + credit line), Cora (daily Pix ops), Inter (salary payroll), and a legacy corporate account she hasn't closed yet. She is the finance team.
+    </div>
+    <div class="persona-trait"><strong>Her 10am Tuesday:</strong> <span>Checking if last night's Pix payout batch to 3,200 bettors settled correctly. Logging into 3 dashboards. Exporting CSVs for the accountant. Realizing R$47K is "stuck" between two accounts with no clear status.</span></div>
+    <div class="persona-trait"><strong>She doesn't read brand messaging.</strong> <span>She reads product capability pages, uptime statistics, and Pix settlement timing specs. She found Asaas through a Google search for "cobrança recorrente Pix" and Cora through a founder friend in a WhatsApp group.</span></div>
+    <div class="persona-trait"><strong>Entry trigger:</strong> <span>Can't open a BRL account fast enough to match Pix volume growth after a SPA license approval. Three traditional banks told her "we don't understand your business model."</span></div>
+    <div class="persona-trait"><strong>Loyalty driver:</strong> <span>The account that never breaks when a big payout batch runs at 2am. If it works under pressure, she will tell every operator she knows. Word-of-mouth is her industry's CAC engine.</span></div>
+    <div class="persona-trait"><strong>What would make her switch to Dindix:</strong> <span>Real-time multi-account visibility in one dashboard. Pix batch status updated automatically. Statement exports that her accountant can actually use without reformatting.</span></div>
+  </div>
+
+  <div class="persona-card" style="border-top:3px solid var(--cyan)">
+    <div class="persona-header">
+      <span class="persona-tag" style="color:var(--cyan)">Persona B</span>
+      <span class="persona-name">Thiago — The Ops/Finance Manager</span>
+    </div>
+    <div class="persona-profile">
+      <strong>29, Florianópolis.</strong> Finance manager at a 120-person e-commerce company (DTC apparel, R$180M annual revenue). Reports to the CFO. Manages reconciliation across PagSeguro, Stone, Mercado Pago, and the company's Bradesco corporate account. 2 direct reports.
+    </div>
+    <div class="persona-trait"><strong>His 10am Tuesday:</strong> <span>Reconciling yesterday's Pix inflows from 3 PSPs against the ERP. Manually tagging 340 transactions in a spreadsheet. Preparing a weekly cash position report for the CFO that takes him 4 hours to compile because data sits in 4 different bank exports with incompatible formats.</span></div>
+    <div class="persona-trait"><strong>He cares about three things.</strong> <span>Service quality, timing, and information availability. In that order. Brand does not move him. Product reliability and clean information architecture does.</span></div>
+    <div class="persona-trait"><strong>Entry trigger:</strong> <span>Bradesco can't explain why a R$200K Pix batch cleared 6 hours late. The CFO asks him to find an alternative. He researches 4 options, builds a comparison spreadsheet, and kills 3 of them before the CFO sees it. He is the internal champion.</span></div>
+    <div class="persona-trait"><strong>Loyalty driver:</strong> <span>A dashboard he can screenshot and send to the CFO without annotation. Clean statements. API documentation he can share with the dev team for ERP integration without having to translate it first.</span></div>
+    <div class="persona-trait"><strong>What would make him recommend Dindix:</strong> <span>Exportable, standardized statements across all transaction types. Webhook notifications for Pix settlement. A clean Postman workspace for the integration team. And when he calls support, someone who understands what a TED settlement window is.</span></div>
+  </div>
+</div>
+
+<div class="callout green">
+  <div class="callout-label">What both personas share</div>
+  <p>They don't want to be educated. They want to be confident. They evaluate financial tools the same way engineers evaluate infrastructure: by uptime, documentation quality, and what happens when something breaks. <strong>One voice — two access points.</strong> The landing page speaks to Renata's urgency. The API docs speak to Thiago's diligence. The brand personality (precise, calmly confident, technically fluent) serves both without splitting.</p>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 07 — COMPETITIVE UNIVERSE          -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section-num">Section 07</div>
+<h2>Competitive universe</h2>
+<p class="section-desc">This section integrates findings from two dedicated reports: the <strong>Competitive Brand Teardown</strong> (11-page print edition, 5 Brazilian PJ fintechs, channel-level analysis, May 2026) and the <strong>B2B Fintech Positioning Playbook</strong> (13 companies analyzed across messaging, authority, personality, and competitive framing). Both are attached as standalone appendices. What follows are the consolidated learnings.</p>
+
+<h3>The rebrand wave — and what it signals</h3>
+<p style="font-size:13px;color:var(--ink-soft);margin-bottom:20px">Four major rebrands in Brazilian B2B fintech in 2025–2026. The triggers differ. The pattern is the same: <strong>the market is maturing from access to efficiency.</strong></p>
+
+<div class="g2">
+  <div class="brand-card" style="border-top:3px solid var(--asaas)">
+    <h3 style="color:var(--asaas)">Asaas — Strategic maturity (March 2026)</h3>
+    <p style="font-size:13px">Led by <strong>Ana Couto</strong> agency. Framework: <em>"Da gestão à evolução."</em> New positioning: <strong>"tecnologia financeira e operacional para negócios evoluírem"</strong> — Ana Couto's stated framework calls Asaas the "central de controle definitiva dos gestores." Moved from "leveza e elevação" toward "adaptabilidade e evolução." Wings replaced with abstract geometric mark; refined institutional blue. CRO Júnior Beltrão: <em>"The market moved from access to efficiency — we had to reflect that."</em> <a href="https://anacouto.com.br/en/cases/asaas/" target="_blank">Ana Couto case</a> · <a href="https://abramark.com.br/destaques/asaas-anuncia-rebranding-e-inicia-nova-fase-com-projecao-de-r-1-bi-de-faturamento-em-2026/" target="_blank">ABRAMARK</a></p>
+  </div>
+  <div class="brand-card" style="border-top:3px solid var(--stone)">
+    <h3 style="color:var(--stone)">Stone — "Nasceu pra isso" (May 21, 2026)</h3>
+    <p style="font-size:13px">Campaign via Blast Creative. Manifesto film "Nunca Subestime um Empreendedor." Ambassadors: Luciano Huck, Natalia Beauty, Rony Meisler (Reserva), Alfredo Soares (G4/VTEX). ~5M clients. Instagram feed wiped to launch new visual system on clean slate — deliberate sacrifice of algorithmic history for directional clarity. <a href="https://creativosbr.com.br/stone-apresenta-posicionamento-nasceu-pra-isso-com-filme-manifesto/" target="_blank">CreativosBR</a> · <a href="https://www.prnewswire.com/br/comunicados-para-a-imprensa/stone-reforca-time-de-embaixadores-e-soma-novos-nomes-de-peso-ao-ja-parceiro-luciano-huck-302779202.html" target="_blank">PR Newswire</a></p>
+  </div>
+  <div class="brand-card" style="border-top:3px solid #1A3A8F">
+    <h3 style="color:#1A3A8F">Fits (ex-FitBank) — Regulatory (April 2026)</h3>
+    <p style="font-size:13px">BCB Resolução Conjunta 17/2025 forced the rename. Cost to keep "FitBank": R$30M in additional regulatory capital. CEO Otávio Farah: <em>"I love the name FitBank, but not its R$30M."</em> Renamed, redomained (fitbank.com.br → fits.cash), reregistered. <a href="https://finsidersbrasil.com.br/regulamentacao/nao-e-so-o-nubank-fintechs-comecam-a-mudar-de-nome-apos-nova-regra-do-bc/" target="_blank">Finsiders Brasil</a></p>
+  </div>
+  <div class="brand-card" style="border-top:3px solid var(--nu)">
+    <h3 style="color:var(--nu)">Nubank — Regulatory response (Dec 3, 2025)</h3>
+    <p style="font-size:13px">Nubank publicly stated its intention to seek a full banking license in Brazil in 2026 — a direct response to Resolução Conjunta 17/2025. The largest neobank in the world adapting to Brazil's evolving regulatory clarity. Validates the regulatory direction.</p>
+  </div>
+</div>
+
+<h3>Channel infrastructure: what the teardown found</h3>
+<p style="font-size:13px;color:var(--ink-soft);margin-bottom:16px">All metrics captured 25 May 2026 from public-facing profiles. Full per-brand analysis in the Competitive Brand Teardown appendix.</p>
+
+<table>
+  <thead>
+    <tr><th>Brand</th><th>Archetype</th><th>LinkedIn</th><th>LI cadence</th><th>Instagram</th><th>Newsletter</th><th>Key editorial asset</th></tr>
+  </thead>
+  <tbody>
+    <tr><td style="color:var(--cora)">Cora</td><td>Warm Utility</td><td>91K</td><td style="color:var(--red)">1–2/mo</td><td>Offline</td><td>None</td><td>Baccarelli CSR story. Best emotional vocabulary.</td></tr>
+    <tr><td style="color:var(--asaas)">Asaas</td><td>Operator's SaaS</td><td>147K</td><td style="color:var(--green)">3–4/wk</td><td>57.2K</td><td style="color:var(--green)"><strong>42.5K ★</strong></td><td>Radar Asaas newsletter (16 eds). Asaas Connect event.</td></tr>
+    <tr><td style="color:var(--stone)">Stone</td><td>Mass Brand</td><td>2.47M</td><td style="color:var(--red)">1–2/wk</td><td>631K</td><td>None</td><td>Índice do Varejo (monthly proprietary data series).</td></tr>
+    <tr><td style="color:var(--cs)">Conta Simples</td><td>CFO-grade SaaS</td><td>61K</td><td style="color:var(--green)">3–5/wk ★</td><td>72.2K</td><td>9.2K (2 eds)</td><td>Newsjacking format. Founder amplification loop. Claude AI integration.</td></tr>
+    <tr><td style="color:var(--nu)">Nubank</td><td>Consumer Institution</td><td>5.97M</td><td style="color:var(--green)">5–7/wk</td><td>3.5M</td><td>NuHeadlines</td><td>Six-pillar editorial system. Cross-channel coherence moat.</td></tr>
+  </tbody>
+</table>
+
+<h3>Content pillar mix — per brand</h3>
+<div class="g2" style="margin-bottom:24px">
+  <div>
+    <p style="font-size:13px;margin-bottom:8px"><strong style="color:var(--cora)">Cora</strong> — Premium brand voice, near-zero publishing machine. Instagram offline. LinkedIn operating as talent channel only.</p>
+    <div class="pillar" style="border-color:var(--cora)"><div class="pillar-title">CSR / "Escola de Criadores" <span class="pillar-weight">~40%</span></div><div class="pillar-body">Baccarelli film school partnership. Only CSR-driven content in the entire competitive set.</div></div>
+    <div class="pillar" style="border-color:var(--cora)"><div class="pillar-title">Employer brand <span class="pillar-weight">~35%</span></div><div class="pillar-body">Hiring, culture, team spotlights. LinkedIn is a talent channel, not a pipeline channel.</div></div>
+    <div class="pillar" style="border-color:var(--cora)"><div class="pillar-title">Product / education <span class="pillar-weight">~25%</span></div><div class="pillar-body">Thin. "Fala, PJ!" podcast exists (34+ episodes) but minimal social promotion.</div></div>
+  </div>
+  <div>
+    <p style="font-size:13px;margin-bottom:8px"><strong style="color:var(--asaas)">Asaas</strong> — Best newsletter moat in the set. Dev-ready product, developer content absent from social.</p>
+    <div class="pillar" style="border-color:var(--asaas)"><div class="pillar-title">Employer brand / culture <span class="pillar-weight">~35%</span></div><div class="pillar-body">Remote First, 4× GPTW Brazil 2025, "Um dia como Analista Júnior." Cover image runs GPTW badges.</div></div>
+    <div class="pillar" style="border-color:var(--asaas)"><div class="pillar-title">Employee career stories <span class="pillar-weight">~25%</span></div><div class="pillar-body">"De Engenheiro a Coordenador" (155 reactions). High personal-narrative engagement.</div></div>
+    <div class="pillar" style="border-color:var(--asaas)"><div class="pillar-title">Product / market education <span class="pillar-weight">~20%</span></div><div class="pillar-body">Radar Asaas newsletter cross-posts. Thin relative to overall output.</div></div>
+    <div class="pillar" style="border-color:var(--asaas)"><div class="pillar-title">Events (Asaas Connect) <span class="pillar-weight">~7%</span></div><div class="pillar-body">Oct 14 2026, 3rd edition. Only owned event franchise in the set.</div></div>
+    <div class="callout red" style="margin-top:8px"><div class="callout-label">Notable gap</div><p>Developer content completely absent on both channels despite API platform architecture. C-suite invisible on LinkedIn.</p></div>
+  </div>
+</div>
+
+<div class="g2" style="margin-bottom:24px">
+  <div>
+    <p style="font-size:13px;margin-bottom:8px"><strong style="color:var(--stone)">Stone</strong> — 2.47M LinkedIn followers published at 1–2 posts/week. Massive underutilization.</p>
+    <div class="pillar" style="border-color:var(--stone)"><div class="pillar-title">Brand / campaign <span class="pillar-weight">~28%</span></div><div class="pillar-body">"Nasceu pra isso" campaign launch. Culture manifesto + visual identity.</div></div>
+    <div class="pillar" style="border-color:var(--stone)"><div class="pillar-title">Índice do Varejo <span class="pillar-weight">~25%</span></div><div class="pillar-body">Monthly proprietary data series. Only consistent editorial format. Slow-burn authority play.</div></div>
+    <div class="pillar" style="border-color:var(--stone)"><div class="pillar-title">Employer brand <span class="pillar-weight">~20%</span></div><div class="pillar-body">"Stoners" lexicon. Life tab with 3 sections.</div></div>
+    <div class="callout red" style="margin-top:8px"><div class="callout-label">Notable gaps</div><p>No newsletter. No IR content despite NYSE listing. Zero technical/integrator content. Founders invisible. LinkedIn industry classification: "IT Services and IT Consulting" — not Financial Services.</p></div>
+  </div>
+  <div>
+    <p style="font-size:13px;margin-bottom:8px"><strong style="color:var(--cs)">Conta Simples</strong> — Sharpest ICP targeting. Only brand measuring LinkedIn as pipeline.</p>
+    <div class="pillar" style="border-color:var(--cs)"><div class="pillar-title">CFO educational content <span class="pillar-weight">~40%</span></div><div class="pillar-body">Quantified customer case studies (ProSocks: 25% cost savings; Revelo; Alura; Hubla). "Pre-spend control" problem framing.</div></div>
+    <div class="pillar" style="border-color:var(--cs)"><div class="pillar-title">Newsjacking <span class="pillar-weight">~25%</span></div><div class="pillar-body">Real-news-as-object-lesson mechanics. Claude AI integration post = most distinctive content moment across all five brands.</div></div>
+    <div class="pillar" style="border-color:var(--cs)"><div class="pillar-title">Founder amplification <span class="pillar-weight">~20%</span></div><div class="pillar-body">Tognini + Gottschalk personal profiles feeding the brand channel. Most intentional executive strategy in the set.</div></div>
+    <div class="callout green" style="margin-top:8px"><div class="callout-label">Key learning for Dindix</div><p>Conta Simples is the closest register to what Dindix should be. CFO-grade voice, product-led content, quantified case studies. The difference: they lead with <strong>expense management</strong>, not <strong>payment operations</strong>. Dindix occupies the adjacent lane.</p></div>
+  </div>
+</div>
+
+<h3>Competitive positioning quadrant — 9 Brazilian PJ fintechs + Dindix</h3>
+<p style="font-size:13px;color:var(--ink-soft);margin-bottom:12px">From the Competitive Brand Teardown (May 2026). Two axes: how a brand <em>talks</em> (emotional vs. functional) and how it <em>positions</em> (corporate-institutional vs. innovator-native). Bubble size ≈ relative active client base. Dashed triangle = Dindix's playable zone (positions A, B, C — see "empty space" below).</p>
+
+<!-- SVG QUADRANT from teardown -->
+<div style="background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:20px;margin-bottom:20px">
+<svg viewBox="0 0 700 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:'DM Sans','Helvetica Neue',Arial,sans-serif;">
+  <defs><pattern id="gp" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0L0 0 0 26" fill="none" stroke="#e5e0d5" stroke-width=".4"/></pattern></defs>
+  <rect x="48" y="24" width="302" height="176" fill="#faf9f6"/>
+  <rect x="350" y="24" width="302" height="176" fill="#f7f5ef"/>
+  <rect x="48" y="200" width="302" height="176" fill="#f7f5ef"/>
+  <rect x="350" y="200" width="302" height="176" fill="#faf9f6"/>
+  <rect x="48" y="24" width="604" height="352" fill="url(#gp)"/>
+  <line x1="350" y1="24" x2="350" y2="376" stroke="#c8c1b0" stroke-width=".8"/>
+  <line x1="48" y1="200" x2="652" y2="200" stroke="#c8c1b0" stroke-width=".8"/>
+  <text x="350" y="15" text-anchor="middle" font-size="8.5" font-weight="700" fill="#161310" letter-spacing="1.2">EMOTIONAL</text>
+  <text x="350" y="392" text-anchor="middle" font-size="8.5" font-weight="700" fill="#161310" letter-spacing="1.2">FUNCTIONAL</text>
+  <text x="36" y="203" text-anchor="end" font-size="8" font-weight="700" fill="#161310" letter-spacing=".6">CORP.</text>
+  <text x="664" y="203" text-anchor="start" font-size="8" font-weight="700" fill="#161310" letter-spacing=".6">INNOV.</text>
+  <text x="199" y="40" text-anchor="middle" font-size="7" fill="#c4bfb3" font-weight="600" letter-spacing=".5">INSTITUTIONAL WARMTH</text>
+  <text x="501" y="40" text-anchor="middle" font-size="7" fill="#c4bfb3" font-weight="600" letter-spacing=".5">DIGITAL-NATIVE WARMTH</text>
+  <text x="199" y="368" text-anchor="middle" font-size="7" fill="#c4bfb3" font-weight="600" letter-spacing=".5">TRADITIONAL INFRA</text>
+  <text x="501" y="368" text-anchor="middle" font-size="7" fill="#c4bfb3" font-weight="600" letter-spacing=".5">TECH-NATIVE INFRA</text>
+  <circle cx="229" cy="101" r="27" fill="#00aa4f" opacity=".86"/><text x="229" y="98" text-anchor="middle" fill="#fff" font-weight="700" font-size="10.5">Stone</text><text x="229" y="110" text-anchor="middle" fill="rgba(255,255,255,.75)" font-size="7">~4M</text>
+  <circle cx="410" cy="112" r="23" fill="#7b3fe4" opacity=".86"/><text x="410" y="109" text-anchor="middle" fill="#fff" font-weight="700" font-size="10.5">Cora</text><text x="410" y="121" text-anchor="middle" fill="rgba(255,255,255,.75)" font-size="7">~1.4M</text>
+  <circle cx="369" cy="144" r="26" fill="#8b22c7" opacity=".80"/><text x="369" y="141" text-anchor="middle" fill="#fff" font-weight="700" font-size="9.5">Nubank PJ</text><text x="369" y="153" text-anchor="middle" fill="rgba(255,255,255,.7)" font-size="7">~100M*</text>
+  <circle cx="483" cy="122" r="24" fill="#0d0d0d" opacity=".80"/><text x="483" y="118" text-anchor="middle" fill="#fff" font-weight="700" font-size="9">InfinitePay</text><text x="483" y="129" text-anchor="middle" fill="rgba(255,255,255,.65)" font-size="7">~6M</text>
+  <circle cx="217" cy="193" r="21" fill="#ff7a00" opacity=".80"/><text x="217" y="190" text-anchor="middle" fill="#fff" font-weight="700" font-size="9.5">Inter PJ</text><text x="217" y="201" text-anchor="middle" fill="rgba(255,255,255,.7)" font-size="7">~35M*</text>
+  <circle cx="266" cy="214" r="18" fill="#2d2d2d" opacity=".75"/><text x="266" y="212" text-anchor="middle" fill="#fff" font-weight="700" font-size="9">C6 PJ</text><text x="266" y="222" text-anchor="middle" fill="rgba(255,255,255,.65)" font-size="7">~30M*</text>
+  <circle cx="442" cy="242" r="18" fill="#3b82f6" opacity=".86"/><text x="442" y="238" text-anchor="middle" fill="#fff" font-weight="700" font-size="8.5">Conta</text><text x="442" y="248" text-anchor="middle" fill="#fff" font-weight="700" font-size="8.5">Simples</text>
+  <circle cx="459" cy="271" r="21" fill="#1f5fd6" opacity=".86"/><text x="459" y="268" text-anchor="middle" fill="#fff" font-weight="700" font-size="10.5">Asaas</text><text x="459" y="279" text-anchor="middle" fill="rgba(255,255,255,.7)" font-size="7">~200K</text>
+  <circle cx="399" cy="313" r="14" fill="#00b4d8" opacity=".82"/><text x="399" y="311" text-anchor="middle" fill="#fff" font-weight="700" font-size="8.5">Efí</text><text x="399" y="320" text-anchor="middle" fill="rgba(255,255,255,.65)" font-size="6.5">Bank</text>
+  <polygon points="568,304 556,248 582,210" fill="#d96a3a" fill-opacity=".09" stroke="#d96a3a" stroke-width="1.2" stroke-dasharray="4 2.5"/>
+  <circle cx="568" cy="304" r="13" fill="none" stroke="#d96a3a" stroke-width="2" stroke-dasharray="4 3"/><text x="568" y="302" text-anchor="middle" fill="#d96a3a" font-weight="700" font-size="9.5">A</text>
+  <circle cx="556" cy="248" r="13" fill="none" stroke="#d96a3a" stroke-width="2" stroke-dasharray="4 3"/><text x="556" y="246" text-anchor="middle" fill="#d96a3a" font-weight="700" font-size="9.5">B</text>
+  <circle cx="582" cy="210" r="13" fill="none" stroke="#d96a3a" stroke-width="2" stroke-dasharray="4 3"/><text x="582" y="208" text-anchor="middle" fill="#d96a3a" font-weight="700" font-size="9.5">C</text>
+  <text x="600" y="262" fill="#d96a3a" font-size="7.5" font-style="italic">Dindix</text>
+  <text x="600" y="272" fill="#d96a3a" font-size="7.5" font-style="italic">playable zone</text>
+  <text x="48" y="400" font-size="6.5" fill="#bbb">* Total user base (PF+PJ combined). PJ-specific counts not publicly disclosed.</text>
+</svg>
+<p style="font-size:11px;color:var(--ink-mute);margin-top:8px">Source: Competitive Brand Teardown, LaFinteca Marketing Office, May 2026. All metrics from public-facing pages captured 25 May 2026.</p>
+</div>
+
+<h3>Channel infrastructure — side by side</h3>
+<p style="font-size:13px;color:var(--ink-soft);margin-bottom:12px">Full 13-metric comparison across the five primary competitors. From the Competitive Brand Teardown.</p>
+
+<div style="overflow-x:auto">
+<table>
+  <thead><tr>
+    <th>Metric</th>
+    <th style="color:var(--cora)">Cora</th>
+    <th style="color:var(--asaas)">Asaas</th>
+    <th style="color:var(--stone)">Stone</th>
+    <th style="color:var(--cs)">Conta Simples</th>
+    <th style="color:var(--nu)">Nubank</th>
+  </tr></thead>
+  <tbody>
+    <tr><td>LinkedIn followers</td><td>91K</td><td>147K</td><td>2.47M</td><td>61.4K</td><td>5.97M</td></tr>
+    <tr><td>LI cadence</td><td style="color:var(--red)">1–2/month</td><td>3–4/week</td><td style="color:var(--red)">1–2/week</td><td style="color:var(--green)"><strong>3–5/week ★</strong></td><td>5–7/week</td></tr>
+    <tr><td>LI newsletter</td><td>16K (talent, 3 eds)</td><td style="color:var(--green)"><strong>42.5K — 16 eds ★</strong></td><td style="color:var(--red)">None</td><td>9.2K (2 eds)</td><td>NuHeadlines PT+EN</td></tr>
+    <tr><td>LI primary audience</td><td>Talent (~40%)</td><td>Talent (~40%)</td><td>Merchants</td><td style="color:var(--green)"><strong>CFOs (~50%)</strong></td><td>Talent + Investors</td></tr>
+    <tr><td>LI bio URL intent</td><td style="color:var(--red)">Careers page</td><td>Acquisition</td><td>Acquisition (UTM)</td><td style="color:var(--green)"><strong>Pipeline (UTM)</strong></td><td>Product homepage</td></tr>
+    <tr><td>Instagram followers</td><td style="color:var(--red)">Offline</td><td>57.2K</td><td>631K</td><td>72.2K</td><td>3.5M</td></tr>
+    <tr><td>Instagram posture</td><td style="color:var(--red)">Mid-rebrand</td><td>Brand-equity shift</td><td>Cinematic merchant-tribe</td><td style="color:var(--green)"><strong>B2B demand-gen</strong></td><td>Perception defense</td></tr>
+    <tr><td>IG acquisition CTAs</td><td>—</td><td>Linkbio only</td><td>Linkbio (UTM)</td><td style="color:var(--green)"><strong>"Abra sua conta!" + UTM</strong></td><td>None (trust links only)</td></tr>
+    <tr><td>CEO/founder on LI</td><td style="color:var(--red)">Invisible</td><td style="color:var(--red)">Invisible</td><td style="color:var(--red)">Invisible</td><td style="color:var(--green)"><strong>Active (Tognini + Gottschalk)</strong></td><td>Low (personal, decoupled)</td></tr>
+    <tr><td>Proprietary data asset</td><td>None</td><td>None</td><td style="color:var(--green)"><strong>Índice do Varejo ★</strong></td><td>CS / Visa research</td><td>Earnings (public)</td></tr>
+    <tr><td>Event franchise</td><td>None</td><td style="color:var(--green)"><strong>Asaas Connect (3 eds)</strong></td><td>BBB / Globo integration</td><td>SaaStr presence</td><td>NRF, internal events</td></tr>
+    <tr><td>Developer content</td><td style="color:var(--red)">None</td><td>YouTube only</td><td style="color:var(--red)">None</td><td style="color:var(--red)">None</td><td style="color:var(--red)">None</td></tr>
+    <tr><td>Most distinctive asset</td><td>Baccarelli CSR story</td><td>Radar Asaas newsletter</td><td>Índice do Varejo data</td><td>Claude AI integration</td><td>Cross-channel coherence</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3>Brand system dimensions</h3>
+<div style="overflow-x:auto">
+<table>
+  <thead><tr>
+    <th>Dimension</th>
+    <th style="color:var(--cora)">Cora</th>
+    <th style="color:var(--asaas)">Asaas</th>
+    <th style="color:var(--stone)">Stone</th>
+    <th style="color:var(--cs)">Conta Simples</th>
+    <th style="color:var(--nu)">Nubank</th>
+  </tr></thead>
+  <tbody>
+    <tr><td>Core promise</td><td>Empreender mais leve</td><td>Automate the back office</td><td>Specialist in who empreende</td><td>Pre-spend control, not post-spend reconciliation</td><td>Faz valer — inclusion at scale</td></tr>
+    <tr><td>ICP center</td><td>MEI / small ME</td><td>PME + contadores</td><td>Autônomos + merchants</td><td>CFOs at R$1M–500M PMEs</td><td>Mass consumer + 6M PJ CNPJs</td></tr>
+    <tr><td>Voice register</td><td>Warm, casual, "a gente"</td><td>Functional, technical</td><td>Patriotic, emotional</td><td>Sharp, problem-framing</td><td>Confident, institutional, bilingual</td></tr>
+    <tr><td>Signature lexicon</td><td>Corajosers · #SejaCora</td><td>Tripulantes · Estação Asaas</td><td>"Da maquininha a tudo"</td><td>"Faça Simples"</td><td>"Faz valer" · "Day One"</td></tr>
+    <tr><td>Heroic content asset</td><td>Customer-as-hero manifesto films</td><td>Radar Asaas newsletter</td><td>Celebrity TV / Índice do Varejo</td><td>Claude AI integration</td><td>Cross-channel brand coherence</td></tr>
+    <tr><td>Most replicable for Dindix</td><td>Hashtag architecture</td><td>Newsletter + event franchise</td><td>Two-tier brand logic + data series</td><td>CFO voice + newsjacking format</td><td>Cross-channel consistency model</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3>Content pillar mix — share of voice across owned channels</h3>
+<div style="background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:20px;margin-bottom:20px">
+<div style="display:flex;gap:16px;margin-bottom:16px;flex-wrap:wrap;font-size:12px">
+  <div style="display:flex;align-items:center;gap:6px"><div style="width:12px;height:12px;background:#161310;border-radius:2px"></div><span>Tutorials / product education</span></div>
+  <div style="display:flex;align-items:center;gap:6px"><div style="width:12px;height:12px;background:#5646b8;border-radius:2px"></div><span>Brand / customer stories</span></div>
+  <div style="display:flex;align-items:center;gap:6px"><div style="width:12px;height:12px;background:#d96a3a;border-radius:2px"></div><span>Thought leadership / editorial</span></div>
+  <div style="display:flex;align-items:center;gap:6px"><div style="width:12px;height:12px;background:#00aa4f;border-radius:2px"></div><span>Campaigns / events / talent</span></div>
+</div>
+<svg viewBox="0 0 620 190" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:'DM Sans','Helvetica Neue',Arial,sans-serif;font-size:9px;">
+  <text x="80" y="28" text-anchor="end" font-weight="700">Cora</text>
+  <rect x="88" y="16" width="250" height="16" fill="#161310"/><rect x="338" y="16" width="125" height="16" fill="#5646b8"/><rect x="463" y="16" width="50" height="16" fill="#d96a3a"/><rect x="513" y="16" width="75" height="16" fill="#00aa4f"/>
+  <text x="213" y="27" text-anchor="middle" fill="#fff" font-size="8">50%</text><text x="400" y="27" text-anchor="middle" fill="#fff" font-size="8">25%</text>
+  <text x="80" y="60" text-anchor="end" font-weight="700">Asaas</text>
+  <rect x="88" y="48" width="100" height="16" fill="#161310"/><rect x="188" y="48" width="50" height="16" fill="#5646b8"/><rect x="238" y="48" width="100" height="16" fill="#d96a3a"/><rect x="338" y="48" width="250" height="16" fill="#00aa4f"/>
+  <text x="138" y="59" text-anchor="middle" fill="#fff" font-size="8">20%</text><text x="463" y="59" text-anchor="middle" fill="#fff" font-size="8">50%</text>
+  <text x="80" y="92" text-anchor="end" font-weight="700">Stone</text>
+  <rect x="88" y="80" width="50" height="16" fill="#161310"/><rect x="138" y="80" width="150" height="16" fill="#5646b8"/><rect x="288" y="80" width="125" height="16" fill="#d96a3a"/><rect x="413" y="80" width="175" height="16" fill="#00aa4f"/>
+  <text x="213" y="91" text-anchor="middle" fill="#fff" font-size="8">30%</text><text x="350" y="91" text-anchor="middle" fill="#fff" font-size="8">25%</text><text x="500" y="91" text-anchor="middle" fill="#fff" font-size="8">35%</text>
+  <text x="80" y="124" text-anchor="end" font-weight="700">Conta Simples</text>
+  <rect x="88" y="112" width="150" height="16" fill="#161310"/><rect x="238" y="112" width="75" height="16" fill="#5646b8"/><rect x="313" y="112" width="175" height="16" fill="#d96a3a"/><rect x="488" y="112" width="100" height="16" fill="#00aa4f"/>
+  <text x="163" y="123" text-anchor="middle" fill="#fff" font-size="8">30%</text><text x="400" y="123" text-anchor="middle" fill="#fff" font-size="8">35%</text>
+  <text x="80" y="156" text-anchor="end" font-weight="700">Nubank</text>
+  <rect x="88" y="144" width="50" height="16" fill="#161310"/><rect x="138" y="144" width="125" height="16" fill="#5646b8"/><rect x="263" y="144" width="100" height="16" fill="#d96a3a"/><rect x="363" y="144" width="225" height="16" fill="#00aa4f"/>
+  <text x="200" y="155" text-anchor="middle" fill="#fff" font-size="8">25%</text><text x="475" y="155" text-anchor="middle" fill="#fff" font-size="8">45% — talent + IR</text>
+  <line x1="88" y1="170" x2="588" y2="170" stroke="#ddd8cc" stroke-dasharray="2 2"/>
+  <text x="80" y="188" text-anchor="end" font-weight="700" fill="#d96a3a">Dindix (B)</text>
+  <rect x="88" y="176" width="75" height="16" fill="#161310" opacity=".4"/><rect x="163" y="176" width="50" height="16" fill="#5646b8" opacity=".4"/><rect x="213" y="176" width="275" height="16" fill="#d96a3a"/><rect x="488" y="176" width="100" height="16" fill="#00aa4f" opacity=".4"/>
+  <text x="350" y="187" text-anchor="middle" fill="#fff" font-size="8">55% — editorial / category education</text>
+</svg>
+<p style="font-size:11px;color:var(--ink-mute);margin-top:8px;font-style:italic">Dindix (Position B) inverts the field. Editorial and category education become the load-bearing pillar — a majority rather than a supporting layer. Conta Simples is the closest analogue at 35%, but their lens is expense management. The Pix Direto category remains unowned.</p>
+</div>
+
+<h3>What to steal from each brand</h3>
+<table>
+  <thead><tr><th style="width:14%">Source</th><th style="width:32%">What Dindix should steal</th><th>Why it fits</th></tr></thead>
+  <tbody>
+    <tr><td style="color:var(--cora)">Cora</td><td>Hashtag content architecture</td><td>#TemNaCora model → #DentroDoDindix, #PixDireto. Low-cost way to organize explainer content into discoverable series from day one.</td></tr>
+    <tr><td style="color:var(--asaas)">Asaas</td><td>LinkedIn newsletter as owned-audience moat</td><td>Radar Asaas (42.5K subs on 147K followers) proves the model. A monthly "Dindix Radar" on Pix infrastructure and settlement economics would compound faster than any other single investment.</td></tr>
+    <tr><td style="color:var(--asaas)">Asaas</td><td>Developer content layer + annual event</td><td>"Dindix Dev" track (API quickstarts, webhook flows) for the technical buyer. Year 2: invitation-only operator summit (50–100 CFOs).</td></tr>
+    <tr><td style="color:var(--stone)">Stone</td><td>Proprietary data asset (Índice do Varejo model)</td><td>A monthly Pix Direto market data brief — transaction volumes, intermediation costs, settlement benchmarks — would position Dindix as the category's reference point.</td></tr>
+    <tr><td style="color:var(--stone)">Stone</td><td>Two-tier brand architecture logic</td><td>The Stone ↔ Ton split is the structural reference for LaFinteca Group → Dindix. Endorsed by parent, distinct creative universe, clearly segmented ICP.</td></tr>
+    <tr><td style="color:var(--cs)">Conta Simples</td><td>CFO-grade voice + newsjacking format</td><td>"Pre-spend control" problem framing and real-news-as-object-lesson mechanics apply directly to Pix Direto: "how much did PSP intermediation cost you last month?"</td></tr>
+    <tr><td style="color:var(--cs)">Conta Simples</td><td>Founder amplification loop</td><td>Tognini + Gottschalk personal profiles feeding the brand channel. Build the equivalent loop for Dima from launch.</td></tr>
+    <tr><td style="color:var(--nu)">Nubank</td><td>Cross-channel brand coherence</td><td>Two channels, zero drift. When Dindix has LinkedIn + Instagram + newsletter running, the brand system must transfer without confusion.</td></tr>
+  </tbody>
+</table>
+
+<h3>Messaging inspiration — 13-company reference framework</h3>
+<p style="font-size:13px;color:var(--ink-soft);margin-bottom:12px">From the B2B Positioning Playbook. These are <strong>not competitors</strong> — they are global B2B fintech brands whose messaging strategies, authority assets, and tone calibration inform how Dindix should communicate. The competitive quadrant above shows who Dindix actually competes against in Brazil.</p>
+
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Brand</th><th>ICP language</th><th>Authority asset</th><th>Tone</th><th>Category move</th><th style="color:#d96a3a">Dindix signal</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Stripe</td><td>Developers → enterprise</td><td>Docs (4242…)</td><td>Restrained, design-led</td><td>"GDP of the internet"</td><td style="font-size:11px;color:var(--ink-soft)">Dev-credibility layer, not the lead message</td></tr>
+    <tr><td>Ramp</td><td>CFOs, controllers</td><td>"Brian's First Day"</td><td>Bold, no-hedging</td><td>"Spending made smarter"</td><td style="font-size:11px;color:var(--ink-soft)">Phase 3 creative stunt register</td></tr>
+    <tr><td>Brex</td><td>Founders → enterprise</td><td>Brex Benchmark</td><td>Modern, direct</td><td>"Incorp to IPO"</td><td style="font-size:11px;color:var(--ink-soft)">Don't copy founder-first identity</td></tr>
+    <tr><td>Mercury</td><td>Founders, finance teams</td><td><em>Meridian</em> magazine</td><td>Warm, editorial</td><td>"Banking as magic"</td><td style="font-size:11px;color:var(--ink-soft)">Phase 2 editorial asset reference</td></tr>
+    <tr><td>Modern Treasury</td><td>Engineers + finance ops</td><td>"Payment ops" SEO moat</td><td>Restrained, technical</td><td>Created "payment operations"</td><td style="font-size:11px;color:var(--ink-soft)"><strong>Closest category analogue for Brazil</strong></td></tr>
+    <tr><td>Adyen</td><td>Enterprise merchants</td><td>Logos + volume claims</td><td>Restrained, premium</td><td>"Single platform"</td><td style="font-size:11px;color:var(--ink-soft)">Premium-restrained tone reference</td></tr>
+    <tr><td>Primer</td><td>Payments teams</td><td>CEO voice + logos</td><td>Bold, confrontational</td><td>"Unified intelligence"</td><td style="font-size:11px;color:var(--ink-soft)">Confrontational only with verifiable data</td></tr>
+    <tr><td>EBANX</td><td>Global → LATAM</td><td><em>Beyond Borders</em> + LABS</td><td>Editorial, regional</td><td>"LATAM expertise"</td><td style="font-size:11px;color:var(--ink-soft)">Phase 2 editorial warmth model</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3>The empty space Dindix can own</h3>
+<p style="font-size:14px;color:var(--ink);line-height:1.6;margin-bottom:16px">None of the five Brazilian competitors owns CFO-grade, Pix-Direto-native, POV-led communication for Brazilian B2B payments. Cora went deep on emotional intimacy but capped at MEI and is now dark on social. Asaas built the most defensible newsletter moat but stays muted at the brand level and invisible at the C-suite. Stone has the largest audience and the only proprietary data series but publishes at a fraction of its capacity. Conta Simples speaks the CFO's language more fluently than anyone — but through expense management, not payment infrastructure. Nubank owns 6M CNPJs on the back of a consumer brand with no Pix Direto category depth.</p>
+
+<p style="font-size:14px;color:var(--ink);line-height:1.6;margin-bottom:16px"><strong>The corridor is empty.</strong> Dindix's ICP — EPPs with real volume and reconciliation pain — sits between Conta Simples's addressable CFO market and Asaas's payment infra architecture. The voice should be sharper than Asaas, more technical than Conta Simples, and more editorial than either. No Brazilian B2B fintech has credibly claimed <strong>"the Modern Treasury for Brazil"</strong> position.</p>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 08 — WHAT IS DINDIX               -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section-num">Section 08</div>
+<h2>What is Dindix?</h2>
+<p class="section-desc">The operating layer for companies whose operations no longer fit inside a single bank.</p>
+
+<div class="callout blue">
+  <div class="callout-label">Definition</div>
+  <p style="font-size:14px"><strong>Dindix is a BRL payment account with a web-based interface, built for companies where money moves fast but visibility, timing, and control are missing.</strong> We start with payments, cash visibility, and daily operations. We treat regulation and local rails as a competitive advantage. We expand depth over time, without pretending to be something we're not — yet.</p>
+</div>
+
+<div class="g2">
+  <div class="brand-card" style="border-top:3px solid var(--accent)">
+    <h3>MVP — what we launch with</h3>
+    <p style="font-size:13px;color:var(--ink-soft)">Hold funds in a BRL account on local payment rails. Access via secure web banking. Real-time balance and transaction visibility. Full statements: Pix, TED, internal transfers. Export for reconciliation, accounting, audits.</p>
+    <p style="font-size:12px;color:var(--ink-mute);font-style:italic">Strong on payments. Weak on banking depth. Perfect as an entry rail. Not defensible as "bank" narrative — and we don't need it to be.</p>
+  </div>
+  <div class="brand-card" style="border-top:3px solid var(--cyan)">
+    <h3>North star — what we're building toward</h3>
+    <p style="font-size:13px;color:var(--ink-soft)">The operating layer connecting accounts, flows, and decisions across banks. Pix-native infrastructure: visibility, timing, automated reconciliation. Cross-border FX visibility for import/export. Multi-bank dashboard: not replacing banks — aggregating intelligence above them. Finance team-grade information: clear, fast, exportable, trustworthy.</p>
+    <p style="font-size:12px;color:var(--ink-mute);font-style:italic">Our ambition is not to replace banks. It is to become the operational partner businesses rely on every day.</p>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 09 — BRAND IDENTITY                -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section-num">Section 09</div>
+<h2>Brand identity direction</h2>
+<p class="section-desc">Visual system (Eyxo, April 2026) and brand personality (built from scratch, May 2026).</p>
+
+<div class="g2">
+  <div>
+    <h3>Visual system</h3>
+    <div class="g4" style="margin-bottom:16px">
+      <div style="background:#002DD1;color:#fff;padding:14px 12px;border-radius:4px;text-align:center"><div style="font-family:var(--mono);font-size:11px;margin-bottom:2px">Blue</div><div style="font-family:var(--mono);font-size:9px;opacity:.7">#002DD1</div></div>
+      <div style="background:#00F9FF;color:#212121;padding:14px 12px;border-radius:4px;text-align:center"><div style="font-family:var(--mono);font-size:11px;margin-bottom:2px">Cyan</div><div style="font-family:var(--mono);font-size:9px;opacity:.6">#00F9FF</div></div>
+      <div style="background:#212121;color:#fff;padding:14px 12px;border-radius:4px;text-align:center"><div style="font-family:var(--mono);font-size:11px;margin-bottom:2px">Graphite</div><div style="font-family:var(--mono);font-size:9px;opacity:.7">#212121</div></div>
+      <div style="background:#F8F8F3;color:#212121;padding:14px 12px;border-radius:4px;border:1px solid var(--rule);text-align:center"><div style="font-family:var(--mono);font-size:11px;margin-bottom:2px">Off White</div><div style="font-family:var(--mono);font-size:9px;opacity:.6">#F8F8F3</div></div>
+    </div>
+    <table style="font-size:12px">
+      <tr><td style="width:100px;font-weight:600">Typeface</td><td>Nunito Sans — geometric, rounded, accessible</td></tr>
+      <tr><td style="font-weight:600">Logo concept</td><td>D + reference to Brazilian flag = global technology with local roots</td></tr>
+      <tr><td style="font-weight:600">Gradient</td><td>Linear + freeform; Blue → Cyan at 45°; adds motion and digital depth</td></tr>
+      <tr><td style="font-weight:600">Register</td><td>7–8/10 modernity. SaaS infra register, not consumer fintech. Closer to Linear than Nubank.</td></tr>
+      <tr><td style="font-weight:600">Pix context</td><td>Logo legible alongside standard Pix symbol in checkout flows and banking apps (white-label UI constraint)</td></tr>
+    </table>
+  </div>
+  <div>
+    <h3>Brand personality</h3>
+    <div class="brand-card" style="border-left:3px solid var(--accent);border-top:none;margin-bottom:12px">
+      <h3>Precise</h3>
+      <p style="font-size:13px;color:var(--ink-soft)">Every word does work. No hedging. No filler. If it can't be said in one sentence, the thinking isn't done yet.</p>
+      <p style="font-size:12px"><span style="color:var(--green)">✓ "Real-time balance across all accounts"</span><br><span style="color:var(--red)">✗ "Solução completa para sua gestão financeira"</span></p>
+    </div>
+    <div class="brand-card" style="border-left:3px solid var(--accent);border-top:none;margin-bottom:12px">
+      <h3>Calmly confident</h3>
+      <p style="font-size:13px;color:var(--ink-soft)">Dindix doesn't explain itself. It operates. The brand doesn't shout — it moves. Reference: Linear App, not Nubank.</p>
+      <p style="font-size:12px"><span style="color:var(--green)">✓ "Your reconciliation. Automated."</span><br><span style="color:var(--red)">✗ "We're here to revolutionize how you think about money"</span></p>
+    </div>
+    <div class="brand-card" style="border-left:3px solid var(--accent);border-top:none;margin-bottom:12px">
+      <h3>Technically fluent</h3>
+      <p style="font-size:13px;color:var(--ink-soft)">Speaks finance team language natively. Pix batches, TED windows, FX timing. Doesn't dumb it down.</p>
+      <p style="font-size:12px"><span style="color:var(--green)">✓ "Pix batch status. Updated every 90 seconds."</span><br><span style="color:var(--red)">✗ "Making payments easy for everyone"</span></p>
+    </div>
+    <p style="font-size:12px;color:var(--accent);font-style:italic">One-word proof of personality: Linear App. Not its category — its register.</p>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 10 — BRAND JOURNEY                 -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section-num">Section 10</div>
+<h2>The brand journey</h2>
+<p class="section-desc">From brief to Dindix: the naming process, visual identity selection, and agency engagement with Eyxo.</p>
+
+<div class="g2">
+  <div>
+    <h3>Brief to Eyxo (February 2025)</h3>
+    <p style="font-size:13px;color:var(--ink-soft)">Business premise: "Integrated financial solutions for Brazil." Key constraint: no "banco" (regulatory). Modernity target: 7–8/10. ICP: CFOs + Heads of Payments at digital businesses. Brand must convey: trust, clarity, fluidity, direct communication free from jargon. Brand cannot be: generic, superficial, just another trend-driven fintech. Brand territory: Brazilian expertise as a competitive advantage.</p>
+
+    <h3 style="margin-top:20px">Naming shortlist (March 2025)</h3>
+    <table style="font-size:12px">
+      <tr><td style="font-weight:700;color:var(--ink)">Mínimo (#1)</td><td>INPI Class 36 low risk, Class 42 medium. Domains limited. "É o mínimo" = bare minimum standard.</td></tr>
+      <tr><td style="font-weight:700;color:var(--ink)">Dinga (#2)</td><td>INPI <span style="color:var(--red)">high risk BOTH classes</span> — disqualified. Ginga + dinheiro portmanteau.</td></tr>
+      <tr><td style="font-weight:700;color:var(--accent)">Dindix (#3) ✓</td><td>INPI <span style="color:var(--green)">low risk both classes</span>. dindix.com, .com.br, .money — all available.</td></tr>
+      <tr><td style="color:var(--ink-mute)">Lança.Lá (#4)</td><td>Available domains. B2C tone risk. Good for product action, weak for institutional trust.</td></tr>
+      <tr><td style="color:var(--ink-mute)">Fluidin (#5)</td><td>Domains taken (.com.br, .com). Nice portmanteau but no digital real estate.</td></tr>
+    </table>
+    <p style="font-size:12px;color:var(--ink-mute);margin-top:8px">Also explored: Brasa, Dale, Manga, Dindin, Lance, Raiz, NaBoa, Grana, Lavero — rejected for domain conflicts, INPI risk, or tone misalignment.</p>
+  </div>
+  <div>
+    <h3>Why Dindix won</h3>
+    <p style="font-size:13px;color:var(--ink-soft)"><strong>DINDIN</strong> (Brazilian slang for money — the most affectionate and popular way to talk about cash) <strong>+ X</strong> (multiplication sign, Pix era, cross-border expansion signal). Brazilian street credibility + global expansion signal in six letters.</p>
+    <p style="font-size:13px;color:var(--ink-soft)">Low INPI risk in both Class 36 (financial services) and Class 42 (software/technology). Full domain availability: dindix.com, dindix.com.br, dindix.money. Short, punchy, unique in global financial services. Pronounceable in Portuguese, English, and Spanish.</p>
+
+    <h3 style="margin-top:20px">Visual identity selection (March 2025)</h3>
+    <p style="font-size:13px;color:var(--ink-soft)">Four visual directions presented by Eyxo. A fifth added later:</p>
+    <table style="font-size:12px">
+      <tr><td style="font-weight:700">#1 Brazil Tech ✓</td><td>D + Brazilian flag reference. Blue, uppercase, geometric. <strong>Selected.</strong></td></tr>
+      <tr><td>#2 Native Fintech</td><td>D + X negative space. Green, rounded, lowercase. Standard fintech register.</td></tr>
+      <tr><td>#3 Contemporary Brazil</td><td>Overlapping D shapes. Yellow + grey, lowercase. Too soft for B2B finance.</td></tr>
+      <tr><td>#4 Tech with Attitude</td><td>D + X geometric construction. Orange, uppercase, engineering aesthetic.</td></tr>
+      <tr><td>#5 Brazilian Flow</td><td>Wordmark only, no symbol. Pink, rounded. Personality-first but low institutional trust.</td></tr>
+    </table>
+    <p style="font-size:12px;color:var(--ink-mute);margin-top:8px">#1 "Brazil Tech" was selected for its balance of institutional trust, tech-forward register, and subtle Brazilian grounding.</p>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 11 — STRATEGY & NEXT STEPS         -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section-num">Section 11</div>
+<h2>Strategy and next steps</h2>
+<p class="section-desc">A staged build plan combining Modern Treasury's category discipline, Ramp's outcome language, Stark Bank's engineering credibility, and Mercury/EBANX's editorial warmth. From the B2B Positioning Playbook, adapted for the v3 research findings.</p>
+
+<div class="callout green">
+  <div class="callout-label">Strategic position to claim</div>
+  <p style="font-size:16px;font-family:var(--serif)">"The Pix-native payments OS for the modern Brazilian CFO."</p>
+</div>
+
+<div class="rec-block">
+  <div class="rec-phase">Phase 1 · 0–6 months</div>
+  <div class="rec-title">Establish CFO credibility before brand expression</div>
+  <div class="rec-body">Lead the homepage with operational-outcome copy (control, visibility, hours saved on Pix reconciliation), not feature lists. Publish 3–5 quantified customer case studies pairing named CFOs with specific Brazilian outcomes (R$ saved, hours saved, % conciliação automatizada). Build a small but excellent developer-facing layer (API docs, sandbox, Postman workspace) to signal infrastructure credibility. Launch LinkedIn as a pipeline channel from Day 1 — like Conta Simples, not like Cora or Asaas.</div>
+  <div class="rec-threshold"><em>Threshold to expand:</em> 5+ public CFO references at mid-market companies AND measurable share-of-voice on terms like "operações de pagamento B2B," "tesouraria Pix."</div>
+</div>
+
+<div class="rec-block">
+  <div class="rec-phase">Phase 2 · 6–18 months</div>
+  <div class="rec-title">Build the signature authority asset</div>
+  <div class="rec-body">Launch one flagship content product. Options, ranked: (a) quarterly print + digital magazine or annual report on "Estado do CFO Brasileiro" (Mercury × EBANX play); (b) high-production podcast interviewing Brazilian CFOs; (c) proprietary benchmark data ("Dindix Benchmark") on Pix-era B2B flows. Define your category term in Portuguese and own its definition on a single /learn page that becomes the SERP-canonical answer. Build the founder amplification loop — Dima's personal LinkedIn feeding the brand channel (Conta Simples model).</div>
+  <div class="rec-threshold"><em>Threshold to expand:</em> asset is being cited externally (Valor, Brazil Journal, NeoFeed) without PR push, and generating direct inbound from CFO buyers.</div>
+</div>
+
+<div class="rec-block">
+  <div class="rec-phase">Phase 3 · 18–36 months</div>
+  <div class="rec-title">Earn the right to a bold creative moment</div>
+  <div class="rec-body">Only after CFO trust is established, deploy a Ramp-style creative stunt that dramatizes legacy CFO workflow pain. In a Brazilian context: a CFO archetype manually reconciling 8 hours of Pix transactions live, while Dindix automates the same load in 90 seconds. Name incumbents only with verifiable data (Bacen, Anbima, customer-reported benchmarks). Consider launching the Dindix equivalent of Stone's Índice do Varejo — a proprietary data series on Brazilian B2B payment flows that gives the press a reason to cite Dindix independently of product promotion.</div>
+  <div class="rec-threshold"><em>Threshold to slow down:</em> if customer NPS drops below industry norms, or if the stunt's earned-media impressions don't convert to >2× baseline branded search within 90 days.</div>
+</div>
+
+<h3 style="margin-top:32px">What not to copy</h3>
+<div class="anti-grid">
+  <div class="anti-card"><div class="anti-brand">Don't copy Stripe's developer-only stance</div><div class="anti-text">Dindix's primary buyer is the CFO/finance team. Developer credibility is supporting evidence, not the lead message.</div></div>
+  <div class="anti-card"><div class="anti-brand">Don't copy Cora's emotional/aspirational tone</div><div class="anti-text">That voice works for micro-SMB owners. It patronizes a CFO of a R$500M-revenue mid-market company.</div></div>
+  <div class="anti-card"><div class="anti-brand">Don't copy Brex's "founder-first" identity</div><div class="anti-text">Mid-market CFOs are professionals, not founders. The hero is the finance team, not the cap table.</div></div>
+  <div class="anti-card"><div class="anti-brand">Don't lead with Pix</div><div class="anti-text">Pix is table stakes in 2026. Lead with what Pix-native infra makes possible: real-time visibility, automated conciliação, programmable payouts, ledger-grade trust.</div></div>
+</div>
+
+<h3 style="margin-top:24px">Guardrails — from the teardown</h3>
+<div class="g2">
+  <div>
+    <div class="brand-card" style="border-left:3px solid var(--red);border-top:none">
+      <p style="font-size:13px"><strong>No celebrity ambassadors.</strong> Wrong ICP, wrong budget, wrong signal. The CFO of a R$50M e-commerce doesn't pick payment infra because of a TV face.</p>
+    </div>
+    <div class="brand-card" style="border-left:3px solid var(--red);border-top:none">
+      <p style="font-size:13px"><strong>No warmth-tier voice.</strong> Undersells competence to the finance-ops buyer. Dindix is warm through clarity, not emotional padding.</p>
+    </div>
+    <div class="brand-card" style="border-left:3px solid var(--red);border-top:none">
+      <p style="font-size:13px"><strong>No tutorial-first channel.</strong> Content should pull buyers in, not service existing ones. Tutorials are a Year 2 bet once product depth and customer volume justify it.</p>
+    </div>
+  </div>
+  <div>
+    <div class="brand-card" style="border-left:3px solid var(--red);border-top:none">
+      <p style="font-size:13px"><strong>No LinkedIn-as-talent-channel posture.</strong> Cora and Asaas both default to employer brand on LinkedIn. Dindix launches LinkedIn as a pipeline channel from Day 1.</p>
+    </div>
+    <div class="brand-card" style="border-left:3px solid var(--red);border-top:none">
+      <p style="font-size:13px"><strong>No mass-market posture.</strong> Dindix is a focused operator brand, not a household name. The voice should be confident, not loud.</p>
+    </div>
+    <div class="brand-card" style="border-left:3px solid var(--red);border-top:none">
+      <p style="font-size:13px"><strong>No dual taglines at launch.</strong> Asaas is currently running two simultaneously — brand refresh incomplete. Dindix launches with one line, one system, from the start.</p>
+    </div>
+  </div>
+</div>
+
+<h3 style="margin-top:24px">Thresholds that would change the recommendation</h3>
+<div class="brand-card">
+  <p style="font-size:13px;color:var(--ink-soft)"><strong>If Asaas's "Business OS" rebrand gains traction with iGaming/cross-border verticals by Q3 2026</strong> (track via case studies on their site), Dindix must accelerate vertical proof of expertise.</p>
+  <p style="font-size:13px;color:var(--ink-soft)"><strong>If BCB extends Res. Conj. 17/2025</strong> to include "operating layer / operations" terminology restrictions, Dindix's wording must be re-screened.</p>
+  <p style="font-size:13px;color:var(--ink-soft)"><strong>If a new entrant raises Series A/B specifically targeting iGaming or creator B2B banking before Dindix launches,</strong> accelerate to MVP and prioritize iGaming wins.</p>
+  <p style="font-size:13px;color:var(--ink-soft)"><strong>QI Tech, Kanastra, Celcoin</strong> all won by shipping genuinely better infrastructure products first. Dindix's brand investment compounds only if the underlying CFO experience beats incumbents on reconciliation time and cash visibility. <a href="https://fintech.global/2025/08/01/brazil-fintech-qi-tech-lands-63m-in-series-b-extension/" target="_blank">QI Tech Series B</a> · <a href="http://www.prnewswire.com/news-releases/kanastra-raises-30-million-series-b-from-f-prime-to-spearhead-brazils-private-credit-infrastructure-development-302572703.html" target="_blank">Kanastra Series B</a> · <a href="https://www.businesswire.com/news/home/20240617472638/en/Brazilian-Fintech-Celcoin-Announces-US$125-Million-Investment-Led-by-Summit-Partners" target="_blank">Celcoin USD 125M</a></p>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- CAVEATS                                     -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="caveats">
+  <div class="caveats-title">Caveats and data quality notes</div>
+  <ul>
+    <li>The "106 million creators" stat (electroiq/market.us) is methodologically inflated — it counts all social media posters. Use FGV's 389,000 direct/indirect creator-economy jobs as the credible variant.</li>
+    <li>The "16% of Brazilian SMEs switched bank" (Visa Panorama PME Nov 2025) refers to credit-denied SMEs who switched, not all SMEs. Verbatim: "43% das PMEs que tiveram o crédito negado consideram mudar... apenas 16% efetivamente fizeram a mudança."</li>
+    <li>The "average of 6 bank accounts per Brazilian company" stat could not be verified in primary sources. Open Finance penetration (70M+ consents) is the strongest proxy. Softened to "routinely operate across 4–6 banking relationships" throughout this document.</li>
+    <li>Brazil fintech market size figures vary by source (IMARC: USD 5.5B; Expert Market Research: USD 5.75B; Mordor: differing scope). IMARC used as primary.</li>
+    <li>iGaming GGR BRL 37B is traced to SPA/Secap data (Dec 2025) — cross-check against official SPA portal before final external use.</li>
+    <li>Asaas metrics (R$500M ARR, 200K active clients) are self-reported company press releases, not independently audited.</li>
+    <li>Stone "Nasceu pra isso" specific LinkedIn engagement numbers from the teardown are based on direct observation (May 25, 2026) and are not independently verifiable via web sources.</li>
+    <li>Illegal iGaming market share: the sourced range is 41–51% (Udo Seckelmann, Bichara e Motta, in iGaming Business Dec 2025). The lower "30%" sometimes cited is a mid-2025 estimate.</li>
+  </ul>
+</div>
+
+<div style="margin-top:40px;padding-top:24px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:10px;color:var(--ink-mute);letter-spacing:0.06em">
+  Prepared for LaFinteca · Dindix B2B Digital Bank Research v3 · May 2026 · Confidential<br>
+  Appendices: Competitive Brand Teardown (11pp print) · B2B Fintech Positioning Playbook (13 companies)
+</div>
+
+</div>
+</body>
+</html>

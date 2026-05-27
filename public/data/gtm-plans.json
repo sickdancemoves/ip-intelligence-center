@@ -1,7 +1,7 @@
 {
-  "version": "1.0",
-  "generated_at": "2026-05-26T00:00:00Z",
-  "document_note": "The 'Dindix_GTM_Plan_LaFinteca.pdf' is operationally a Launch Sequence + Comms Plan, not a marketing-funnel GTM in the classic Tier1/Tier2/Tier3 phasing sense. It maps the two production milestones and the customer-journey comms deliverables required at each one. Structured below to reflect the actual document.",
+  "version": "1.1",
+  "generated_at": "2026-05-26T19:00:00Z",
+  "document_note": "v1.0: 'Dindix_GTM_Plan_LaFinteca.pdf' is operationally a Launch Sequence + Comms Plan, not a marketing-funnel GTM. It maps the two production milestones (M1/M2) and the customer-journey comms deliverables. v1.1 (May 2026) adds the v3 3-phase build plan (0–6mo / 6–18mo / 18–36mo) on top — the comms plan stays, the strategic phasing is new.",
   "production_milestones": [
     {
       "id": "m1-soft-launch",
@@ -90,10 +90,108 @@
     "M2 date is marked 'December?' — not finalized",
     "Social media is Nice-to-have at both milestones — paid acquisition strategy not defined",
     "No competitive launch positioning vs. Cora/Asaas/Conta Simples mentioned",
-    "WhatsApp support flagged with '??' — channel ownership undecided"
+    "WhatsApp support flagged with '??' — channel ownership undecided",
+    "v3 Phase 1 requires 3–5 named CFO case studies in 0–6mo — sourcing path through LaFinteca PSP relationships not yet defined"
+  ],
+  "v3_build_plan": {
+    "label": "v3 Build Plan · May 2026",
+    "strategic_position_to_claim": "The Pix-native payments OS for the modern Brazilian CFO.",
+    "narrative": "A staged build plan combining Modern Treasury's category discipline, Ramp's outcome language, Stark Bank's engineering credibility, and Mercury/EBANX's editorial warmth. Adapted for the v3 research findings.",
+    "phases": [
+      {
+        "id": "phase-1",
+        "window": "0–6 months",
+        "title": "Establish CFO credibility before brand expression",
+        "tactics": [
+          "Lead homepage with operational-outcome copy (control, visibility, hours saved on Pix reconciliation), NOT feature lists",
+          "Publish 3–5 quantified customer case studies pairing named CFOs with specific Brazilian outcomes (R$ saved, hours saved, % conciliação automatizada)",
+          "Build a small but excellent developer-facing layer (API docs, sandbox, Postman workspace) — signals infrastructure credibility",
+          "Launch LinkedIn as a pipeline channel from Day 1 — Conta Simples model, NOT Cora/Asaas talent-channel default",
+          "Activate Dima's personal LinkedIn feeding the brand channel (Tognini + Gottschalk model)"
+        ],
+        "threshold_to_expand": "5+ public CFO references at mid-market companies AND measurable share-of-voice on terms like 'operações de pagamento B2B,' 'tesouraria Pix.'"
+      },
+      {
+        "id": "phase-2",
+        "window": "6–18 months",
+        "title": "Build the signature authority asset",
+        "tactics": [
+          "Launch ONE flagship content product (ranked options below)",
+          "(a) Quarterly print + digital magazine or annual report on 'Estado do CFO Brasileiro' — Mercury × EBANX play",
+          "(b) High-production podcast interviewing Brazilian CFOs",
+          "(c) Proprietary benchmark data ('Dindix Benchmark') on Pix-era B2B flows",
+          "Define the category term in Portuguese and own its definition on a single /learn page that becomes the SERP-canonical answer",
+          "Continue founder amplification loop — Dima's personal LinkedIn feeding brand channel"
+        ],
+        "threshold_to_expand": "Asset cited externally (Valor, Brazil Journal, NeoFeed) without PR push, AND generating direct inbound from CFO buyers."
+      },
+      {
+        "id": "phase-3",
+        "window": "18–36 months",
+        "title": "Earn the right to a bold creative moment",
+        "tactics": [
+          "ONLY AFTER CFO trust is established, deploy a Ramp-style creative stunt that dramatizes legacy CFO workflow pain",
+          "Brazilian context: a CFO archetype manually reconciling 8 hours of Pix transactions live, while Dindix automates the same load in 90 seconds",
+          "Name incumbents only with verifiable data (Bacen, Anbima, customer-reported benchmarks)",
+          "Consider launching Dindix's equivalent of Stone's Índice do Varejo — proprietary data series on Brazilian B2B payment flows that gives the press reason to cite Dindix independently of product promotion"
+        ],
+        "threshold_to_slow_down": "If customer NPS drops below industry norms, OR if the stunt's earned-media impressions don't convert to >2× baseline branded search within 90 days."
+      }
+    ]
+  },
+  "v3_acquisition_logic": {
+    "label": "Trigger-driven acquisition (v3 — replaces awareness model)",
+    "old_assumption": "Brand awareness drives bank switching.",
+    "v3_correction": "Banking loyalty breaks at trigger events (credit denial, volume spike, reconciliation failure), not brand campaigns. The widely-cited '16% of SMEs switched banks' figure actually refers to CREDIT-DENIED SMEs only.",
+    "implication": "Dindix GTM should be trigger-capture, NOT awareness-marketing.",
+    "primary_triggers": [
+      "SPA license approval (iGaming operator just got licensed; needs banking partner that understands their model)",
+      "Pix volume spike beyond a primary bank's tolerance/explanation",
+      "Reconciliation failure at the primary bank (e.g., R$200K batch clearing 6 hours late with no explanation)",
+      "Credit denial at primary bank (Visa Panorama PME 16% data)",
+      "Cross-border FX visibility gap (>4 day settlement, 23–30% fee surprise)"
+    ],
+    "implication_for_channels": "Channels should be capture-at-trigger (SEO for trigger-moment queries, partnerships with SPA/Sebrae/accountants, founder-network referrals), not top-of-funnel awareness (TV, OOH, celebrity)."
+  },
+  "v3_what_not_to_copy": [
+    { "anti_pattern": "Don't copy Stripe's developer-only stance", "reason": "Dindix's primary buyer is the CFO/finance team. Developer credibility is supporting evidence, not the lead message." },
+    { "anti_pattern": "Don't copy Cora's emotional/aspirational tone", "reason": "That voice works for micro-SMB owners. It patronizes a CFO of a R$500M-revenue mid-market company." },
+    { "anti_pattern": "Don't copy Brex's 'founder-first' identity", "reason": "Mid-market CFOs are professionals, not founders. The hero is the finance team, not the cap table." },
+    { "anti_pattern": "Don't lead with Pix", "reason": "Pix is table stakes in 2026. Lead with what Pix-native infra makes possible: real-time visibility, automated conciliação, programmable payouts, ledger-grade trust." }
+  ],
+  "v3_guardrails": [
+    { "rule": "No celebrity ambassadors", "reason": "Wrong ICP, wrong budget, wrong signal. The CFO of a R$50M e-commerce doesn't pick payment infra because of a TV face." },
+    { "rule": "No warmth-tier voice", "reason": "Undersells competence to the finance-ops buyer. Dindix is warm through clarity, not emotional padding." },
+    { "rule": "No tutorial-first channel", "reason": "Content should pull buyers in, not service existing ones. Tutorials are a Year 2 bet once product depth and customer volume justify it." },
+    { "rule": "No LinkedIn-as-talent-channel posture", "reason": "Cora and Asaas both default to employer brand on LinkedIn. Dindix launches LinkedIn as a pipeline channel from Day 1." },
+    { "rule": "No mass-market posture", "reason": "Dindix is a focused operator brand, not a household name. The voice should be confident, not loud." },
+    { "rule": "No dual taglines at launch", "reason": "Asaas is currently running two simultaneously — brand refresh incomplete. Dindix launches with one line, one system, from the start." }
+  ],
+  "v3_personas": {
+    "label": "Two doors, one voice",
+    "note": "Full persona detail lives in brand.json v3_target_audience_reconciliation. GTM-relevant summaries below.",
+    "summaries": [
+      { "id": "persona-a", "name": "Renata — Founder-CFO (iGaming)", "channel_signals": "Discovered Asaas via Google search for 'cobrança recorrente Pix'; discovered Cora via founder friend in WhatsApp group. Channel-relevant: SEO for trigger queries + founder-network referrals.", "decision_speed": "Fast — single decision-maker, urgency-driven by license/operator approvals" },
+      { "id": "persona-b", "name": "Thiago — Ops/Finance Manager (e-com)", "channel_signals": "Researches 4 options, builds comparison spreadsheet, kills 3 before CFO sees it. Channel-relevant: comparison content, technical docs, API quickstart pages, structured pricing pages.", "decision_speed": "Slow — internal champion model, CFO is the approver" }
+    ]
+  },
+  "key_findings_v3": [
+    "STRATEGIC POSITION: 'The Pix-native payments OS for the modern Brazilian CFO.' Anchored. The Modern Treasury for Brazil position is unclaimed.",
+    "3-PHASE BUILD PLAN replaces the prior 'brand-first / GTM-later' looseness. Phase 1 is CFO credibility (case studies + dev layer + LinkedIn pipeline + founder loop), not brand expression.",
+    "TRIGGER-DRIVEN ACQUISITION: Switching is event-driven, not awareness-driven. Old '16% bank switching' stat was misinterpreted (it's 16% of CREDIT-DENIED SMEs). GTM = capture-at-trigger, not awareness marketing.",
+    "TWO DOORS, ONE VOICE: Renata (urgency, landing page) + Thiago (diligence, API docs). Same brand personality, two access points. Channels and content must serve both without splitting.",
+    "WHAT-NOT-TO-COPY + GUARDRAILS DOCUMENTED: 6 anti-patterns from competitor analysis (Stripe dev-only, Cora warmth, Brex founder-first, leading with Pix) + 6 guardrails (no celebrities, no warmth, no tutorials, no talent-channel LinkedIn, no mass-market, no dual taglines)."
+  ],
+  "watch_list_v3": [
+    { "trigger": "Phase 1 case study sourcing", "signal": "Are LaFinteca PSP relationships yielding named CFO references by Q3 2026?", "implication": "If not, Phase 1 stalls and Phase 2 timing slips — escalate sourcing path with sales", "source": "v3 Phase 1 threshold" },
+    { "trigger": "Phase 1 LinkedIn pipeline measurement", "signal": "Are UTM-tagged LinkedIn bio links generating measurable demos/signups by month 3?", "implication": "If pipeline isn't measurable, we've defaulted to talent-channel posture — correction needed", "source": "v3 §11 + Conta Simples model" },
+    { "trigger": "Phase 2 flagship asset choice", "signal": "Magazine vs podcast vs benchmark — decision by month 6", "implication": "Each has different production economics; benchmark is the closest analogue to Stone's Índice do Varejo and the highest-authority play", "source": "v3 Phase 2" },
+    { "trigger": "M2 date finalization (currently 'December?')", "signal": "Pix Direto accreditation completion in May 2026 window + M1 product hardening pace", "implication": "M2 slip pushes Phase 1 case study timeline; both must be tracked together", "source": "GTM doc + v3 regulatory" },
+    { "trigger": "Trigger-driven channel mix calibration", "signal": "By month 3: where do qualifying inbounds come from? SEO trigger queries / founder-referrals / Sebrae/SPA partnerships / direct outreach?", "implication": "Rebalance Phase 1 spend toward the highest-converting trigger channels", "source": "v3 acquisition logic" }
   ],
   "source_files": [
     "sources/Dindix_GTM_Plan_LaFinteca.pdf",
-    "sources/Dindix_GTM_Plan_LaFinteca.pptx"
+    "sources/Dindix_GTM_Plan_LaFinteca.pptx",
+    "sources/dindix_b2b_research_v3.html"
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
-  "generated_at": "2026-05-26T00:00:00Z",
+  "version": "1.1",
+  "generated_at": "2026-05-26T19:00:00Z",
   "identity": {
     "name": "Dindix",
     "essence": "Uma Conta PJ. Considerada.",
@@ -85,6 +85,14 @@
       "skin": "Aesop",
       "cool": "Off-White",
       "roots": "Osklen / Granado"
+    },
+    "v3_external_approximants": {
+      "label": "External approximants (v3 May 2026)",
+      "note": "These are reference points from outside our industry — not THE register. They sit alongside (not above) the cultural reference stack which remains the canonical register. Use them to calibrate digital voice and product surface, not to replace the broader brand identity.",
+      "references": [
+        { "name": "Linear App", "use": "Digital register only — for product UI tone, marketing site voice, copy precision. NOT a brand identity reference.", "reading": "'Precise. Calmly confident. Technically fluent. The brand doesn't shout — it moves. Doesn't explain itself. It operates.'" },
+        { "name": "Modern Treasury (US)", "use": "Closest B2B category analogue. Reference for how to define and own a category in Portuguese.", "reading": "Created 'payment operations' as a category term. Restrained, technical, owned the SEO and the SERP-canonical definition." }
+      ]
     }
   },
   "brand_architecture": {
@@ -118,6 +126,81 @@
   "confidentiality": "All brand artifacts marked: CONFIDENTIAL · INTERNAL USE ONLY · MAY 2026 · LaFinteca Group",
   "version_history": [
     { "date": "2026-04-30", "milestone": "Brand Guidelines v1 (visual identity, logo system, color palette)" },
-    { "date": "2026-05-14", "milestone": "Brand Foundation finalized (essence, values, positioning, voice)" }
+    { "date": "2026-05-14", "milestone": "Brand Foundation finalized (essence, values, positioning, voice)" },
+    { "date": "2026-05-26", "milestone": "v3 Research integrated — adds Linear App as external approximant, three v3 personality dimensions, target audience reconciliation (digital-native businesses + their finance teams)" }
+  ],
+  "v3_personality_dimensions": {
+    "label": "Personality dimensions (v3 May 2026)",
+    "note": "These are CFO-validated personality dimensions from the v3 research. They sit alongside the existing personality_traits (Confidence without theatre / Modernity without trendiness / Sharpness without aggression / Wit without performance) — they don't replace them. The v3 dimensions are more operationally testable; the existing traits are the canonical brand reading.",
+    "dimensions": [
+      {
+        "name": "Precise",
+        "description": "Every word does work. No hedging. No filler. If it can't be said in one sentence, the thinking isn't done yet.",
+        "do": "Real-time balance across all accounts",
+        "dont": "Solução completa para sua gestão financeira"
+      },
+      {
+        "name": "Calmly confident",
+        "description": "Dindix doesn't explain itself. It operates. The brand doesn't shout — it moves.",
+        "do": "Your reconciliation. Automated.",
+        "dont": "We're here to revolutionize how you think about money"
+      },
+      {
+        "name": "Technically fluent",
+        "description": "Speaks finance team language natively. Pix batches, TED windows, FX timing. Doesn't dumb it down.",
+        "do": "Pix batch status. Updated every 90 seconds.",
+        "dont": "Making payments easy for everyone"
+      }
+    ]
+  },
+  "v3_target_audience_reconciliation": {
+    "label": "Target audience reconciliation (v3 May 2026)",
+    "note": "The April 2026 marketing research and May 2026 brand foundation pointed at apparently different audiences. v3 reconciles them: the verticals (April) and the buyer (May) are not competing — they're a venn intersection.",
+    "verticals_from_april_research": ["iGaming", "E-commerce", "Import/Export", "Content creators (v3 addition)", "Fintechs (v3 addition)"],
+    "buyer_from_may_brand_foundation": "Finance teams — CFOs, controllers, ops/finance managers, founder-CFOs",
+    "reconciled_icp": "Finance teams INSIDE digital-native Brazilian businesses (iGaming/e-com/import-export/creators/fintechs). NOT 'traditional Brazilian PMEs' as the May 2026 brand-foundation language sometimes implied. Digital-native businesses with finance teams.",
+    "personas": [
+      {
+        "id": "persona-a-renata",
+        "name": "Renata — The Founder-CFO",
+        "demographics": "34, São Paulo",
+        "company": "iGaming platform, 18 months old, 22 employees, BRL 8M monthly GMV",
+        "accounts": "Itaú (compliance + credit), Cora (daily Pix ops), Inter (payroll), legacy corporate account",
+        "she_is": "The finance team. Co-founded.",
+        "tuesday_10am": "Checking if last night's Pix payout batch to 3,200 bettors settled correctly. Logging into 3 dashboards. Exporting CSVs for the accountant. R$47K stuck between two accounts with no clear status.",
+        "she_does_not_read": "Brand messaging",
+        "she_does_read": "Product capability pages, uptime statistics, Pix settlement timing specs",
+        "entry_trigger": "Can't open a BRL account fast enough to match Pix volume growth after SPA license approval. Three traditional banks told her 'we don't understand your business model.'",
+        "loyalty_driver": "The account that never breaks when a big payout batch runs at 2am. Word-of-mouth is her industry's CAC engine.",
+        "what_makes_her_switch_to_dindix": "Real-time multi-account visibility in one dashboard. Pix batch status updated automatically. Statement exports the accountant can use without reformatting."
+      },
+      {
+        "id": "persona-b-thiago",
+        "name": "Thiago — The Ops/Finance Manager",
+        "demographics": "29, Florianópolis",
+        "company": "DTC apparel e-commerce, 120 people, R$180M annual revenue",
+        "reports_to": "CFO",
+        "manages": "Reconciliation across PagSeguro, Stone, Mercado Pago, Bradesco corporate. 2 direct reports.",
+        "tuesday_10am": "Reconciling yesterday's Pix inflows from 3 PSPs against the ERP. Manually tagging 340 transactions. Weekly cash position report takes him 4 hours because data sits in 4 different bank exports with incompatible formats.",
+        "he_cares_about": "Service quality · timing · information availability (in that order). Brand does not move him. Product reliability and clean information architecture does.",
+        "entry_trigger": "Bradesco can't explain why a R$200K Pix batch cleared 6 hours late. CFO asks him to find an alternative. He builds a comparison spreadsheet, kills 3 of 4 options before the CFO sees it. He is the internal champion.",
+        "loyalty_driver": "A dashboard he can screenshot and send to the CFO without annotation. Clean statements. API documentation he can share with the dev team without translating.",
+        "what_makes_him_recommend_dindix": "Exportable standardized statements. Webhook notifications for Pix settlement. Clean Postman workspace. Support that understands what a TED settlement window is."
+      }
+    ],
+    "shared_truth": "Neither persona wants to be educated. They want to be confident. They evaluate financial tools the same way engineers evaluate infrastructure: by uptime, documentation quality, and what happens when something breaks. One voice — two access points. The landing page speaks to Renata's urgency. The API docs speak to Thiago's diligence. The brand personality serves both without splitting."
+  },
+  "key_findings_v3": [
+    "TARGET RECONCILED: The April vs May target tension is resolved. Verticals (iGaming/e-com/import-export/creators/fintechs) and buyer (finance teams) are not competing — they're the intersection. Two personas (Renata + Thiago) pin it down.",
+    "REGISTER LAYERS CLARIFIED: Linear App is an external approximant for the digital register (product UI, marketing site copy, voice precision) — NOT a replacement for THE register. The Carhartt WIP / A24 / Aesop / Off-White / Osklen cultural stack remains canonical.",
+    "THREE OPERATIONAL PERSONALITY DIMENSIONS: 'Precise / Calmly confident / Technically fluent' — testable per copy line. These complement (not replace) the existing four traits (Confidence without theatre, etc.).",
+    "BRAND AT LAUNCH MUST SERVE TWO PERSONAS WITHOUT SPLITTING: Renata reads urgency on the landing page; Thiago reads diligence in the API docs. Same brand personality, two access points.",
+    "GUARDRAILS REINFORCED: No celebrity ambassadors (wrong ICP/signal). No warmth-tier voice (undersells competence to finance-ops buyer). No tutorial-first channel (content pulls in buyers). No LinkedIn-as-talent-channel. No mass-market posture. No dual taglines at launch."
+  ],
+  "watch_list_v3": [
+    { "trigger": "Linear App register risks copycat read", "signal": "Internal feedback that Dindix copy sounds 'too Linear' / 'too generic SaaS infra'", "implication": "Pull register back toward Piauí + cultural reference stack — Linear is approximant, not destination", "source": "v3 §9 + user direction" },
+    { "trigger": "Brand voice drift between Renata (urgency) and Thiago (diligence)", "signal": "Landing page voice diverges from API docs voice during build-out", "implication": "Reconverge — same brand personality, two access points, never two voices", "source": "v3 §6 personas" },
+    { "trigger": "Brand essence ('Uma Conta PJ. Considerada.') and v3 strategic position ('Pix-native payments OS for the modern Brazilian CFO') compete for primacy", "signal": "Marketing team or stakeholders ask which is the 'real' tagline", "implication": "Decide explicitly: essence = standard (internal), strategic position = positioning (external). Both can hold.", "source": "Overview + brand reconciliation" },
+    { "trigger": "Photo direction v3 (Carhartt/A24 stack) reads disconnected from product UI (Linear-adjacent)", "signal": "Customer/partner feedback that brand feels split between editorial and product", "implication": "Reconcile: cultural stack governs print/photo/OOH; product UI register stays Linear-adjacent. Both can coexist with clear scope.", "source": "Brand foundation + v3 visual system" }
   ]
 }

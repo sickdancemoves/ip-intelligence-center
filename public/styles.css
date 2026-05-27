@@ -145,3 +145,84 @@ body {
 .ask__send { padding: 14px 24px; background: var(--lf-lime); color: var(--lf-purple-950); border: 0; border-radius: 8px; font-weight: 600; cursor: pointer; }
 .ask__model { display: flex; gap: 16px; align-items: center; font-size: 12px; color: var(--lf-purple-300); margin-top: 8px; }
 .ask__model label { cursor: pointer; }
+
+/* ── v3 callout (Key findings & Watch list per section) ─────────────────────── */
+.v3-callout {
+  background: linear-gradient(135deg, rgba(0,249,255,0.06), rgba(191,254,67,0.04));
+  border: 1px solid rgba(0,249,255,0.30);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5) var(--space-6);
+  margin-bottom: var(--space-5);
+}
+.v3-callout__header {
+  display: flex; align-items: center; gap: var(--space-3);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid rgba(0,249,255,0.20);
+  margin-bottom: var(--space-4);
+}
+.v3-callout__tag {
+  display: inline-block;
+  background: #00F9FF;
+  color: var(--lf-purple-950);
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.v3-callout__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--text-lg);
+  color: var(--lf-white);
+}
+.v3-callout__body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+}
+@media (max-width: 900px) { .v3-callout__body { grid-template-columns: 1fr; } }
+.v3-callout__col { min-width: 0; }
+.v3-callout__sub {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #00F9FF;
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}
+.v3-callout__list { padding-left: 18px; margin: 0; }
+.v3-callout__list li {
+  font-size: 13px;
+  line-height: 1.55;
+  color: rgba(255,255,255,0.88);
+  margin-bottom: 8px;
+}
+.v3-callout__watch { display: flex; flex-direction: column; gap: 10px; }
+.v3-watch-item {
+  background: rgba(0,0,0,0.25);
+  border-left: 2px solid #00F9FF;
+  padding: 10px 14px;
+  border-radius: 0 6px 6px 0;
+}
+.v3-watch-item__trigger {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--lf-white);
+  margin-bottom: 4px;
+}
+.v3-watch-item__row {
+  font-size: 12px;
+  color: rgba(255,255,255,0.78);
+  line-height: 1.45;
+  margin-top: 2px;
+}
+.v3-watch-item__row--muted { color: var(--lf-purple-300); font-size: 11px; font-style: italic; }
+.v3-watch-item__label {
+  color: var(--lf-purple-300);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  margin-right: 4px;
+}
